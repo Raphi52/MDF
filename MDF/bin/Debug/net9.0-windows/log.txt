@@ -1,0 +1,3333 @@
+=== Traitement batch 21/10/2025 14:00:53 ===
+[14:01:10] Recherche captions: C:\Users\User\Desktop\Source\brendatrindadee_\captions.txt
+[14:01:10] Chargé 70 captions
+[14:01:10] Checkbox Add Music: checkBoxAddMusic = True
+[14:01:10] ✓ Chargé 108 fichiers audio depuis C:\Users\User\Desktop\Source\brendatrindadee_\music
+[14:01:10] Traitement: C-A6QnWAijA_01.jpg
+[14:01:11] ✓ ImageSharp : image traitée et sauvegardée (630862 bytes)
+[14:01:11] Exécution: exiftool.exe
+[14:01:14] Processus terminé - Code: 0
+[14:01:14] ✓ Métadonnées appliquées
+[14:01:14] ✓ Créé: compte 1 photo1.jpg
+[14:01:14] Traitement: C-A6QnWAijA_02.jpg
+[14:01:15] ✓ ImageSharp : image traitée et sauvegardée (222097 bytes)
+[14:01:15] Exécution: exiftool.exe
+[14:01:18] Processus terminé - Code: 0
+[14:01:18] ✓ Métadonnées appliquées
+[14:01:18] ✓ Créé: compte 1 photo2.jpg
+[14:01:18] Traitement: C-A6QnWAijA_03.jpg
+[14:01:18] ✓ ImageSharp : image traitée et sauvegardée (489448 bytes)
+[14:01:18] Exécution: exiftool.exe
+[14:01:21] Processus terminé - Code: 0
+[14:01:21] ✓ Métadonnées appliquées
+[14:01:21] ✓ Créé: compte 1 photo3.jpg
+[14:01:21] Traitement: C-A6QnWAijA_04.jpg
+[14:01:21] ✓ ImageSharp : image traitée et sauvegardée (575142 bytes)
+[14:01:21] Exécution: exiftool.exe
+[14:01:24] Processus terminé - Code: 0
+[14:01:24] ✓ Métadonnées appliquées
+[14:01:24] ✓ Créé: compte 1 photo4.jpg
+[14:01:24] Traitement: C4gbnhCvop9_01.jpg
+[14:01:24] ✓ ImageSharp : image traitée et sauvegardée (264874 bytes)
+[14:01:24] Exécution: exiftool.exe
+[14:01:27] Processus terminé - Code: 0
+[14:01:27] ✓ Métadonnées appliquées
+[14:01:27] ✓ Créé: compte 1 photo5.jpg
+[14:01:27] Traitement: C4gbnhCvop9_02.jpg
+[14:01:28] ✓ ImageSharp : image traitée et sauvegardée (245204 bytes)
+[14:01:28] Exécution: exiftool.exe
+[14:01:30] Processus terminé - Code: 0
+[14:01:30] ✓ Métadonnées appliquées
+[14:01:30] ✓ Créé: compte 1 photo6.jpg
+[14:01:30] Traitement: C4gbnhCvop9_03.jpg
+[14:01:31] ✓ ImageSharp : image traitée et sauvegardée (328019 bytes)
+[14:01:31] Exécution: exiftool.exe
+[14:01:34] Processus terminé - Code: 0
+[14:01:34] ✓ Métadonnées appliquées
+[14:01:34] ✓ Créé: compte 1 photo7.jpg
+[14:01:34] Traitement: C72T257SF7z.mp4
+[14:01:34] Exécution: ffprobe.exe
+[14:01:34] Processus terminé - Code: 0
+[14:01:34] Durée vidéo originale: 3,07s
+[14:01:34] Durée après crop: 3,06s
+[14:01:34] Timeout FFmpeg calculé: 120s
+[14:01:34] Caption #1/70
+[14:01:34] Caption: The perks of going through the back door 🚪
+Low chance of getting preggers 🤰
+Boosts your immune system 😏
+Adds some spice to the relationship 🥵
+[14:01:34] Exécution: ffprobe.exe
+[14:01:34] Processus terminé - Code: 0
+[14:01:34] Caption config: 36px, 36 chars/line
+[14:01:34] ✓ Police : Segoe UI Emoji (Bold)
+[14:01:34] ✓ Caption PNG généré : 30628 octets
+[14:01:34] DEBUG Filtre complet: [0:v]rotate=-0.004149:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:01:34] Musique #1/108: 1Billie Eilish - all the good girls go to hell (Official Music Video).mp3
+[14:01:34] Audio: 1Billie Eilish - all the good girls go to hell (Official Music Video).mp3
+[14:01:34] Exécution: ffprobe.exe
+[14:01:34] Processus terminé - Code: 0
+[14:01:34] Exécution: ffprobe.exe
+[14:01:34] Processus terminé - Code: 0
+[14:01:34] Durée musique: 221,1s, vidéo: 3,1s
+[14:01:34] Zone de recherche: 0s → 165,8s (max 75% de la chanson)
+[14:01:34] Analyse audio...
+[14:01:34] Exécution: ffmpeg.exe
+[14:01:34] ⚠ FFmpeg error: [AVFilterGraph @ 000001c370daae80] Error parsing a filter description around:
+[14:01:34] ⚠ FFmpeg error: [AVFilterGraph @ 000001c370daae80] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_38e070ea27c042959f05b748ef50c451.txt' around:
+[14:01:34] ⚠ FFmpeg error: Error opening output file -.
+[14:01:34] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:01:34] Processus terminé - Code: -22
+[14:01:34] ⚠ Erreur détectée (code -22)
+[14:01:34] ⚠ Analyse insuffisante - démarrage optimisé
+[14:01:34] ✓ Démarrage à 33,2s (15% de la chanson)
+[14:01:34] Préparation audio...
+[14:01:34] Exécution: ffmpeg.exe
+[14:01:35] Processus terminé - Code: 0
+[14:01:35] ✓ Audio OK
+[14:01:35] Encodage FFmpeg...
+[14:01:35] Exécution: ffmpeg.exe
+[14:01:35] Processus terminé - Code: 0
+[14:01:35] ✓ Vidéo traitée avec succès
+[14:01:35] Exécution: exiftool.exe
+[14:01:37] Processus terminé - Code: 0
+[14:01:37] ✓ Métadonnées appliquées
+[14:01:37] ✓ Créé: compte 1 video1.mp4
+[14:01:37] Traitement: CbdqJcyl_8m_01.jpg
+[14:01:37] ✓ ImageSharp : image traitée et sauvegardée (212794 bytes)
+[14:01:37] Exécution: exiftool.exe
+[14:01:40] Processus terminé - Code: 0
+[14:01:40] ✓ Métadonnées appliquées
+[14:01:40] ✓ Créé: compte 1 photo8.jpg
+[14:01:40] Traitement: CbdqJcyl_8m_02.jpg
+[14:01:40] ✓ ImageSharp : image traitée et sauvegardée (244023 bytes)
+[14:01:40] Exécution: exiftool.exe
+[14:01:43] Processus terminé - Code: 0
+[14:01:43] ✓ Métadonnées appliquées
+[14:01:43] ✓ Créé: compte 1 photo9.jpg
+[14:01:43] Traitement: CbdqJcyl_8m_03.jpg
+[14:01:43] ✓ ImageSharp : image traitée et sauvegardée (187975 bytes)
+[14:01:43] Exécution: exiftool.exe
+[14:01:46] Processus terminé - Code: 0
+[14:01:46] ✓ Métadonnées appliquées
+[14:01:46] ✓ Créé: compte 1 photo10.jpg
+[14:01:46] Traitement: CdRchrmliyX_01.jpg
+[14:01:46] ✓ ImageSharp : image traitée et sauvegardée (142354 bytes)
+[14:01:46] Exécution: exiftool.exe
+[14:01:49] Processus terminé - Code: 0
+[14:01:49] ✓ Métadonnées appliquées
+[14:01:49] ✓ Créé: compte 1 photo11.jpg
+[14:01:49] Traitement: CdRchrmliyX_02.jpg
+[14:01:50] ✓ ImageSharp : image traitée et sauvegardée (140925 bytes)
+[14:01:50] Exécution: exiftool.exe
+[14:01:52] Processus terminé - Code: 0
+[14:01:52] ✓ Métadonnées appliquées
+[14:01:52] ✓ Créé: compte 1 photo12.jpg
+[14:01:52] Traitement: CdRchrmliyX_03.jpg
+[14:01:52] ✓ ImageSharp : image traitée et sauvegardée (150623 bytes)
+[14:01:52] Exécution: exiftool.exe
+[14:01:55] Processus terminé - Code: 0
+[14:01:55] ✓ Métadonnées appliquées
+[14:01:55] ✓ Créé: compte 1 photo13.jpg
+[14:01:55] Traitement: Cew1mIkFpL-.jpg
+[14:01:56] ✓ ImageSharp : image traitée et sauvegardée (213557 bytes)
+[14:01:56] Exécution: exiftool.exe
+[14:01:58] Processus terminé - Code: 0
+[14:01:58] ✓ Métadonnées appliquées
+[14:01:58] ✓ Créé: compte 1 photo14.jpg
+[14:01:58] Traitement: CfcfL5EFnmW_01.jpg
+[14:01:59] ✓ ImageSharp : image traitée et sauvegardée (248727 bytes)
+[14:01:59] Exécution: exiftool.exe
+[14:02:02] Processus terminé - Code: 0
+[14:02:02] ✓ Métadonnées appliquées
+[14:02:02] ✓ Créé: compte 1 photo15.jpg
+[14:02:02] Traitement: CfcfL5EFnmW_02.jpg
+[14:02:02] ✓ ImageSharp : image traitée et sauvegardée (258189 bytes)
+[14:02:02] Exécution: exiftool.exe
+[14:02:05] Processus terminé - Code: 0
+[14:02:05] ✓ Métadonnées appliquées
+[14:02:05] ✓ Créé: compte 1 photo16.jpg
+[14:02:05] Traitement: CfcfL5EFnmW_03.jpg
+[14:02:05] ✓ ImageSharp : image traitée et sauvegardée (294066 bytes)
+[14:02:05] Exécution: exiftool.exe
+[14:02:08] Processus terminé - Code: 0
+[14:02:08] ✓ Métadonnées appliquées
+[14:02:08] ✓ Créé: compte 1 photo17.jpg
+[14:02:08] Traitement: Cgc0vgrl3gp_01.jpg
+[14:02:08] ✓ ImageSharp : image traitée et sauvegardée (268661 bytes)
+[14:02:08] Exécution: exiftool.exe
+[14:02:11] Processus terminé - Code: 0
+[14:02:11] ✓ Métadonnées appliquées
+[14:02:11] ✓ Créé: compte 1 photo18.jpg
+[14:02:11] Traitement: Cgc0vgrl3gp_02.jpg
+[14:02:11] ✓ ImageSharp : image traitée et sauvegardée (287163 bytes)
+[14:02:11] Exécution: exiftool.exe
+[14:02:14] Processus terminé - Code: 0
+[14:02:14] ✓ Métadonnées appliquées
+[14:02:14] ✓ Créé: compte 1 photo19.jpg
+[14:02:14] Traitement: Cgc0vgrl3gp_03.jpg
+[14:02:14] ✓ ImageSharp : image traitée et sauvegardée (452468 bytes)
+[14:02:14] Exécution: exiftool.exe
+[14:02:17] Processus terminé - Code: 0
+[14:02:17] ✓ Métadonnées appliquées
+[14:02:17] ✓ Créé: compte 1 photo20.jpg
+[14:02:17] Traitement: CgKz-cPF8T0_01.jpg
+[14:02:18] ✓ ImageSharp : image traitée et sauvegardée (314785 bytes)
+[14:02:18] Exécution: exiftool.exe
+[14:02:20] Processus terminé - Code: 0
+[14:02:20] ✓ Métadonnées appliquées
+[14:02:20] ✓ Créé: compte 1 photo21.jpg
+[14:02:20] Traitement: CgKz-cPF8T0_02.jpg
+[14:02:21] ✓ ImageSharp : image traitée et sauvegardée (347226 bytes)
+[14:02:21] Exécution: exiftool.exe
+[14:02:23] Processus terminé - Code: 0
+[14:02:23] ✓ Métadonnées appliquées
+[14:02:23] ✓ Créé: compte 1 photo22.jpg
+[14:02:23] Traitement: CgKz-cPF8T0_03.jpg
+[14:02:24] ✓ ImageSharp : image traitée et sauvegardée (332680 bytes)
+[14:02:24] Exécution: exiftool.exe
+[14:02:26] Processus terminé - Code: 0
+[14:02:26] ✓ Métadonnées appliquées
+[14:02:26] ✓ Créé: compte 1 photo23.jpg
+[14:02:26] Traitement: CgKz-cPF8T0_04.jpg
+[14:02:27] ✓ ImageSharp : image traitée et sauvegardée (342782 bytes)
+[14:02:27] Exécution: exiftool.exe
+[14:02:30] Processus terminé - Code: 0
+[14:02:30] ✓ Métadonnées appliquées
+[14:02:30] ✓ Créé: compte 1 photo24.jpg
+[14:02:30] Traitement: Ch8JXzEvuCy.jpg
+[14:02:30] ✓ ImageSharp : image traitée et sauvegardée (190857 bytes)
+[14:02:30] Exécution: exiftool.exe
+[14:02:33] Processus terminé - Code: 0
+[14:02:33] ✓ Métadonnées appliquées
+[14:02:33] ✓ Créé: compte 1 photo25.jpg
+[14:02:33] Traitement: Ck9K1L2JoMw.jpg
+[14:02:33] ✓ ImageSharp : image traitée et sauvegardée (339342 bytes)
+[14:02:33] Exécution: exiftool.exe
+[14:02:36] Processus terminé - Code: 0
+[14:02:36] ✓ Métadonnées appliquées
+[14:02:36] ✓ Créé: compte 1 photo26.jpg
+[14:02:36] Traitement: ClMllBHvQtO_01.jpg
+[14:02:36] ✓ ImageSharp : image traitée et sauvegardée (243746 bytes)
+[14:02:36] Exécution: exiftool.exe
+[14:02:39] Processus terminé - Code: 0
+[14:02:39] ✓ Métadonnées appliquées
+[14:02:39] ✓ Créé: compte 1 photo27.jpg
+[14:02:39] Traitement: ClMllBHvQtO_02.jpg
+[14:02:39] ✓ ImageSharp : image traitée et sauvegardée (256129 bytes)
+[14:02:39] Exécution: exiftool.exe
+[14:02:42] Processus terminé - Code: 0
+[14:02:42] ✓ Métadonnées appliquées
+[14:02:42] ✓ Créé: compte 1 photo28.jpg
+[14:02:42] Traitement: CLu4ZDZF3AP_01.jpg
+[14:02:42] ✓ ImageSharp : image traitée et sauvegardée (188114 bytes)
+[14:02:42] Exécution: exiftool.exe
+[14:02:45] Processus terminé - Code: 0
+[14:02:45] ✓ Métadonnées appliquées
+[14:02:45] ✓ Créé: compte 1 photo29.jpg
+[14:02:45] Traitement: CLu4ZDZF3AP_02.jpg
+[14:02:45] ✓ ImageSharp : image traitée et sauvegardée (115734 bytes)
+[14:02:45] Exécution: exiftool.exe
+[14:02:48] Processus terminé - Code: 0
+[14:02:48] ✓ Métadonnées appliquées
+[14:02:48] ✓ Créé: compte 1 photo30.jpg
+[14:02:48] Traitement: CLu4ZDZF3AP_03.jpg
+[14:02:48] ✓ ImageSharp : image traitée et sauvegardée (160625 bytes)
+[14:02:48] Exécution: exiftool.exe
+[14:02:51] Processus terminé - Code: 0
+[14:02:51] ✓ Métadonnées appliquées
+[14:02:51] ✓ Créé: compte 1 photo31.jpg
+[14:02:51] Traitement: ClW7SUTPjmO_01.jpg
+[14:02:51] ✓ ImageSharp : image traitée et sauvegardée (282694 bytes)
+[14:02:51] Exécution: exiftool.exe
+[14:02:54] Processus terminé - Code: 0
+[14:02:54] ✓ Métadonnées appliquées
+[14:02:54] ✓ Créé: compte 1 photo32.jpg
+[14:02:54] Traitement: ClW7SUTPjmO_02.jpg
+[14:02:54] ✓ ImageSharp : image traitée et sauvegardée (285203 bytes)
+[14:02:54] Exécution: exiftool.exe
+[14:02:57] Processus terminé - Code: 0
+[14:02:57] ✓ Métadonnées appliquées
+[14:02:57] ✓ Créé: compte 1 photo33.jpg
+[14:02:57] Traitement: CNs6fR3F8be_01.jpg
+[14:02:57] ✓ ImageSharp : image traitée et sauvegardée (524768 bytes)
+[14:02:57] Exécution: exiftool.exe
+[14:03:00] Processus terminé - Code: 0
+[14:03:00] ✓ Métadonnées appliquées
+[14:03:00] ✓ Créé: compte 1 photo34.jpg
+[14:03:00] Traitement: CNs6fR3F8be_02.jpg
+[14:03:01] ✓ ImageSharp : image traitée et sauvegardée (499405 bytes)
+[14:03:01] Exécution: exiftool.exe
+[14:03:03] Processus terminé - Code: 0
+[14:03:03] ✓ Métadonnées appliquées
+[14:03:03] ✓ Créé: compte 1 photo35.jpg
+[14:03:03] Traitement: CNTPnC6lfhx_01.jpg
+[14:03:04] ✓ ImageSharp : image traitée et sauvegardée (308694 bytes)
+[14:03:04] Exécution: exiftool.exe
+[14:03:06] Processus terminé - Code: 0
+[14:03:06] ✓ Métadonnées appliquées
+[14:03:06] ✓ Créé: compte 1 photo36.jpg
+[14:03:06] Traitement: CNTPnC6lfhx_02.jpg
+[14:03:07] ✓ ImageSharp : image traitée et sauvegardée (265041 bytes)
+[14:03:07] Exécution: exiftool.exe
+[14:03:09] Processus terminé - Code: 0
+[14:03:09] ✓ Métadonnées appliquées
+[14:03:09] ✓ Créé: compte 1 photo37.jpg
+[14:03:09] Traitement: CNTPnC6lfhx_03.jpg
+[14:03:10] ✓ ImageSharp : image traitée et sauvegardée (364533 bytes)
+[14:03:10] Exécution: exiftool.exe
+[14:03:13] Processus terminé - Code: 0
+[14:03:13] ✓ Métadonnées appliquées
+[14:03:13] ✓ Créé: compte 1 photo38.jpg
+[14:03:13] Traitement: CNTPnC6lfhx_04.jpg
+[14:03:13] ✓ ImageSharp : image traitée et sauvegardée (289306 bytes)
+[14:03:13] Exécution: exiftool.exe
+[14:03:16] Processus terminé - Code: 0
+[14:03:16] ✓ Métadonnées appliquées
+[14:03:16] ✓ Créé: compte 1 photo39.jpg
+[14:03:16] Traitement: Co28hJGPq12.jpg
+[14:03:16] ✓ ImageSharp : image traitée et sauvegardée (274899 bytes)
+[14:03:16] Exécution: exiftool.exe
+[14:03:19] Processus terminé - Code: 0
+[14:03:19] ✓ Métadonnées appliquées
+[14:03:19] ✓ Créé: compte 1 photo40.jpg
+[14:03:19] Traitement: Cos0nHJvU-W_01.jpg
+[14:03:19] ✓ ImageSharp : image traitée et sauvegardée (274537 bytes)
+[14:03:19] Exécution: exiftool.exe
+[14:03:22] Processus terminé - Code: 0
+[14:03:22] ✓ Métadonnées appliquées
+[14:03:22] ✓ Créé: compte 1 photo41.jpg
+[14:03:22] Traitement: Cos0nHJvU-W_02.jpg
+[14:03:22] ✓ ImageSharp : image traitée et sauvegardée (273767 bytes)
+[14:03:22] Exécution: exiftool.exe
+[14:03:25] Processus terminé - Code: 0
+[14:03:25] ✓ Métadonnées appliquées
+[14:03:25] ✓ Créé: compte 1 photo42.jpg
+[14:03:25] Traitement: Cp067oAMlX__01.jpg
+[14:03:25] ✓ ImageSharp : image traitée et sauvegardée (324909 bytes)
+[14:03:25] Exécution: exiftool.exe
+[14:03:28] Processus terminé - Code: 0
+[14:03:28] ✓ Métadonnées appliquées
+[14:03:28] ✓ Créé: compte 1 photo43.jpg
+[14:03:28] Traitement: Cp067oAMlX__02.jpg
+[14:03:28] ✓ ImageSharp : image traitée et sauvegardée (213357 bytes)
+[14:03:28] Exécution: exiftool.exe
+[14:03:31] Processus terminé - Code: 0
+[14:03:31] ✓ Métadonnées appliquées
+[14:03:31] ✓ Créé: compte 1 photo44.jpg
+[14:03:31] Traitement: Cp067oAMlX__03.jpg
+[14:03:31] ✓ ImageSharp : image traitée et sauvegardée (188594 bytes)
+[14:03:31] Exécution: exiftool.exe
+[14:03:34] Processus terminé - Code: 0
+[14:03:34] ✓ Métadonnées appliquées
+[14:03:34] ✓ Créé: compte 1 photo45.jpg
+[14:03:34] Traitement: Cp067oAMlX__04.jpg
+[14:03:34] ✓ ImageSharp : image traitée et sauvegardée (190199 bytes)
+[14:03:34] Exécution: exiftool.exe
+[14:03:37] Processus terminé - Code: 0
+[14:03:37] ✓ Métadonnées appliquées
+[14:03:37] ✓ Créé: compte 1 photo46.jpg
+[14:03:37] Traitement: CqL7IUZv82o.jpg
+[14:03:37] ✓ ImageSharp : image traitée et sauvegardée (189259 bytes)
+[14:03:37] Exécution: exiftool.exe
+[14:03:40] Processus terminé - Code: 0
+[14:03:40] ✓ Métadonnées appliquées
+[14:03:40] ✓ Créé: compte 1 photo47.jpg
+[14:03:40] Traitement: CszbRiNP1Up_01.jpg
+[14:03:41] ✓ ImageSharp : image traitée et sauvegardée (174029 bytes)
+[14:03:41] Exécution: exiftool.exe
+[14:03:43] Processus terminé - Code: 0
+[14:03:43] ✓ Métadonnées appliquées
+[14:03:43] ✓ Créé: compte 1 photo48.jpg
+[14:03:43] Traitement: CszbRiNP1Up_02.jpg
+[14:03:44] ✓ ImageSharp : image traitée et sauvegardée (168305 bytes)
+[14:03:44] Exécution: exiftool.exe
+[14:03:46] Processus terminé - Code: 0
+[14:03:46] ✓ Métadonnées appliquées
+[14:03:46] ✓ Créé: compte 1 photo49.jpg
+[14:03:46] Traitement: CtuhQZIPoBr_01.jpg
+[14:03:47] ✓ ImageSharp : image traitée et sauvegardée (350238 bytes)
+[14:03:47] Exécution: exiftool.exe
+[14:03:50] Processus terminé - Code: 0
+[14:03:50] ✓ Métadonnées appliquées
+[14:03:50] ✓ Créé: compte 1 photo50.jpg
+[14:03:50] Traitement: CtuhQZIPoBr_02.jpg
+[14:03:50] ✓ ImageSharp : image traitée et sauvegardée (411663 bytes)
+[14:03:50] Exécution: exiftool.exe
+[14:03:53] Processus terminé - Code: 0
+[14:03:53] ✓ Métadonnées appliquées
+[14:03:53] ✓ Créé: compte 1 photo51.jpg
+[14:03:53] Traitement: Cv0ZTJavOe6_01.jpg
+[14:03:53] ✓ ImageSharp : image traitée et sauvegardée (245215 bytes)
+[14:03:53] Exécution: exiftool.exe
+[14:03:56] Processus terminé - Code: 0
+[14:03:56] ✓ Métadonnées appliquées
+[14:03:56] ✓ Créé: compte 1 photo52.jpg
+[14:03:56] Traitement: Cv0ZTJavOe6_02.jpg
+[14:03:56] ✓ ImageSharp : image traitée et sauvegardée (192867 bytes)
+[14:03:56] Exécution: exiftool.exe
+[14:03:59] Processus terminé - Code: 0
+[14:03:59] ✓ Métadonnées appliquées
+[14:03:59] ✓ Créé: compte 1 photo53.jpg
+[14:03:59] Traitement: Cv0ZTJavOe6_03.jpg
+[14:03:59] ✓ ImageSharp : image traitée et sauvegardée (173773 bytes)
+[14:03:59] Exécution: exiftool.exe
+[14:04:02] Processus terminé - Code: 0
+[14:04:02] ✓ Métadonnées appliquées
+[14:04:02] ✓ Créé: compte 1 photo54.jpg
+[14:04:02] Traitement: CW4Qc--NTTn_01.jpg
+[14:04:02] ✓ ImageSharp : image traitée et sauvegardée (183900 bytes)
+[14:04:02] Exécution: exiftool.exe
+[14:04:05] Processus terminé - Code: 0
+[14:04:05] ✓ Métadonnées appliquées
+[14:04:05] ✓ Créé: compte 1 photo55.jpg
+[14:04:05] Traitement: CW4Qc--NTTn_02.jpg
+[14:04:05] ✓ ImageSharp : image traitée et sauvegardée (235651 bytes)
+[14:04:05] Exécution: exiftool.exe
+[14:04:08] Processus terminé - Code: 0
+[14:04:08] ✓ Métadonnées appliquées
+[14:04:08] ✓ Créé: compte 1 photo56.jpg
+[14:04:08] Traitement: CW4Qc--NTTn_03.jpg
+[14:04:09] ✓ ImageSharp : image traitée et sauvegardée (148392 bytes)
+[14:04:09] Exécution: exiftool.exe
+[14:04:11] Processus terminé - Code: 0
+[14:04:11] ✓ Métadonnées appliquées
+[14:04:11] ✓ Créé: compte 1 photo57.jpg
+[14:04:11] Traitement: CwQbpnIxrbZ.jpg
+[14:04:12] ✓ ImageSharp : image traitée et sauvegardée (456651 bytes)
+[14:04:12] Exécution: exiftool.exe
+[14:04:14] Processus terminé - Code: 0
+[14:04:14] ✓ Métadonnées appliquées
+[14:04:14] ✓ Créé: compte 1 photo58.jpg
+[14:04:15] Traitement: CxL9MeNvA1g_01.jpg
+[14:04:15] ✓ ImageSharp : image traitée et sauvegardée (410271 bytes)
+[14:04:15] Exécution: exiftool.exe
+[14:04:18] Processus terminé - Code: 0
+[14:04:18] ✓ Métadonnées appliquées
+[14:04:18] ✓ Créé: compte 1 photo59.jpg
+[14:04:18] Traitement: CxL9MeNvA1g_02.jpg
+[14:04:18] ✓ ImageSharp : image traitée et sauvegardée (406218 bytes)
+[14:04:18] Exécution: exiftool.exe
+[14:04:21] Processus terminé - Code: 0
+[14:04:21] ✓ Métadonnées appliquées
+[14:04:21] ✓ Créé: compte 1 photo60.jpg
+[14:04:21] Traitement: CxL9MeNvA1g_03.jpg
+[14:04:21] ✓ ImageSharp : image traitée et sauvegardée (408315 bytes)
+[14:04:21] Exécution: exiftool.exe
+[14:04:24] Processus terminé - Code: 0
+[14:04:24] ✓ Métadonnées appliquées
+[14:04:24] ✓ Créé: compte 1 photo61.jpg
+[14:04:24] Traitement: CxOsK92RHyT.mp4
+[14:04:24] Exécution: ffprobe.exe
+[14:04:24] Processus terminé - Code: 0
+[14:04:24] Durée vidéo originale: 7,80s
+[14:04:24] Durée après crop: 7,69s
+[14:04:24] Timeout FFmpeg calculé: 120s
+[14:04:24] Caption #2/70
+[14:04:24] Caption: 
+While we’re… together, I love watching you
+Answer: B A N G E (13 1 14 7 5 decodes to letters)
+[14:04:24] Exécution: ffprobe.exe
+[14:04:24] Processus terminé - Code: 0
+[14:04:24] Caption config: 36px, 36 chars/line
+[14:04:24] ✓ Police : Segoe UI Emoji (Bold)
+[14:04:24] ✓ Caption PNG généré : 20906 octets
+[14:04:24] DEBUG Filtre complet: [0:v]rotate=0.001751:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:04:24] Musique #2/108: 1Bruno Mars - The Lazy Song (Official Music Video).mp3
+[14:04:24] Audio: 1Bruno Mars - The Lazy Song (Official Music Video).mp3
+[14:04:24] Exécution: ffprobe.exe
+[14:04:24] Processus terminé - Code: 0
+[14:04:24] Exécution: ffprobe.exe
+[14:04:24] Processus terminé - Code: 0
+[14:04:24] Durée musique: 199,0s, vidéo: 7,7s
+[14:04:24] Zone de recherche: 0s → 149,3s (max 75% de la chanson)
+[14:04:24] Analyse audio...
+[14:04:24] Exécution: ffmpeg.exe
+[14:04:24] ⚠ FFmpeg error: [AVFilterGraph @ 0000025e9da5c140] Error parsing a filter description around:
+[14:04:24] ⚠ FFmpeg error: [AVFilterGraph @ 0000025e9da5c140] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_66174d0d12ba409dbfb7a277337f3a97.txt' around:
+[14:04:24] ⚠ FFmpeg error: Error opening output file -.
+[14:04:24] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:04:24] Processus terminé - Code: -22
+[14:04:24] ⚠ Erreur détectée (code -22)
+[14:04:24] ⚠ Analyse insuffisante - démarrage optimisé
+[14:04:24] ✓ Démarrage à 29,9s (15% de la chanson)
+[14:04:24] Préparation audio...
+[14:04:24] Exécution: ffmpeg.exe
+[14:04:25] Processus terminé - Code: 0
+[14:04:25] ✓ Audio OK
+[14:04:25] Encodage FFmpeg...
+[14:04:25] Exécution: ffmpeg.exe
+[14:04:27] Processus terminé - Code: 0
+[14:04:27] ✓ Vidéo traitée avec succès
+[14:04:27] Exécution: exiftool.exe
+[14:04:29] Processus terminé - Code: 0
+[14:04:29] ✓ Métadonnées appliquées
+[14:04:29] ✓ Créé: compte 1 video2.mp4
+[14:04:29] Traitement: CxwADA-vo1o_01.jpg
+[14:04:29] ✓ ImageSharp : image traitée et sauvegardée (211094 bytes)
+[14:04:29] Exécution: exiftool.exe
+[14:04:32] Processus terminé - Code: 0
+[14:04:32] ✓ Métadonnées appliquées
+[14:04:32] ✓ Créé: compte 1 photo62.jpg
+[14:04:32] Traitement: CxwADA-vo1o_02.jpg
+[14:04:32] ✓ ImageSharp : image traitée et sauvegardée (256525 bytes)
+[14:04:32] Exécution: exiftool.exe
+[14:04:35] Processus terminé - Code: 0
+[14:04:35] ✓ Métadonnées appliquées
+[14:04:35] ✓ Créé: compte 1 photo63.jpg
+[14:04:35] Traitement: CxwADA-vo1o_03.jpg
+[14:04:35] ✓ ImageSharp : image traitée et sauvegardée (227553 bytes)
+[14:04:35] Exécution: exiftool.exe
+[14:04:38] Processus terminé - Code: 0
+[14:04:38] ✓ Métadonnées appliquées
+[14:04:38] ✓ Créé: compte 1 photo64.jpg
+[14:04:38] Traitement: Cy8y1ZVAVj9_01.jpg
+[14:04:38] ✓ ImageSharp : image traitée et sauvegardée (224928 bytes)
+[14:04:38] Exécution: exiftool.exe
+[14:04:41] Processus terminé - Code: 0
+[14:04:41] ✓ Métadonnées appliquées
+[14:04:41] ✓ Créé: compte 1 photo65.jpg
+[14:04:41] Traitement: Cy8y1ZVAVj9_02.jpg
+[14:04:42] ✓ ImageSharp : image traitée et sauvegardée (230509 bytes)
+[14:04:42] Exécution: exiftool.exe
+[14:04:44] Processus terminé - Code: 0
+[14:04:44] ✓ Métadonnées appliquées
+[14:04:44] ✓ Créé: compte 1 photo66.jpg
+[14:04:44] Traitement: Cy8y1ZVAVj9_03.jpg
+[14:04:45] ✓ ImageSharp : image traitée et sauvegardée (224111 bytes)
+[14:04:45] Exécution: exiftool.exe
+[14:04:47] Processus terminé - Code: 0
+[14:04:47] ✓ Métadonnées appliquées
+[14:04:47] ✓ Créé: compte 1 photo67.jpg
+[14:04:47] Traitement: CyG-BSCgo4E_01.jpg
+[14:04:47] ✓ ImageSharp : image traitée et sauvegardée (241539 bytes)
+[14:04:47] Exécution: exiftool.exe
+[14:04:50] Processus terminé - Code: 0
+[14:04:50] ✓ Métadonnées appliquées
+[14:04:50] ✓ Créé: compte 1 photo68.jpg
+[14:04:50] Traitement: CyG-BSCgo4E_02.jpg
+[14:04:50] ✓ ImageSharp : image traitée et sauvegardée (181626 bytes)
+[14:04:50] Exécution: exiftool.exe
+[14:04:53] Processus terminé - Code: 0
+[14:04:53] ✓ Métadonnées appliquées
+[14:04:53] ✓ Créé: compte 1 photo69.jpg
+[14:04:53] Traitement: CyG-BSCgo4E_03.jpg
+[14:04:53] ✓ ImageSharp : image traitée et sauvegardée (202221 bytes)
+[14:04:53] Exécution: exiftool.exe
+[14:04:56] Processus terminé - Code: 0
+[14:04:56] ✓ Métadonnées appliquées
+[14:04:56] ✓ Créé: compte 1 photo70.jpg
+[14:04:56] Traitement: CYM9zGrFB5c_01.jpg
+[14:04:56] ✓ ImageSharp : image traitée et sauvegardée (223728 bytes)
+[14:04:56] Exécution: exiftool.exe
+[14:04:59] Processus terminé - Code: 0
+[14:04:59] ✓ Métadonnées appliquées
+[14:04:59] ✓ Créé: compte 1 photo71.jpg
+[14:04:59] Traitement: CYM9zGrFB5c_02.jpg
+[14:05:00] ✓ ImageSharp : image traitée et sauvegardée (207704 bytes)
+[14:05:00] Exécution: exiftool.exe
+[14:05:02] Processus terminé - Code: 0
+[14:05:02] ✓ Métadonnées appliquées
+[14:05:02] ✓ Créé: compte 1 photo72.jpg
+[14:05:02] Traitement: CYM9zGrFB5c_03.jpg
+[14:05:02] ✓ ImageSharp : image traitée et sauvegardée (181915 bytes)
+[14:05:02] Exécution: exiftool.exe
+[14:05:05] Processus terminé - Code: 0
+[14:05:05] ✓ Métadonnées appliquées
+[14:05:05] ✓ Créé: compte 1 photo73.jpg
+[14:05:05] Traitement: CyWnWzzvBoH_01.jpg
+[14:05:06] ✓ ImageSharp : image traitée et sauvegardée (263372 bytes)
+[14:05:06] Exécution: exiftool.exe
+[14:05:08] Processus terminé - Code: 0
+[14:05:08] ✓ Métadonnées appliquées
+[14:05:08] ✓ Créé: compte 1 photo74.jpg
+[14:05:08] Traitement: CyWnWzzvBoH_02.jpg
+[14:05:09] ✓ ImageSharp : image traitée et sauvegardée (276634 bytes)
+[14:05:09] Exécution: exiftool.exe
+[14:05:11] Processus terminé - Code: 0
+[14:05:11] ✓ Métadonnées appliquées
+[14:05:11] ✓ Créé: compte 1 photo75.jpg
+[14:05:11] Traitement: DC10GVmxo8k.mp4
+[14:05:11] Exécution: ffprobe.exe
+[14:05:11] Processus terminé - Code: 0
+[14:05:11] Durée vidéo originale: 12,20s
+[14:05:11] Durée après crop: 12,15s
+[14:05:11] Timeout FFmpeg calculé: 126s
+[14:05:11] Caption #3/70
+[14:05:11] Caption: 
+Getting it on with a coworker now and then never hurts the company vibe 😈🥰
+[14:05:11] Exécution: ffprobe.exe
+[14:05:11] Processus terminé - Code: 0
+[14:05:11] Caption config: 36px, 36 chars/line
+[14:05:11] ✓ Police : Segoe UI Emoji (Bold)
+[14:05:11] ✓ Caption PNG généré : 18064 octets
+[14:05:11] DEBUG Filtre complet: [0:v]rotate=0.007302:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:05:11] Musique #3/108: 24kGoldn - Mood (Official Video) ft. iann dior.mp3
+[14:05:11] Audio: 24kGoldn - Mood (Official Video) ft. iann dior.mp3
+[14:05:11] Exécution: ffprobe.exe
+[14:05:11] Processus terminé - Code: 0
+[14:05:11] Exécution: ffprobe.exe
+[14:05:12] Processus terminé - Code: 0
+[14:05:12] Durée musique: 150,3s, vidéo: 12,2s
+[14:05:12] Zone de recherche: 0s → 112,7s (max 75% de la chanson)
+[14:05:12] Analyse audio...
+[14:05:12] Exécution: ffmpeg.exe
+[14:05:12] ⚠ FFmpeg error: [AVFilterGraph @ 000002d81b3b6fc0] Error parsing a filter description around:
+[14:05:12] ⚠ FFmpeg error: [AVFilterGraph @ 000002d81b3b6fc0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_ce84f542c3ae49c39866902424d551f0.txt' around:
+[14:05:12] ⚠ FFmpeg error: Error opening output file -.
+[14:05:12] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:05:12] Processus terminé - Code: -22
+[14:05:12] ⚠ Erreur détectée (code -22)
+[14:05:12] ⚠ Analyse insuffisante - démarrage optimisé
+[14:05:12] ✓ Démarrage à 22,5s (15% de la chanson)
+[14:05:12] Préparation audio...
+[14:05:12] Exécution: ffmpeg.exe
+[14:05:12] Processus terminé - Code: 0
+[14:05:12] ✓ Audio OK
+[14:05:12] Encodage FFmpeg...
+[14:05:12] Exécution: ffmpeg.exe
+[14:05:16] Processus terminé - Code: 0
+[14:05:17] ✓ Vidéo traitée avec succès
+[14:05:17] Exécution: exiftool.exe
+[14:05:19] Processus terminé - Code: 0
+[14:05:19] ✓ Métadonnées appliquées
+[14:05:20] ✓ Créé: compte 1 video3.mp4
+[14:05:20] Traitement: DCcAHYDxAlX_01.jpg
+[14:05:20] ✓ ImageSharp : image traitée et sauvegardée (370034 bytes)
+[14:05:20] Exécution: exiftool.exe
+[14:05:23] Processus terminé - Code: 0
+[14:05:23] ✓ Métadonnées appliquées
+[14:05:23] ✓ Créé: compte 1 photo76.jpg
+[14:05:23] Traitement: DCcAHYDxAlX_02.jpg
+[14:05:23] ✓ ImageSharp : image traitée et sauvegardée (488421 bytes)
+[14:05:23] Exécution: exiftool.exe
+[14:05:26] Processus terminé - Code: 0
+[14:05:26] ✓ Métadonnées appliquées
+[14:05:26] ✓ Créé: compte 1 photo77.jpg
+[14:05:26] Traitement: DCcAHYDxAlX_03.jpg
+[14:05:27] ✓ ImageSharp : image traitée et sauvegardée (483796 bytes)
+[14:05:27] Exécution: exiftool.exe
+[14:05:29] Processus terminé - Code: 0
+[14:05:29] ✓ Métadonnées appliquées
+[14:05:29] ✓ Créé: compte 1 photo78.jpg
+[14:05:29] Traitement: DCcAHYDxAlX_04.jpg
+[14:05:30] ✓ ImageSharp : image traitée et sauvegardée (396854 bytes)
+[14:05:30] Exécution: exiftool.exe
+[14:05:33] Processus terminé - Code: 0
+[14:05:33] ✓ Métadonnées appliquées
+[14:05:33] ✓ Créé: compte 1 photo79.jpg
+[14:05:33] Traitement: DCcAHYDxAlX_05.jpg
+[14:05:33] ✓ ImageSharp : image traitée et sauvegardée (514568 bytes)
+[14:05:33] Exécution: exiftool.exe
+[14:05:36] Processus terminé - Code: 0
+[14:05:36] ✓ Métadonnées appliquées
+[14:05:36] ✓ Créé: compte 1 photo80.jpg
+[14:05:36] Traitement: DChzINRyYNR.mp4
+[14:05:36] Exécution: ffprobe.exe
+[14:05:36] Processus terminé - Code: 0
+[14:05:36] Durée vidéo originale: 17,93s
+[14:05:36] Durée après crop: 17,87s
+[14:05:36] Timeout FFmpeg calculé: 143s
+[14:05:36] Caption #4/70
+[14:05:36] Caption: 
+Ranking from worst to best in bed 😏
+1 Aries 😬
+2 Taurus 😎
+3 Gemini 😜
+4 Cancer 😉
+5 Leo 😤
+6 Virgo 😇
+7 Libra 😍
+8 Scorpio 😈
+9 Sagittarius 🐵
+10 Capricorn 🤓
+11 Aquarius 😍
+12 Pisces 😚
+[14:05:36] Exécution: ffprobe.exe
+[14:05:36] Processus terminé - Code: 0
+[14:05:36] Caption config: 36px, 36 chars/line
+[14:05:36] ✓ Police : Segoe UI Emoji (Bold)
+[14:05:36] ✓ Caption PNG généré : 69513 octets
+[14:05:36] DEBUG Filtre complet: [0:v]rotate=-0.002727:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:05:36] Musique #4/108: 50 Cent - Candy Shop (Official Music Video) ft. Olivia.mp3
+[14:05:36] Audio: 50 Cent - Candy Shop (Official Music Video) ft. Olivia.mp3
+[14:05:36] Exécution: ffprobe.exe
+[14:05:37] Processus terminé - Code: 0
+[14:05:37] Exécution: ffprobe.exe
+[14:05:37] Processus terminé - Code: 0
+[14:05:37] Durée musique: 249,2s, vidéo: 17,9s
+[14:05:37] Zone de recherche: 0s → 186,9s (max 75% de la chanson)
+[14:05:37] Analyse audio...
+[14:05:37] Exécution: ffmpeg.exe
+[14:05:37] ⚠ FFmpeg error: [AVFilterGraph @ 00000254ac087180] Error parsing a filter description around:
+[14:05:37] ⚠ FFmpeg error: [AVFilterGraph @ 00000254ac087180] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_7155da4ed3024233bcfb586b9976a6ef.txt' around:
+[14:05:37] ⚠ FFmpeg error: Error opening output file -.
+[14:05:37] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:05:37] Processus terminé - Code: -22
+[14:05:37] ⚠ Erreur détectée (code -22)
+[14:05:37] ⚠ Analyse insuffisante - démarrage optimisé
+[14:05:37] ✓ Démarrage à 37,4s (15% de la chanson)
+[14:05:37] Préparation audio...
+[14:05:37] Exécution: ffmpeg.exe
+[14:05:38] Processus terminé - Code: 0
+[14:05:38] ✓ Audio OK
+[14:05:38] Encodage FFmpeg...
+[14:05:38] Exécution: ffmpeg.exe
+[14:05:44] Processus terminé - Code: 0
+[14:05:44] ✓ Vidéo traitée avec succès
+[14:05:44] Exécution: exiftool.exe
+[14:05:46] Processus terminé - Code: 0
+[14:05:46] ✓ Métadonnées appliquées
+[14:05:46] ✓ Créé: compte 1 video4.mp4
+[14:05:46] Traitement: DCZNDvPxEfZ.mp4
+[14:05:46] Exécution: ffprobe.exe
+[14:05:46] Processus terminé - Code: 0
+[14:05:46] Durée vidéo originale: 15,77s
+[14:05:46] Durée après crop: 15,65s
+[14:05:46] Timeout FFmpeg calculé: 136s
+[14:05:46] Caption #5/70
+[14:05:46] Caption: 
+When my neighbor comes over, I put on my hottest outfit, but swap V for F and O for I 😏
+(Becomes “do me”)
+[14:05:46] Exécution: ffprobe.exe
+[14:05:47] Processus terminé - Code: 0
+[14:05:47] Caption config: 36px, 36 chars/line
+[14:05:47] ✓ Police : Segoe UI Emoji (Bold)
+[14:05:47] ✓ Caption PNG généré : 23370 octets
+[14:05:47] DEBUG Filtre complet: [0:v]rotate=-0.007278:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:05:47] Musique #5/108: AColdplay - Adventure Of A Lifetime (Official Video).mp3
+[14:05:47] Audio: AColdplay - Adventure Of A Lifetime (Official Video).mp3
+[14:05:47] Exécution: ffprobe.exe
+[14:05:47] Processus terminé - Code: 0
+[14:05:47] Exécution: ffprobe.exe
+[14:05:47] Processus terminé - Code: 0
+[14:05:47] Durée musique: 315,6s, vidéo: 15,7s
+[14:05:47] Zone de recherche: 0s → 236,7s (max 75% de la chanson)
+[14:05:47] Analyse audio...
+[14:05:47] Exécution: ffmpeg.exe
+[14:05:47] ⚠ FFmpeg error: [AVFilterGraph @ 0000018030eca1c0] Error parsing a filter description around:
+[14:05:47] ⚠ FFmpeg error: [AVFilterGraph @ 0000018030eca1c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_64e27885fb5044ea893d5ffdff6b7e95.txt' around:
+[14:05:47] ⚠ FFmpeg error: Error opening output file -.
+[14:05:47] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:05:47] Processus terminé - Code: -22
+[14:05:47] ⚠ Erreur détectée (code -22)
+[14:05:47] ⚠ Analyse insuffisante - démarrage optimisé
+[14:05:47] ✓ Démarrage à 47,3s (15% de la chanson)
+[14:05:47] Préparation audio...
+[14:05:47] Exécution: ffmpeg.exe
+[14:05:48] Processus terminé - Code: 0
+[14:05:48] ✓ Audio OK
+[14:05:48] Encodage FFmpeg...
+[14:05:48] Exécution: ffmpeg.exe
+[14:05:55] Processus terminé - Code: 0
+[14:05:55] ✓ Vidéo traitée avec succès
+[14:05:55] Exécution: exiftool.exe
+[14:05:58] Processus terminé - Code: 0
+[14:05:58] ✓ Métadonnées appliquées
+[14:05:58] ✓ Créé: compte 1 video5.mp4
+[14:05:58] Traitement: DCZ_CzUyjPB.jpg
+[14:05:59] ✓ ImageSharp : image traitée et sauvegardée (249998 bytes)
+[14:05:59] Exécution: exiftool.exe
+[14:06:02] Processus terminé - Code: 0
+[14:06:02] ✓ Métadonnées appliquées
+[14:06:02] ✓ Créé: compte 1 photo81.jpg
+[14:06:02] Traitement: DDKd8aOxb8h.mp4
+[14:06:02] Exécution: ffprobe.exe
+[14:06:02] Processus terminé - Code: 0
+[14:06:02] Durée vidéo originale: 8,97s
+[14:06:02] Durée après crop: 8,86s
+[14:06:02] Timeout FFmpeg calculé: 120s
+[14:06:02] Caption #6/70
+[14:06:02] Caption: 
+Not sure I’m your type, but I’m ready to change your mind 😘
+[14:06:02] Exécution: ffprobe.exe
+[14:06:03] Processus terminé - Code: 0
+[14:06:03] Caption config: 36px, 36 chars/line
+[14:06:03] ✓ Police : Segoe UI Emoji (Bold)
+[14:06:03] ✓ Caption PNG généré : 13364 octets
+[14:06:03] DEBUG Filtre complet: [0:v]rotate=0.005241:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:06:03] Musique #6/108: Adele - Hello (Official Music Video).mp3
+[14:06:03] Audio: Adele - Hello (Official Music Video).mp3
+[14:06:03] Exécution: ffprobe.exe
+[14:06:03] Processus terminé - Code: 0
+[14:06:03] Exécution: ffprobe.exe
+[14:06:03] Processus terminé - Code: 0
+[14:06:03] Durée musique: 366,8s, vidéo: 8,9s
+[14:06:03] Zone de recherche: 0s → 275,1s (max 75% de la chanson)
+[14:06:03] Analyse audio...
+[14:06:03] Exécution: ffmpeg.exe
+[14:06:03] ⚠ FFmpeg error: [AVFilterGraph @ 000001a027a0a800] Error parsing a filter description around:
+[14:06:03] ⚠ FFmpeg error: [AVFilterGraph @ 000001a027a0a800] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_4d15e3afff6b4ed6823c0e7a471e7d74.txt' around:
+[14:06:03] ⚠ FFmpeg error: Error opening output file -.
+[14:06:03] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:06:03] Processus terminé - Code: -22
+[14:06:03] ⚠ Erreur détectée (code -22)
+[14:06:03] ⚠ Analyse insuffisante - démarrage optimisé
+[14:06:03] ✓ Démarrage à 55,0s (15% de la chanson)
+[14:06:03] Préparation audio...
+[14:06:03] Exécution: ffmpeg.exe
+[14:06:04] Processus terminé - Code: 0
+[14:06:04] ✓ Audio OK
+[14:06:04] Encodage FFmpeg...
+[14:06:04] Exécution: ffmpeg.exe
+[14:06:07] Processus terminé - Code: 0
+[14:06:07] ✓ Vidéo traitée avec succès
+[14:06:07] Exécution: exiftool.exe
+[14:06:10] Processus terminé - Code: 0
+[14:06:10] ✓ Métadonnées appliquées
+[14:06:10] ✓ Créé: compte 1 video6.mp4
+[14:06:10] Traitement: DFBiNt5y4x9.mp4
+[14:06:10] Exécution: ffprobe.exe
+[14:06:10] Processus terminé - Code: 0
+[14:06:10] Durée vidéo originale: 9,17s
+[14:06:10] Durée après crop: 9,06s
+[14:06:10] Timeout FFmpeg calculé: 120s
+[14:06:10] Caption #7/70
+[14:06:10] Caption: 
+What would you do if I invited you to a “private” photoshoot? 📸
+1- You pose with me, and we end up in nude artist mode 🎨
+2- You play photographer and zoom in on the good spots 😏
+3- You freak out and cancel (too shy?) 😬
+4- You bring your boys along? 😋
+[14:06:10] Exécution: ffprobe.exe
+[14:06:10] Processus terminé - Code: 0
+[14:06:10] Caption config: 36px, 36 chars/line
+[14:06:10] ✓ Police : Segoe UI Emoji (Bold)
+[14:06:10] ✓ Caption PNG généré : 55139 octets
+[14:06:10] DEBUG Filtre complet: [0:v]rotate=0.003460:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:06:10] Musique #7/108: ADoja Cat - Kiss Me More (Official Video) ft. SZA.mp3
+[14:06:10] Audio: ADoja Cat - Kiss Me More (Official Video) ft. SZA.mp3
+[14:06:10] Exécution: ffprobe.exe
+[14:06:10] Processus terminé - Code: 0
+[14:06:10] Exécution: ffprobe.exe
+[14:06:10] Processus terminé - Code: 0
+[14:06:10] Durée musique: 315,5s, vidéo: 9,1s
+[14:06:10] Zone de recherche: 0s → 236,6s (max 75% de la chanson)
+[14:06:10] Analyse audio...
+[14:06:10] Exécution: ffmpeg.exe
+[14:06:10] ⚠ FFmpeg error: [AVFilterGraph @ 00000232d8f371c0] Error parsing a filter description around:
+[14:06:10] ⚠ FFmpeg error: [AVFilterGraph @ 00000232d8f371c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_3c7e16240b3d4d4eba573c0a94223079.txt' around:
+[14:06:10] ⚠ FFmpeg error: Error opening output file -.
+[14:06:10] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:06:10] Processus terminé - Code: -22
+[14:06:10] ⚠ Erreur détectée (code -22)
+[14:06:10] ⚠ Analyse insuffisante - démarrage optimisé
+[14:06:10] ✓ Démarrage à 47,3s (15% de la chanson)
+[14:06:10] Préparation audio...
+[14:06:10] Exécution: ffmpeg.exe
+[14:06:11] Processus terminé - Code: 0
+[14:06:11] ✓ Audio OK
+[14:06:11] Encodage FFmpeg...
+[14:06:11] Exécution: ffmpeg.exe
+[14:06:14] Processus terminé - Code: 0
+[14:06:14] ✓ Vidéo traitée avec succès
+[14:06:14] Exécution: exiftool.exe
+[14:06:17] Processus terminé - Code: 0
+[14:06:17] ✓ Métadonnées appliquées
+[14:06:17] ✓ Créé: compte 1 video7.mp4
+[14:06:17] Traitement: DFF5MzyxJaJ.mp4
+[14:06:17] Exécution: ffprobe.exe
+[14:06:17] Processus terminé - Code: 0
+[14:06:17] Durée vidéo originale: 12,50s
+[14:06:17] Durée après crop: 12,43s
+[14:06:17] Timeout FFmpeg calculé: 127s
+[14:06:17] Caption #8/70
+[14:06:17] Caption: 
+My lips have a rule: they only open for guys who are worth it 😘
+[14:06:17] Exécution: ffprobe.exe
+[14:06:17] Processus terminé - Code: 0
+[14:06:17] Caption config: 36px, 36 chars/line
+[14:06:17] ✓ Police : Segoe UI Emoji (Bold)
+[14:06:17] ✓ Caption PNG généré : 14039 octets
+[14:06:17] DEBUG Filtre complet: [0:v]rotate=-0.006249:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:06:17] Musique #8/108: aKaty Perry - Dark Horse ft. Juicy J.mp3
+[14:06:17] Audio: aKaty Perry - Dark Horse ft. Juicy J.mp3
+[14:06:17] Exécution: ffprobe.exe
+[14:06:17] Processus terminé - Code: 0
+[14:06:17] Exécution: ffprobe.exe
+[14:06:17] Processus terminé - Code: 0
+[14:06:17] Durée musique: 225,0s, vidéo: 12,4s
+[14:06:17] Zone de recherche: 0s → 168,7s (max 75% de la chanson)
+[14:06:17] Analyse audio...
+[14:06:17] Exécution: ffmpeg.exe
+[14:06:17] ⚠ FFmpeg error: [AVFilterGraph @ 000001f8e3cda1c0] Error parsing a filter description around:
+[14:06:17] ⚠ FFmpeg error: [AVFilterGraph @ 000001f8e3cda1c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_d842bb60e8864110aa23681a83b5d51d.txt' around:
+[14:06:17] ⚠ FFmpeg error: Error opening output file -.
+[14:06:17] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:06:17] Processus terminé - Code: -22
+[14:06:17] ⚠ Erreur détectée (code -22)
+[14:06:17] ⚠ Analyse insuffisante - démarrage optimisé
+[14:06:17] ✓ Démarrage à 33,7s (15% de la chanson)
+[14:06:17] Préparation audio...
+[14:06:17] Exécution: ffmpeg.exe
+[14:06:18] Processus terminé - Code: 0
+[14:06:18] ✓ Audio OK
+[14:06:18] Encodage FFmpeg...
+[14:06:18] Exécution: ffmpeg.exe
+[14:06:25] Processus terminé - Code: 0
+[14:06:25] ✓ Vidéo traitée avec succès
+[14:06:25] Exécution: exiftool.exe
+[14:06:27] Processus terminé - Code: 0
+[14:06:27] ✓ Métadonnées appliquées
+[14:06:27] ✓ Créé: compte 1 video8.mp4
+[14:06:27] Traitement: DFvflkmSdVp_01.jpg
+[14:06:28] ✓ ImageSharp : image traitée et sauvegardée (240650 bytes)
+[14:06:28] Exécution: exiftool.exe
+[14:06:32] Processus terminé - Code: 0
+[14:06:32] ✓ Métadonnées appliquées
+[14:06:32] ✓ Créé: compte 1 photo82.jpg
+[14:06:32] Traitement: DFvflkmSdVp_02.jpg
+[14:06:33] ✓ ImageSharp : image traitée et sauvegardée (247143 bytes)
+[14:06:33] Exécution: exiftool.exe
+[14:06:37] Processus terminé - Code: 0
+[14:06:37] ✓ Métadonnées appliquées
+[14:06:37] ✓ Créé: compte 1 photo83.jpg
+[14:06:37] Traitement: DFvflkmSdVp_03.jpg
+[14:06:37] ✓ ImageSharp : image traitée et sauvegardée (201237 bytes)
+[14:06:37] Exécution: exiftool.exe
+[14:06:41] Processus terminé - Code: 0
+[14:06:41] ✓ Métadonnées appliquées
+[14:06:41] ✓ Créé: compte 1 photo84.jpg
+[14:06:41] Traitement: DG7_vDgxC6u.mp4
+[14:06:41] Exécution: ffprobe.exe
+[14:06:41] Processus terminé - Code: 0
+[14:06:41] Durée vidéo originale: 12,23s
+[14:06:41] Durée après crop: 12,15s
+[14:06:41] Timeout FFmpeg calculé: 126s
+[14:06:41] Caption #9/70
+[14:06:41] Caption: 
+I know a naughty joke… but it’s better told as a duo 😘
+[14:06:41] Exécution: ffprobe.exe
+[14:06:42] Processus terminé - Code: 0
+[14:06:42] Caption config: 36px, 36 chars/line
+[14:06:42] ✓ Police : Segoe UI Emoji (Bold)
+[14:06:42] ✓ Caption PNG généré : 12891 octets
+[14:06:42] DEBUG Filtre complet: [0:v]rotate=-0.008463:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:06:42] Musique #9/108: ALil Nas X - MONTERO (Call Me By Your Name) (Official Video).mp3
+[14:06:42] Audio: ALil Nas X - MONTERO (Call Me By Your Name) (Official Video).mp3
+[14:06:42] Exécution: ffprobe.exe
+[14:06:42] Processus terminé - Code: 0
+[14:06:42] Exécution: ffprobe.exe
+[14:06:42] Processus terminé - Code: 0
+[14:06:42] Durée musique: 189,8s, vidéo: 12,2s
+[14:06:42] Zone de recherche: 0s → 142,4s (max 75% de la chanson)
+[14:06:42] Analyse audio...
+[14:06:42] Exécution: ffmpeg.exe
+[14:06:42] ⚠ FFmpeg error: [AVFilterGraph @ 00000178ce32c5c0] Error parsing a filter description around:
+[14:06:42] ⚠ FFmpeg error: [AVFilterGraph @ 00000178ce32c5c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_29d68bcaed3d449088898aa724507835.txt' around:
+[14:06:42] ⚠ FFmpeg error: Error opening output file -.
+[14:06:42] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:06:42] Processus terminé - Code: -22
+[14:06:42] ⚠ Erreur détectée (code -22)
+[14:06:42] ⚠ Analyse insuffisante - démarrage optimisé
+[14:06:42] ✓ Démarrage à 28,5s (15% de la chanson)
+[14:06:42] Préparation audio...
+[14:06:42] Exécution: ffmpeg.exe
+[14:06:43] Processus terminé - Code: 0
+[14:06:43] ✓ Audio OK
+[14:06:43] Encodage FFmpeg...
+[14:06:43] Exécution: ffmpeg.exe
+[14:06:50] Processus terminé - Code: 0
+[14:06:50] ✓ Vidéo traitée avec succès
+[14:06:50] Exécution: exiftool.exe
+[14:06:52] Processus terminé - Code: 0
+[14:06:52] ✓ Métadonnées appliquées
+[14:06:52] ✓ Créé: compte 1 video9.mp4
+[14:06:52] Traitement: DGoXyZWyYgf_01.jpg
+[14:06:53] ✓ ImageSharp : image traitée et sauvegardée (256276 bytes)
+[14:06:53] Exécution: exiftool.exe
+[14:06:56] Processus terminé - Code: 0
+[14:06:56] ✓ Métadonnées appliquées
+[14:06:56] ✓ Créé: compte 1 photo85.jpg
+[14:06:56] Traitement: DGoXyZWyYgf_02.jpg
+[14:06:57] ✓ ImageSharp : image traitée et sauvegardée (287275 bytes)
+[14:06:57] Exécution: exiftool.exe
+[14:07:00] Processus terminé - Code: 0
+[14:07:00] ✓ Métadonnées appliquées
+[14:07:00] ✓ Créé: compte 1 photo86.jpg
+[14:07:00] Traitement: DGoXyZWyYgf_03.jpg
+[14:07:01] ✓ ImageSharp : image traitée et sauvegardée (293759 bytes)
+[14:07:01] Exécution: exiftool.exe
+[14:07:04] Processus terminé - Code: 0
+[14:07:04] ✓ Métadonnées appliquées
+[14:07:04] ✓ Créé: compte 1 photo87.jpg
+[14:07:04] Traitement: DGoXyZWyYgf_04.jpg
+[14:07:05] ✓ ImageSharp : image traitée et sauvegardée (439439 bytes)
+[14:07:05] Exécution: exiftool.exe
+[14:07:09] Processus terminé - Code: 0
+[14:07:09] ✓ Métadonnées appliquées
+[14:07:09] ✓ Créé: compte 1 photo88.jpg
+[14:07:09] Traitement: DGoXyZWyYgf_05.jpg
+[14:07:09] ✓ ImageSharp : image traitée et sauvegardée (293940 bytes)
+[14:07:09] Exécution: exiftool.exe
+[14:07:13] Processus terminé - Code: 0
+[14:07:13] ✓ Métadonnées appliquées
+[14:07:13] ✓ Créé: compte 1 photo89.jpg
+[14:07:13] Traitement: DGoXyZWyYgf_06.jpg
+[14:07:13] ✓ ImageSharp : image traitée et sauvegardée (175293 bytes)
+[14:07:13] Exécution: exiftool.exe
+[14:07:17] Processus terminé - Code: 0
+[14:07:17] ✓ Métadonnées appliquées
+[14:07:17] ✓ Créé: compte 1 photo90.jpg
+[14:07:17] Traitement: DHDwrlRxXaw.mp4
+[14:07:17] Exécution: ffprobe.exe
+[14:07:17] Processus terminé - Code: 0
+[14:07:17] Durée vidéo originale: 14,97s
+[14:07:17] Durée après crop: 14,88s
+[14:07:17] Timeout FFmpeg calculé: 134s
+[14:07:17] Caption #10/70
+[14:07:17] Caption: 
+If I say YES to everything for 24 hours, what 3 things would you ask for? 😏
+[14:07:17] Exécution: ffprobe.exe
+[14:07:17] Processus terminé - Code: 0
+[14:07:17] Caption config: 36px, 36 chars/line
+[14:07:17] ✓ Police : Segoe UI Emoji (Bold)
+[14:07:17] ✓ Caption PNG généré : 17624 octets
+[14:07:17] DEBUG Filtre complet: [0:v]rotate=0.005728:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:07:17] Musique #10/108: aMiley Cyrus - Midnight Sky (Official Video).mp3
+[14:07:17] Audio: aMiley Cyrus - Midnight Sky (Official Video).mp3
+[14:07:17] Exécution: ffprobe.exe
+[14:07:17] Processus terminé - Code: 0
+[14:07:17] Exécution: ffprobe.exe
+[14:07:17] Processus terminé - Code: 0
+[14:07:17] Durée musique: 222,8s, vidéo: 14,9s
+[14:07:17] Zone de recherche: 0s → 167,1s (max 75% de la chanson)
+[14:07:17] Analyse audio...
+[14:07:17] Exécution: ffmpeg.exe
+[14:07:17] ⚠ FFmpeg error: [AVFilterGraph @ 000001853c5bc300] Error parsing a filter description around:
+[14:07:17] ⚠ FFmpeg error: [AVFilterGraph @ 000001853c5bc300] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_af6ade532af04344b591f49badf036c7.txt' around:
+[14:07:17] ⚠ FFmpeg error: Error opening output file -.
+[14:07:17] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:07:17] Processus terminé - Code: -22
+[14:07:17] ⚠ Erreur détectée (code -22)
+[14:07:17] ⚠ Analyse insuffisante - démarrage optimisé
+[14:07:17] ✓ Démarrage à 33,4s (15% de la chanson)
+[14:07:17] Préparation audio...
+[14:07:17] Exécution: ffmpeg.exe
+[14:07:18] Processus terminé - Code: 0
+[14:07:18] ✓ Audio OK
+[14:07:18] Encodage FFmpeg...
+[14:07:18] Exécution: ffmpeg.exe
+[14:07:25] Processus terminé - Code: 0
+[14:07:25] ✓ Vidéo traitée avec succès
+[14:07:25] Exécution: exiftool.exe
+[14:07:27] Processus terminé - Code: 0
+[14:07:27] ✓ Métadonnées appliquées
+[14:07:27] ✓ Créé: compte 1 video10.mp4
+[14:07:27] Traitement: DHgjWKRxI6f.mp4
+[14:07:27] Exécution: ffprobe.exe
+[14:07:27] Processus terminé - Code: 0
+[14:07:27] Durée vidéo originale: 14,67s
+[14:07:27] Durée après crop: 14,53s
+[14:07:27] Timeout FFmpeg calculé: 133s
+[14:07:27] Caption #11/70
+[14:07:27] Caption: 
+While we’re… together, I love chatting
+Answer: C O U C H E (3 15 21 3 8 5 decodes to letters)
+[14:07:27] Exécution: ffprobe.exe
+[14:07:27] Processus terminé - Code: 0
+[14:07:27] Caption config: 36px, 36 chars/line
+[14:07:27] ✓ Police : Segoe UI Emoji (Bold)
+[14:07:27] ✓ Caption PNG généré : 19601 octets
+[14:07:27] DEBUG Filtre complet: [0:v]rotate=-0.003954:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:07:27] Musique #11/108: aPost Malone - Circles (Official Music Video).mp3
+[14:07:27] Audio: aPost Malone - Circles (Official Music Video).mp3
+[14:07:27] Exécution: ffprobe.exe
+[14:07:28] Processus terminé - Code: 0
+[14:07:28] Exécution: ffprobe.exe
+[14:07:28] Processus terminé - Code: 0
+[14:07:28] Durée musique: 226,3s, vidéo: 14,5s
+[14:07:28] Zone de recherche: 0s → 169,7s (max 75% de la chanson)
+[14:07:28] Analyse audio...
+[14:07:28] Exécution: ffmpeg.exe
+[14:07:28] ⚠ FFmpeg error: [AVFilterGraph @ 0000027bab87c300] Error parsing a filter description around:
+[14:07:28] ⚠ FFmpeg error: [AVFilterGraph @ 0000027bab87c300] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_af92a3f5c5f040ed91a0fae82c2cb200.txt' around:
+[14:07:28] ⚠ FFmpeg error: Error opening output file -.
+[14:07:28] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:07:28] Processus terminé - Code: -22
+[14:07:28] ⚠ Erreur détectée (code -22)
+[14:07:28] ⚠ Analyse insuffisante - démarrage optimisé
+[14:07:28] ✓ Démarrage à 33,9s (15% de la chanson)
+[14:07:28] Préparation audio...
+[14:07:28] Exécution: ffmpeg.exe
+[14:07:29] Processus terminé - Code: 0
+[14:07:29] ✓ Audio OK
+[14:07:29] Encodage FFmpeg...
+[14:07:29] Exécution: ffmpeg.exe
+[14:07:36] Processus terminé - Code: 0
+[14:07:36] ✓ Vidéo traitée avec succès
+[14:07:36] Exécution: exiftool.exe
+[14:07:38] Processus terminé - Code: 0
+[14:07:38] ✓ Métadonnées appliquées
+[14:07:38] ✓ Créé: compte 1 video11.mp4
+[14:07:38] Traitement: DHoiEn4S5Mp_01.jpg
+[14:07:39] ✓ ImageSharp : image traitée et sauvegardée (300984 bytes)
+[14:07:39] Exécution: exiftool.exe
+[14:07:42] Processus terminé - Code: 0
+[14:07:42] ✓ Métadonnées appliquées
+[14:07:42] ✓ Créé: compte 1 photo91.jpg
+[14:07:42] Traitement: DHoiEn4S5Mp_02.jpg
+[14:07:43] ✓ ImageSharp : image traitée et sauvegardée (299600 bytes)
+[14:07:43] Exécution: exiftool.exe
+[14:07:46] Processus terminé - Code: 0
+[14:07:46] ✓ Métadonnées appliquées
+[14:07:46] ✓ Créé: compte 1 photo92.jpg
+[14:07:46] Traitement: DHoiEn4S5Mp_03.jpg
+[14:07:47] ✓ ImageSharp : image traitée et sauvegardée (257848 bytes)
+[14:07:47] Exécution: exiftool.exe
+[14:07:50] Processus terminé - Code: 0
+[14:07:50] ✓ Métadonnées appliquées
+[14:07:50] ✓ Créé: compte 1 photo93.jpg
+[14:07:50] Traitement: DHoiEn4S5Mp_04.jpg
+[14:07:50] ✓ ImageSharp : image traitée et sauvegardée (285160 bytes)
+[14:07:50] Exécution: exiftool.exe
+[14:07:53] Processus terminé - Code: 0
+[14:07:53] ✓ Métadonnées appliquées
+[14:07:53] ✓ Créé: compte 1 photo94.jpg
+[14:07:53] Traitement: DHoiEn4S5Mp_05.jpg
+[14:07:54] ✓ ImageSharp : image traitée et sauvegardée (234647 bytes)
+[14:07:54] Exécution: exiftool.exe
+[14:07:57] Processus terminé - Code: 0
+[14:07:57] ✓ Métadonnées appliquées
+[14:07:57] ✓ Créé: compte 1 photo95.jpg
+[14:07:57] Traitement: DHoiEn4S5Mp_06.jpg
+[14:07:58] ✓ ImageSharp : image traitée et sauvegardée (279417 bytes)
+[14:07:58] Exécution: exiftool.exe
+[14:08:01] Processus terminé - Code: 0
+[14:08:01] ✓ Métadonnées appliquées
+[14:08:01] ✓ Créé: compte 1 photo96.jpg
+[14:08:01] Traitement: DHoiEn4S5Mp_07.jpg
+[14:08:02] ✓ ImageSharp : image traitée et sauvegardée (201680 bytes)
+[14:08:02] Exécution: exiftool.exe
+[14:08:05] Processus terminé - Code: 0
+[14:08:05] ✓ Métadonnées appliquées
+[14:08:05] ✓ Créé: compte 1 photo97.jpg
+[14:08:05] Traitement: DHtCVaixOZc.mp4
+[14:08:05] Exécution: ffprobe.exe
+[14:08:05] Processus terminé - Code: 0
+[14:08:05] Durée vidéo originale: 14,43s
+[14:08:05] Durée après crop: 14,33s
+[14:08:05] Timeout FFmpeg calculé: 132s
+[14:08:05] Caption #12/70
+[14:08:05] Caption: 
+What’s missing for me to be a 10/10? 😇
+[14:08:05] Exécution: ffprobe.exe
+[14:08:05] Processus terminé - Code: 0
+[14:08:05] Caption config: 36px, 36 chars/line
+[14:08:05] ✓ Police : Segoe UI Emoji (Bold)
+[14:08:05] ✓ Caption PNG généré : 9732 octets
+[14:08:05] DEBUG Filtre complet: [0:v]rotate=0.008460:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:08:05] Musique #12/108: Ariana Grande - positions (official video).mp3
+[14:08:05] Audio: Ariana Grande - positions (official video).mp3
+[14:08:05] Exécution: ffprobe.exe
+[14:08:06] Processus terminé - Code: 0
+[14:08:06] Exécution: ffprobe.exe
+[14:08:06] Processus terminé - Code: 0
+[14:08:06] Durée musique: 177,5s, vidéo: 14,3s
+[14:08:06] Zone de recherche: 0s → 133,1s (max 75% de la chanson)
+[14:08:06] Analyse audio...
+[14:08:06] Exécution: ffmpeg.exe
+[14:08:06] ⚠ FFmpeg error: [AVFilterGraph @ 00000155870bab40] Error parsing a filter description around:
+[14:08:06] ⚠ FFmpeg error: [AVFilterGraph @ 00000155870bab40] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_2d44b52f0b5b453c8da942be89d3e453.txt' around:
+[14:08:06] ⚠ FFmpeg error: Error opening output file -.
+[14:08:06] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:08:06] Processus terminé - Code: -22
+[14:08:06] ⚠ Erreur détectée (code -22)
+[14:08:06] ⚠ Analyse insuffisante - démarrage optimisé
+[14:08:06] ✓ Démarrage à 26,6s (15% de la chanson)
+[14:08:06] Préparation audio...
+[14:08:06] Exécution: ffmpeg.exe
+[14:08:07] Processus terminé - Code: 0
+[14:08:07] ✓ Audio OK
+[14:08:07] Encodage FFmpeg...
+[14:08:07] Exécution: ffmpeg.exe
+[14:08:13] Processus terminé - Code: 0
+[14:08:13] ✓ Vidéo traitée avec succès
+[14:08:13] Exécution: exiftool.exe
+[14:08:15] Processus terminé - Code: 0
+[14:08:15] ✓ Métadonnées appliquées
+[14:08:15] ✓ Créé: compte 1 video12.mp4
+[14:08:15] Traitement: DIj2M4HSGE_.mp4
+[14:08:15] Exécution: ffprobe.exe
+[14:08:15] Processus terminé - Code: 0
+[14:08:15] Durée vidéo originale: 14,13s
+[14:08:15] Durée après crop: 14,04s
+[14:08:15] Timeout FFmpeg calculé: 132s
+[14:08:15] Caption #13/70
+[14:08:15] Caption: 
+Today a guy told me: “We’re doing cheek kisses, but I’d love to add an ‘A’ before the ‘I’”
+(Explanation: “kiss” becomes “screw” in slang)
+[14:08:15] Exécution: ffprobe.exe
+[14:08:15] Processus terminé - Code: 0
+[14:08:15] Caption config: 36px, 36 chars/line
+[14:08:15] ✓ Police : Segoe UI Emoji (Bold)
+[14:08:15] ✓ Caption PNG généré : 26766 octets
+[14:08:15] DEBUG Filtre complet: [0:v]rotate=0.004770:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:08:15] Musique #13/108: ARihanna - Don't Stop The Music.mp3
+[14:08:15] Audio: ARihanna - Don't Stop The Music.mp3
+[14:08:15] Exécution: ffprobe.exe
+[14:08:15] Processus terminé - Code: 0
+[14:08:15] Exécution: ffprobe.exe
+[14:08:15] Processus terminé - Code: 0
+[14:08:15] Durée musique: 233,2s, vidéo: 14,0s
+[14:08:15] Zone de recherche: 0s → 174,9s (max 75% de la chanson)
+[14:08:15] Analyse audio...
+[14:08:15] Exécution: ffmpeg.exe
+[14:08:15] ⚠ FFmpeg error: [AVFilterGraph @ 00000226b75eabc0] Error parsing a filter description around:
+[14:08:15] ⚠ FFmpeg error: [AVFilterGraph @ 00000226b75eabc0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_f500856a0950473db8406530b0fc1607.txt' around:
+[14:08:15] ⚠ FFmpeg error: Error opening output file -.
+[14:08:15] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:08:15] Processus terminé - Code: -22
+[14:08:15] ⚠ Erreur détectée (code -22)
+[14:08:15] ⚠ Analyse insuffisante - démarrage optimisé
+[14:08:15] ✓ Démarrage à 35,0s (15% de la chanson)
+[14:08:15] Préparation audio...
+[14:08:16] Exécution: ffmpeg.exe
+[14:08:16] Processus terminé - Code: 0
+[14:08:16] ✓ Audio OK
+[14:08:16] Encodage FFmpeg...
+[14:08:16] Exécution: ffmpeg.exe
+[14:08:22] Processus terminé - Code: 0
+[14:08:22] ✓ Vidéo traitée avec succès
+[14:08:22] Exécution: exiftool.exe
+[14:08:24] Processus terminé - Code: 0
+[14:08:24] ✓ Métadonnées appliquées
+[14:08:25] ✓ Créé: compte 1 video13.mp4
+[14:08:25] Traitement: DIWGo3JRBya_01.jpg
+[14:08:25] ✓ ImageSharp : image traitée et sauvegardée (333203 bytes)
+[14:08:25] Exécution: exiftool.exe
+[14:08:28] Processus terminé - Code: 0
+[14:08:28] ✓ Métadonnées appliquées
+[14:08:28] ✓ Créé: compte 1 photo98.jpg
+[14:08:28] Traitement: DIWGo3JRBya_02.jpg
+[14:08:29] ✓ ImageSharp : image traitée et sauvegardée (430037 bytes)
+[14:08:29] Exécution: exiftool.exe
+[14:08:32] Processus terminé - Code: 0
+[14:08:32] ✓ Métadonnées appliquées
+[14:08:32] ✓ Créé: compte 1 photo99.jpg
+[14:08:32] Traitement: DIWGo3JRBya_03.jpg
+[14:08:33] ✓ ImageSharp : image traitée et sauvegardée (283856 bytes)
+[14:08:33] Exécution: exiftool.exe
+[14:08:36] Processus terminé - Code: 0
+[14:08:36] ✓ Métadonnées appliquées
+[14:08:36] ✓ Créé: compte 1 photo100.jpg
+[14:08:36] Traitement: DIWGo3JRBya_04.jpg
+[14:08:37] ✓ ImageSharp : image traitée et sauvegardée (331985 bytes)
+[14:08:37] Exécution: exiftool.exe
+[14:08:40] Processus terminé - Code: 0
+[14:08:40] ✓ Métadonnées appliquées
+[14:08:40] ✓ Créé: compte 1 photo101.jpg
+[14:08:40] Traitement: DIWGo3JRBya_05.jpg
+[14:08:41] ✓ ImageSharp : image traitée et sauvegardée (302708 bytes)
+[14:08:41] Exécution: exiftool.exe
+[14:08:45] Processus terminé - Code: 0
+[14:08:45] ✓ Métadonnées appliquées
+[14:08:45] ✓ Créé: compte 1 photo102.jpg
+[14:08:45] Traitement: DIWGo3JRBya_06.jpg
+[14:08:45] ✓ ImageSharp : image traitée et sauvegardée (315460 bytes)
+[14:08:45] Exécution: exiftool.exe
+[14:08:49] Processus terminé - Code: 0
+[14:08:49] ✓ Métadonnées appliquées
+[14:08:49] ✓ Créé: compte 1 photo103.jpg
+[14:08:49] Traitement: DIZmVhHSM-V.mp4
+[14:08:49] Exécution: ffprobe.exe
+[14:08:49] Processus terminé - Code: 0
+[14:08:49] Durée vidéo originale: 10,07s
+[14:08:49] Durée après crop: 9,98s
+[14:08:49] Timeout FFmpeg calculé: 120s
+[14:08:49] Caption #14/70
+[14:08:49] Caption: 
+Where you from? Careful, if you’re close, I’m sliding in your DMs 🥰
+[14:08:49] Exécution: ffprobe.exe
+[14:08:49] Processus terminé - Code: 0
+[14:08:49] Caption config: 36px, 36 chars/line
+[14:08:49] ✓ Police : Segoe UI Emoji (Bold)
+[14:08:49] ✓ Caption PNG généré : 15349 octets
+[14:08:49] DEBUG Filtre complet: [0:v]rotate=-0.002541:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:08:49] Musique #14/108: AThe Black Eyed Peas - Meet Me Halfway (Official Music Video).mp3
+[14:08:49] Audio: AThe Black Eyed Peas - Meet Me Halfway (Official Music Video).mp3
+[14:08:49] Exécution: ffprobe.exe
+[14:08:49] Processus terminé - Code: 0
+[14:08:49] Exécution: ffprobe.exe
+[14:08:49] Processus terminé - Code: 0
+[14:08:49] Durée musique: 289,3s, vidéo: 10,0s
+[14:08:49] Zone de recherche: 0s → 217,0s (max 75% de la chanson)
+[14:08:49] Analyse audio...
+[14:08:49] Exécution: ffmpeg.exe
+[14:08:49] ⚠ FFmpeg error: [AVFilterGraph @ 000002736bb4c900] Error parsing a filter description around:
+[14:08:49] ⚠ FFmpeg error: [AVFilterGraph @ 000002736bb4c900] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_686d3232b1cd4291bde1ee501ead5c61.txt' around:
+[14:08:49] ⚠ FFmpeg error: Error opening output file -.
+[14:08:49] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:08:49] Processus terminé - Code: -22
+[14:08:49] ⚠ Erreur détectée (code -22)
+[14:08:49] ⚠ Analyse insuffisante - démarrage optimisé
+[14:08:49] ✓ Démarrage à 43,4s (15% de la chanson)
+[14:08:49] Préparation audio...
+[14:08:49] Exécution: ffmpeg.exe
+[14:08:50] Processus terminé - Code: 0
+[14:08:50] ✓ Audio OK
+[14:08:50] Encodage FFmpeg...
+[14:08:50] Exécution: ffmpeg.exe
+[14:08:54] Processus terminé - Code: 0
+[14:08:54] ✓ Vidéo traitée avec succès
+[14:08:54] Exécution: exiftool.exe
+[14:08:56] Processus terminé - Code: 0
+[14:08:56] ✓ Métadonnées appliquées
+[14:08:56] ✓ Créé: compte 1 video14.mp4
+[14:08:56] Traitement: DK-hUS_Syr__01.jpg
+[14:08:57] ✓ ImageSharp : image traitée et sauvegardée (257553 bytes)
+[14:08:57] Exécution: exiftool.exe
+[14:09:00] Processus terminé - Code: 0
+[14:09:00] ✓ Métadonnées appliquées
+[14:09:00] ✓ Créé: compte 1 photo104.jpg
+[14:09:00] Traitement: DK-hUS_Syr__02.jpg
+[14:09:01] ✓ ImageSharp : image traitée et sauvegardée (192651 bytes)
+[14:09:01] Exécution: exiftool.exe
+[14:09:04] Processus terminé - Code: 0
+[14:09:04] ✓ Métadonnées appliquées
+[14:09:04] ✓ Créé: compte 1 photo105.jpg
+[14:09:04] Traitement: DK-hUS_Syr__03.jpg
+[14:09:05] ✓ ImageSharp : image traitée et sauvegardée (211399 bytes)
+[14:09:05] Exécution: exiftool.exe
+[14:09:08] Processus terminé - Code: 0
+[14:09:08] ✓ Métadonnées appliquées
+[14:09:08] ✓ Créé: compte 1 photo106.jpg
+[14:09:08] Traitement: DK-hUS_Syr__04.mp4
+[14:09:08] Exécution: ffprobe.exe
+[14:09:09] Processus terminé - Code: 0
+[14:09:09] Durée vidéo originale: 9,17s
+[14:09:09] Durée après crop: 9,08s
+[14:09:09] Timeout FFmpeg calculé: 120s
+[14:09:09] Caption #15/70
+[14:09:09] Caption: 
+POV: You just learned that you always make a liaison when a vowel follows a consonant… except for dad’s outfit and mom’s purchase 😅
+[14:09:09] Exécution: ffprobe.exe
+[14:09:09] Processus terminé - Code: 0
+[14:09:09] Caption config: 36px, 36 chars/line
+[14:09:09] ✓ Police : Segoe UI Emoji (Bold)
+[14:09:09] ✓ Caption PNG généré : 25793 octets
+[14:09:09] DEBUG Filtre complet: [0:v]rotate=0.007692:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:09:09] Musique #15/108: AThe Notorious B.I.G. - Hypnotize (Official Audio).mp3
+[14:09:09] Audio: AThe Notorious B.I.G. - Hypnotize (Official Audio).mp3
+[14:09:09] Exécution: ffprobe.exe
+[14:09:09] Processus terminé - Code: 0
+[14:09:09] Exécution: ffprobe.exe
+[14:09:09] Processus terminé - Code: 0
+[14:09:09] Durée musique: 230,1s, vidéo: 9,1s
+[14:09:09] Zone de recherche: 0s → 172,6s (max 75% de la chanson)
+[14:09:09] Analyse audio...
+[14:09:09] Exécution: ffmpeg.exe
+[14:09:09] ⚠ FFmpeg error: [AVFilterGraph @ 000002a04895b780] Error parsing a filter description around:
+[14:09:09] ⚠ FFmpeg error: [AVFilterGraph @ 000002a04895b780] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_bfbf70cc30c74ee1bc8c859fe8b283a5.txt' around:
+[14:09:09] ⚠ FFmpeg error: Error opening output file -.
+[14:09:09] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:09:09] Processus terminé - Code: -22
+[14:09:09] ⚠ Erreur détectée (code -22)
+[14:09:09] ⚠ Analyse insuffisante - démarrage optimisé
+[14:09:09] ✓ Démarrage à 34,5s (15% de la chanson)
+[14:09:09] Préparation audio...
+[14:09:09] Exécution: ffmpeg.exe
+[14:09:10] Processus terminé - Code: 0
+[14:09:10] ✓ Audio OK
+[14:09:10] Encodage FFmpeg...
+[14:09:10] Exécution: ffmpeg.exe
+[14:09:12] Processus terminé - Code: 0
+[14:09:12] ✓ Vidéo traitée avec succès
+[14:09:12] Exécution: exiftool.exe
+[14:09:15] Processus terminé - Code: 0
+[14:09:15] ✓ Métadonnées appliquées
+[14:09:15] ✓ Créé: compte 1 video15.mp4
+[14:09:15] Traitement: DK5KPI7ScbW.mp4
+[14:09:15] Exécution: ffprobe.exe
+[14:09:15] Processus terminé - Code: 0
+[14:09:15] Durée vidéo originale: 22,03s
+[14:09:15] Durée après crop: 21,93s
+[14:09:15] Timeout FFmpeg calculé: 155s
+[14:09:15] Caption #16/70
+[14:09:15] Caption: 
+Which emoji is you? 👀
+🔥: 15-16cm
+😳: 14-12cm
+🥵: 8-6cm
+🤭: 5-3cm
+[14:09:15] Exécution: ffprobe.exe
+[14:09:15] Processus terminé - Code: 0
+[14:09:15] Caption config: 36px, 36 chars/line
+[14:09:15] ✓ Police : Segoe UI Emoji (Bold)
+[14:09:15] ✓ Caption PNG généré : 26159 octets
+[14:09:15] DEBUG Filtre complet: [0:v]rotate=-0.007875:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:09:15] Musique #16/108: Avril Lavigne - Complicated (Official Video).mp3
+[14:09:15] Audio: Avril Lavigne - Complicated (Official Video).mp3
+[14:09:15] Exécution: ffprobe.exe
+[14:09:15] Processus terminé - Code: 0
+[14:09:15] Exécution: ffprobe.exe
+[14:09:16] Processus terminé - Code: 0
+[14:09:16] Durée musique: 253,3s, vidéo: 21,9s
+[14:09:16] Zone de recherche: 0s → 190,0s (max 75% de la chanson)
+[14:09:16] Analyse audio...
+[14:09:16] Exécution: ffmpeg.exe
+[14:09:16] ⚠ FFmpeg error: [AVFilterGraph @ 000001b55b7cae40] Error parsing a filter description around:
+[14:09:16] ⚠ FFmpeg error: [AVFilterGraph @ 000001b55b7cae40] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_a6016462954b41cfbf931518c1684c1e.txt' around:
+[14:09:16] ⚠ FFmpeg error: Error opening output file -.
+[14:09:16] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:09:16] Processus terminé - Code: -22
+[14:09:16] ⚠ Erreur détectée (code -22)
+[14:09:16] ⚠ Analyse insuffisante - démarrage optimisé
+[14:09:16] ✓ Démarrage à 38,0s (15% de la chanson)
+[14:09:16] Préparation audio...
+[14:09:16] Exécution: ffmpeg.exe
+[14:09:17] Processus terminé - Code: 0
+[14:09:17] ✓ Audio OK
+[14:09:17] Encodage FFmpeg...
+[14:09:17] Exécution: ffmpeg.exe
+[14:09:27] Processus terminé - Code: 0
+[14:09:27] ✓ Vidéo traitée avec succès
+[14:09:27] Exécution: exiftool.exe
+[14:09:29] Processus terminé - Code: 0
+[14:09:29] ✓ Métadonnées appliquées
+[14:09:29] ✓ Créé: compte 1 video16.mp4
+[14:09:29] Traitement: DK7BUGqgTg5.mp4
+[14:09:29] Exécution: ffprobe.exe
+[14:09:29] Processus terminé - Code: 0
+[14:09:29] Durée vidéo originale: 22,17s
+[14:09:29] Durée après crop: 22,14s
+[14:09:29] Timeout FFmpeg calculé: 156s
+[14:09:29] Caption #17/70
+[14:09:29] Caption: 
+When a guy knows how to do these 2 things:
+Treat me like a princess in public 😍😍
+Treat me like a 🐶 in private 😌
+Or like a 🐶 in public
+[14:09:29] Exécution: ffprobe.exe
+[14:09:29] Processus terminé - Code: 0
+[14:09:29] Caption config: 36px, 36 chars/line
+[14:09:29] ✓ Police : Segoe UI Emoji (Bold)
+[14:09:29] ✓ Caption PNG généré : 31314 octets
+[14:09:29] DEBUG Filtre complet: [0:v]rotate=-0.001350:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:09:29] Musique #17/108: AYoung Thug ＂Power＂.mp3
+[14:09:29] Audio: AYoung Thug ＂Power＂.mp3
+[14:09:29] Exécution: ffprobe.exe
+[14:09:30] Processus terminé - Code: 0
+[14:09:30] Exécution: ffprobe.exe
+[14:09:30] Processus terminé - Code: 0
+[14:09:30] Durée musique: 195,5s, vidéo: 22,1s
+[14:09:30] Zone de recherche: 0s → 146,7s (max 75% de la chanson)
+[14:09:30] Analyse audio...
+[14:09:30] Exécution: ffmpeg.exe
+[14:09:30] ⚠ FFmpeg error: [AVFilterGraph @ 000001e92549c8c0] Error parsing a filter description around:
+[14:09:30] ⚠ FFmpeg error: [AVFilterGraph @ 000001e92549c8c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_a89cc94c04054cbfa9505f3a899c2e71.txt' around:
+[14:09:30] ⚠ FFmpeg error: Error opening output file -.
+[14:09:30] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:09:30] Processus terminé - Code: -22
+[14:09:30] ⚠ Erreur détectée (code -22)
+[14:09:30] ⚠ Analyse insuffisante - démarrage optimisé
+[14:09:30] ✓ Démarrage à 29,3s (15% de la chanson)
+[14:09:30] Préparation audio...
+[14:09:30] Exécution: ffmpeg.exe
+[14:09:32] Processus terminé - Code: 0
+[14:09:32] ✓ Audio OK
+[14:09:32] Encodage FFmpeg...
+[14:09:32] Exécution: ffmpeg.exe
+[14:09:41] Processus terminé - Code: 0
+[14:09:41] ✓ Vidéo traitée avec succès
+[14:09:41] Exécution: exiftool.exe
+[14:09:43] Processus terminé - Code: 0
+[14:09:43] ✓ Métadonnées appliquées
+[14:09:43] ✓ Créé: compte 1 video17.mp4
+[14:09:43] Traitement: DK7u7x7ybxu.mp4
+[14:09:43] Exécution: ffprobe.exe
+[14:09:44] Processus terminé - Code: 0
+[14:09:44] Durée vidéo originale: 19,27s
+[14:09:44] Durée après crop: 19,25s
+[14:09:44] Timeout FFmpeg calculé: 147s
+[14:09:44] Caption #18/70
+[14:09:44] Caption: 
+I don’t drink, don’t smoke, don’t juggle 10 guys, don’t hit the club… Yup, girls like me exist… but apparently, we’re boring 🥺
+[14:09:44] Exécution: ffprobe.exe
+[14:09:44] Processus terminé - Code: 0
+[14:09:44] Caption config: 36px, 36 chars/line
+[14:09:44] ✓ Police : Segoe UI Emoji (Bold)
+[14:09:44] ✓ Caption PNG généré : 24458 octets
+[14:09:44] DEBUG Filtre complet: [0:v]rotate=-0.006073:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:09:44] Musique #18/108: BENEE - Sad Boiii (Lyrics).mp3
+[14:09:44] Audio: BENEE - Sad Boiii (Lyrics).mp3
+[14:09:44] Exécution: ffprobe.exe
+[14:09:44] Processus terminé - Code: 0
+[14:09:44] Exécution: ffprobe.exe
+[14:09:44] Processus terminé - Code: 0
+[14:09:44] Durée musique: 166,0s, vidéo: 19,2s
+[14:09:44] Zone de recherche: 0s → 124,5s (max 75% de la chanson)
+[14:09:44] Analyse audio...
+[14:09:44] Exécution: ffmpeg.exe
+[14:09:44] ⚠ FFmpeg error: [AVFilterGraph @ 00000226ca13a1c0] Error parsing a filter description around:
+[14:09:44] ⚠ FFmpeg error: [AVFilterGraph @ 00000226ca13a1c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_c8ed2adeded34fe1b8fdd6baf51dcca8.txt' around:
+[14:09:44] ⚠ FFmpeg error: Error opening output file -.
+[14:09:44] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:09:44] Processus terminé - Code: -22
+[14:09:44] ⚠ Erreur détectée (code -22)
+[14:09:44] ⚠ Analyse insuffisante - démarrage optimisé
+[14:09:44] ✓ Démarrage à 24,9s (15% de la chanson)
+[14:09:44] Préparation audio...
+[14:09:44] Exécution: ffmpeg.exe
+[14:09:46] Processus terminé - Code: 0
+[14:09:46] ✓ Audio OK
+[14:09:46] Encodage FFmpeg...
+[14:09:46] Exécution: ffmpeg.exe
+[14:09:54] Processus terminé - Code: 0
+[14:09:54] ✓ Vidéo traitée avec succès
+[14:09:54] Exécution: exiftool.exe
+[14:09:56] Processus terminé - Code: 0
+[14:09:56] ✓ Métadonnées appliquées
+[14:09:56] ✓ Créé: compte 1 video18.mp4
+[14:09:56] Traitement: DK9nkHdA2_V.mp4
+[14:09:56] Exécution: ffprobe.exe
+[14:09:56] Processus terminé - Code: 0
+[14:09:56] Durée vidéo originale: 14,50s
+[14:09:56] Durée après crop: 14,44s
+[14:09:56] Timeout FFmpeg calculé: 133s
+[14:09:56] Caption #19/70
+[14:09:56] Caption: 
+Real talk, could you say no to me? 😇
+[14:09:56] Exécution: ffprobe.exe
+[14:09:57] Processus terminé - Code: 0
+[14:09:57] Caption config: 36px, 36 chars/line
+[14:09:57] ✓ Police : Segoe UI Emoji (Bold)
+[14:09:57] ✓ Caption PNG généré : 8538 octets
+[14:09:57] DEBUG Filtre complet: [0:v]rotate=0.006438:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:09:57] Musique #19/108: Billie Eilish - Therefore I Am (Official Music Video).mp3
+[14:09:57] Audio: Billie Eilish - Therefore I Am (Official Music Video).mp3
+[14:09:57] Exécution: ffprobe.exe
+[14:09:57] Processus terminé - Code: 0
+[14:09:57] Exécution: ffprobe.exe
+[14:09:57] Processus terminé - Code: 0
+[14:09:57] Durée musique: 298,9s, vidéo: 14,4s
+[14:09:57] Zone de recherche: 0s → 224,2s (max 75% de la chanson)
+[14:09:57] Analyse audio...
+[14:09:57] Exécution: ffmpeg.exe
+[14:09:57] ⚠ FFmpeg error: [AVFilterGraph @ 000001dfab81aa80] Error parsing a filter description around:
+[14:09:57] ⚠ FFmpeg error: [AVFilterGraph @ 000001dfab81aa80] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_683ed5a73d85426ca25da87d4372b68e.txt' around:
+[14:09:57] ⚠ FFmpeg error: Error opening output file -.
+[14:09:57] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:09:57] Processus terminé - Code: -22
+[14:09:57] ⚠ Erreur détectée (code -22)
+[14:09:57] ⚠ Analyse insuffisante - démarrage optimisé
+[14:09:57] ✓ Démarrage à 44,8s (15% de la chanson)
+[14:09:57] Préparation audio...
+[14:09:57] Exécution: ffmpeg.exe
+[14:09:58] Processus terminé - Code: 0
+[14:09:58] ✓ Audio OK
+[14:09:58] Encodage FFmpeg...
+[14:09:58] Exécution: ffmpeg.exe
+[14:10:04] Processus terminé - Code: 0
+[14:10:04] ✓ Vidéo traitée avec succès
+[14:10:04] Exécution: exiftool.exe
+[14:10:06] Processus terminé - Code: 0
+[14:10:06] ✓ Métadonnées appliquées
+[14:10:06] ✓ Créé: compte 1 video19.mp4
+[14:10:06] Traitement: DL-ELRMMRbq_01.jpg
+[14:10:07] ✓ ImageSharp : image traitée et sauvegardée (295626 bytes)
+[14:10:07] Exécution: exiftool.exe
+[14:10:11] Processus terminé - Code: 0
+[14:10:11] ✓ Métadonnées appliquées
+[14:10:11] ✓ Créé: compte 1 photo107.jpg
+[14:10:11] Traitement: DL-ELRMMRbq_02.jpg
+[14:10:12] ✓ ImageSharp : image traitée et sauvegardée (269010 bytes)
+[14:10:12] Exécution: exiftool.exe
+[14:10:15] Processus terminé - Code: 0
+[14:10:15] ✓ Métadonnées appliquées
+[14:10:15] ✓ Créé: compte 1 photo108.jpg
+[14:10:15] Traitement: DL-ELRMMRbq_03.jpg
+[14:10:16] ✓ ImageSharp : image traitée et sauvegardée (287988 bytes)
+[14:10:16] Exécution: exiftool.exe
+[14:10:19] Processus terminé - Code: 0
+[14:10:19] ✓ Métadonnées appliquées
+[14:10:19] ✓ Créé: compte 1 photo109.jpg
+[14:10:19] Traitement: DL-ELRMMRbq_04.jpg
+[14:10:19] ✓ ImageSharp : image traitée et sauvegardée (285145 bytes)
+[14:10:19] Exécution: exiftool.exe
+[14:10:23] Processus terminé - Code: 0
+[14:10:23] ✓ Métadonnées appliquées
+[14:10:23] ✓ Créé: compte 1 photo110.jpg
+[14:10:23] Traitement: DL-ELRMMRbq_05.jpg
+[14:10:23] ✓ ImageSharp : image traitée et sauvegardée (285454 bytes)
+[14:10:23] Exécution: exiftool.exe
+[14:10:27] Processus terminé - Code: 0
+[14:10:27] ✓ Métadonnées appliquées
+[14:10:27] ✓ Créé: compte 1 photo111.jpg
+[14:10:27] Traitement: DL-ELRMMRbq_06.jpg
+[14:10:27] ✓ ImageSharp : image traitée et sauvegardée (167646 bytes)
+[14:10:27] Exécution: exiftool.exe
+[14:10:31] Processus terminé - Code: 0
+[14:10:31] ✓ Métadonnées appliquées
+[14:10:31] ✓ Créé: compte 1 photo112.jpg
+[14:10:31] Traitement: DL-ELRMMRbq_07.jpg
+[14:10:31] ✓ ImageSharp : image traitée et sauvegardée (374231 bytes)
+[14:10:31] Exécution: exiftool.exe
+[14:10:34] Processus terminé - Code: 0
+[14:10:34] ✓ Métadonnées appliquées
+[14:10:35] ✓ Créé: compte 1 photo113.jpg
+[14:10:35] Traitement: DL-ELRMMRbq_08.jpg
+[14:10:35] ✓ ImageSharp : image traitée et sauvegardée (445446 bytes)
+[14:10:35] Exécution: exiftool.exe
+[14:10:38] Processus terminé - Code: 0
+[14:10:38] ✓ Métadonnées appliquées
+[14:10:38] ✓ Créé: compte 1 photo114.jpg
+[14:10:38] Traitement: DL-ELRMMRbq_09.jpg
+[14:10:39] ✓ ImageSharp : image traitée et sauvegardée (240913 bytes)
+[14:10:39] Exécution: exiftool.exe
+[14:10:42] Processus terminé - Code: 0
+[14:10:42] ✓ Métadonnées appliquées
+[14:10:42] ✓ Créé: compte 1 photo115.jpg
+[14:10:42] Traitement: DL-ELRMMRbq_10.jpg
+[14:10:42] ✓ ImageSharp : image traitée et sauvegardée (307787 bytes)
+[14:10:42] Exécution: exiftool.exe
+[14:10:45] Processus terminé - Code: 0
+[14:10:45] ✓ Métadonnées appliquées
+[14:10:45] ✓ Créé: compte 1 photo116.jpg
+[14:10:45] Traitement: DLAPmh4sujW.mp4
+[14:10:45] Exécution: ffprobe.exe
+[14:10:46] Processus terminé - Code: 0
+[14:10:46] Durée vidéo originale: 10,97s
+[14:10:46] Durée après crop: 10,92s
+[14:10:46] Timeout FFmpeg calculé: 122s
+[14:10:46] Caption #20/70
+[14:10:46] Caption: 
+The perfect relationship is when you cry for 2 reasons:
+You’re so happy 😍
+You just gave him the deepest possible 😏
+[14:10:46] Exécution: ffprobe.exe
+[14:10:46] Processus terminé - Code: 0
+[14:10:46] Caption config: 36px, 36 chars/line
+[14:10:46] ✓ Police : Segoe UI Emoji (Bold)
+[14:10:46] ✓ Caption PNG généré : 27313 octets
+[14:10:46] DEBUG Filtre complet: [0:v]rotate=-0.004954:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:10:46] Musique #20/108: Britney Spears - Overprotected (Official HD Video).mp3
+[14:10:46] Audio: Britney Spears - Overprotected (Official HD Video).mp3
+[14:10:46] Exécution: ffprobe.exe
+[14:10:46] Processus terminé - Code: 0
+[14:10:46] Exécution: ffprobe.exe
+[14:10:46] Processus terminé - Code: 0
+[14:10:46] Durée musique: 234,4s, vidéo: 10,9s
+[14:10:46] Zone de recherche: 0s → 175,8s (max 75% de la chanson)
+[14:10:46] Analyse audio...
+[14:10:46] Exécution: ffmpeg.exe
+[14:10:46] ⚠ FFmpeg error: [AVFilterGraph @ 0000022267c6ac80] Error parsing a filter description around:
+[14:10:46] ⚠ FFmpeg error: [AVFilterGraph @ 0000022267c6ac80] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_30c96285f7594fc7965c8bcf85faedd4.txt' around:
+[14:10:46] ⚠ FFmpeg error: Error opening output file -.
+[14:10:46] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:10:46] Processus terminé - Code: -22
+[14:10:46] ⚠ Erreur détectée (code -22)
+[14:10:46] ⚠ Analyse insuffisante - démarrage optimisé
+[14:10:46] ✓ Démarrage à 35,2s (15% de la chanson)
+[14:10:46] Préparation audio...
+[14:10:46] Exécution: ffmpeg.exe
+[14:10:47] Processus terminé - Code: 0
+[14:10:47] ✓ Audio OK
+[14:10:47] Encodage FFmpeg...
+[14:10:47] Exécution: ffmpeg.exe
+[14:10:51] Processus terminé - Code: 0
+[14:10:51] ✓ Vidéo traitée avec succès
+[14:10:51] Exécution: exiftool.exe
+[14:10:53] Processus terminé - Code: 0
+[14:10:53] ✓ Métadonnées appliquées
+[14:10:53] ✓ Créé: compte 1 video20.mp4
+[14:10:53] Traitement: DLC3tThM8em.mp4
+[14:10:53] Exécution: ffprobe.exe
+[14:10:54] Processus terminé - Code: 0
+[14:10:54] Durée vidéo originale: 12,60s
+[14:10:54] Durée après crop: 12,58s
+[14:10:54] Timeout FFmpeg calculé: 127s
+[14:10:54] Caption #21/70
+[14:10:54] Caption: 
+While we’re… I love chatting
+Answer: B A I S E (2 1 9 19 5 decodes to letters)
+[14:10:54] Exécution: ffprobe.exe
+[14:10:54] Processus terminé - Code: 0
+[14:10:54] Caption config: 36px, 36 chars/line
+[14:10:54] ✓ Police : Segoe UI Emoji (Bold)
+[14:10:54] ✓ Caption PNG généré : 16716 octets
+[14:10:54] DEBUG Filtre complet: [0:v]rotate=-0.003864:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:10:54] Musique #21/108: Bruno Mars - 24K Magic (Official Music Video).mp3
+[14:10:54] Audio: Bruno Mars - 24K Magic (Official Music Video).mp3
+[14:10:54] Exécution: ffprobe.exe
+[14:10:54] Processus terminé - Code: 0
+[14:10:54] Exécution: ffprobe.exe
+[14:10:54] Processus terminé - Code: 0
+[14:10:54] Durée musique: 226,6s, vidéo: 12,6s
+[14:10:54] Zone de recherche: 0s → 170,0s (max 75% de la chanson)
+[14:10:54] Analyse audio...
+[14:10:54] Exécution: ffmpeg.exe
+[14:10:54] ⚠ FFmpeg error: [AVFilterGraph @ 0000021b8fe071c0] Error parsing a filter description around:
+[14:10:54] ⚠ FFmpeg error: [AVFilterGraph @ 0000021b8fe071c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_65aee42e8e8345e98493e63f84de6d0c.txt' around:
+[14:10:54] ⚠ FFmpeg error: Error opening output file -.
+[14:10:54] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:10:54] Processus terminé - Code: -22
+[14:10:54] ⚠ Erreur détectée (code -22)
+[14:10:54] ⚠ Analyse insuffisante - démarrage optimisé
+[14:10:54] ✓ Démarrage à 34,0s (15% de la chanson)
+[14:10:54] Préparation audio...
+[14:10:54] Exécution: ffmpeg.exe
+[14:10:55] Processus terminé - Code: 0
+[14:10:55] ✓ Audio OK
+[14:10:55] Encodage FFmpeg...
+[14:10:55] Exécution: ffmpeg.exe
+[14:11:00] Processus terminé - Code: 0
+[14:11:00] ✓ Vidéo traitée avec succès
+[14:11:00] Exécution: exiftool.exe
+[14:11:03] Processus terminé - Code: 0
+[14:11:03] ✓ Métadonnées appliquées
+[14:11:03] ✓ Créé: compte 1 video21.mp4
+[14:11:03] Traitement: DLc_rUZRHs4.mp4
+[14:11:03] Exécution: ffprobe.exe
+[14:11:03] Processus terminé - Code: 0
+[14:11:03] Durée vidéo originale: 11,27s
+[14:11:03] Durée après crop: 11,13s
+[14:11:03] Timeout FFmpeg calculé: 123s
+[14:11:03] Caption #22/70
+[14:11:03] Caption: 
+They say masks made of 💦 make your skin soft, and swallowing it boosts your lifespan, so why not try? 🙈
+[14:11:03] Exécution: ffprobe.exe
+[14:11:03] Processus terminé - Code: 0
+[14:11:03] Caption config: 36px, 36 chars/line
+[14:11:03] ✓ Police : Segoe UI Emoji (Bold)
+[14:11:03] ✓ Caption PNG généré : 22730 octets
+[14:11:03] DEBUG Filtre complet: [0:v]rotate=-0.004973:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:11:03] Musique #22/108: BTS (방탄소년단) 'Say Butter' Ft. Doja Cat Official Music Video.mp3
+[14:11:03] Audio: BTS (방탄소년단) 'Say Butter' Ft. Doja Cat Official Music Video.mp3
+[14:11:03] Exécution: ffprobe.exe
+[14:11:03] Processus terminé - Code: 0
+[14:11:03] Exécution: ffprobe.exe
+[14:11:04] Processus terminé - Code: 0
+[14:11:04] Durée musique: 195,7s, vidéo: 11,1s
+[14:11:04] Zone de recherche: 0s → 146,8s (max 75% de la chanson)
+[14:11:04] Analyse audio...
+[14:11:04] Exécution: ffmpeg.exe
+[14:11:04] ⚠ FFmpeg error: [AVFilterGraph @ 000002548fbbb880] Error parsing a filter description around:
+[14:11:04] ⚠ FFmpeg error: [AVFilterGraph @ 000002548fbbb880] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_e3ead8ea57b54f5fa3410dfd61a12c55.txt' around:
+[14:11:04] ⚠ FFmpeg error: Error opening output file -.
+[14:11:04] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:11:04] Processus terminé - Code: -22
+[14:11:04] ⚠ Erreur détectée (code -22)
+[14:11:04] ⚠ Analyse insuffisante - démarrage optimisé
+[14:11:04] ✓ Démarrage à 29,4s (15% de la chanson)
+[14:11:04] Préparation audio...
+[14:11:04] Exécution: ffmpeg.exe
+[14:11:04] Processus terminé - Code: 0
+[14:11:04] ✓ Audio OK
+[14:11:04] Encodage FFmpeg...
+[14:11:04] Exécution: ffmpeg.exe
+[14:11:10] Processus terminé - Code: 0
+[14:11:10] ✓ Vidéo traitée avec succès
+[14:11:10] Exécution: exiftool.exe
+[14:11:12] Processus terminé - Code: 0
+[14:11:12] ✓ Métadonnées appliquées
+[14:11:12] ✓ Créé: compte 1 video22.mp4
+[14:11:12] Traitement: DLfwhU9S4vB.mp4
+[14:11:12] Exécution: ffprobe.exe
+[14:11:12] Processus terminé - Code: 0
+[14:11:12] Durée vidéo originale: 16,53s
+[14:11:12] Durée après crop: 16,50s
+[14:11:12] Timeout FFmpeg calculé: 139s
+[14:11:12] Caption #23/70
+[14:11:12] Caption: 
+A millionaire ‘cause I’m hot, a mess ‘cause I got a cute 🍑, now swap ‘il’ for ‘ss’ 😏
+[14:11:12] Exécution: ffprobe.exe
+[14:11:13] Processus terminé - Code: 0
+[14:11:13] Caption config: 36px, 36 chars/line
+[14:11:13] ✓ Police : Segoe UI Emoji (Bold)
+[14:11:13] ✓ Caption PNG généré : 17826 octets
+[14:11:13] DEBUG Filtre complet: [0:v]rotate=-0.002762:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:11:13] Musique #23/108: Calvin Harris - Bounce (feat. Kelis) [Radio Edit].mp3
+[14:11:13] Audio: Calvin Harris - Bounce (feat. Kelis) [Radio Edit].mp3
+[14:11:13] Exécution: ffprobe.exe
+[14:11:13] Processus terminé - Code: 0
+[14:11:13] Exécution: ffprobe.exe
+[14:11:13] Processus terminé - Code: 0
+[14:11:13] Durée musique: 218,7s, vidéo: 16,5s
+[14:11:13] Zone de recherche: 0s → 164,0s (max 75% de la chanson)
+[14:11:13] Analyse audio...
+[14:11:13] Exécution: ffmpeg.exe
+[14:11:13] ⚠ FFmpeg error: [AVFilterGraph @ 000002173175a400] Error parsing a filter description around:
+[14:11:13] ⚠ FFmpeg error: [AVFilterGraph @ 000002173175a400] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_861db60b915949d082a35280eca516e0.txt' around:
+[14:11:13] ⚠ FFmpeg error: Error opening output file -.
+[14:11:13] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:11:13] Processus terminé - Code: -22
+[14:11:13] ⚠ Erreur détectée (code -22)
+[14:11:13] ⚠ Analyse insuffisante - démarrage optimisé
+[14:11:13] ✓ Démarrage à 32,8s (15% de la chanson)
+[14:11:13] Préparation audio...
+[14:11:13] Exécution: ffmpeg.exe
+[14:11:14] Processus terminé - Code: 0
+[14:11:14] ✓ Audio OK
+[14:11:14] Encodage FFmpeg...
+[14:11:14] Exécution: ffmpeg.exe
+[14:11:22] Processus terminé - Code: 0
+[14:11:22] ✓ Vidéo traitée avec succès
+[14:11:22] Exécution: exiftool.exe
+[14:11:24] Processus terminé - Code: 0
+[14:11:24] ✓ Métadonnées appliquées
+[14:11:24] ✓ Créé: compte 1 video23.mp4
+[14:11:24] Traitement: DLFxhjFsDiA.mp4
+[14:11:24] Exécution: ffprobe.exe
+[14:11:24] Processus terminé - Code: 0
+[14:11:24] Durée vidéo originale: 6,80s
+[14:11:24] Durée après crop: 6,72s
+[14:11:24] Timeout FFmpeg calculé: 120s
+[14:11:24] Caption #24/70
+[14:11:24] Caption: 
+If you can read this backwards, you deserve a pic 😳
+You deserve to receive a photo ‘cause you’re as gentle as I like
+[14:11:24] Exécution: ffprobe.exe
+[14:11:24] Processus terminé - Code: 0
+[14:11:24] Caption config: 36px, 36 chars/line
+[14:11:24] ✓ Police : Segoe UI Emoji (Bold)
+[14:11:24] ✓ Caption PNG généré : 24083 octets
+[14:11:24] DEBUG Filtre complet: [0:v]rotate=0.005622:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:11:24] Musique #24/108: Cardi B - WAP feat. Megan Thee Stallion [Official Music Video].mp3
+[14:11:24] Audio: Cardi B - WAP feat. Megan Thee Stallion [Official Music Video].mp3
+[14:11:24] Exécution: ffprobe.exe
+[14:11:24] Processus terminé - Code: 0
+[14:11:24] Exécution: ffprobe.exe
+[14:11:24] Processus terminé - Code: 0
+[14:11:24] Durée musique: 252,3s, vidéo: 6,7s
+[14:11:24] Zone de recherche: 0s → 189,2s (max 75% de la chanson)
+[14:11:24] Analyse audio...
+[14:11:24] Exécution: ffmpeg.exe
+[14:11:25] ⚠ FFmpeg error: [AVFilterGraph @ 00000263533ab300] Error parsing a filter description around:
+[14:11:25] ⚠ FFmpeg error: [AVFilterGraph @ 00000263533ab300] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_782132ee699a434581d7a49b08aba389.txt' around:
+[14:11:25] ⚠ FFmpeg error: Error opening output file -.
+[14:11:25] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:11:25] Processus terminé - Code: -22
+[14:11:25] ⚠ Erreur détectée (code -22)
+[14:11:25] ⚠ Analyse insuffisante - démarrage optimisé
+[14:11:25] ✓ Démarrage à 37,8s (15% de la chanson)
+[14:11:25] Préparation audio...
+[14:11:25] Exécution: ffmpeg.exe
+[14:11:25] Processus terminé - Code: 0
+[14:11:25] ✓ Audio OK
+[14:11:25] Encodage FFmpeg...
+[14:11:25] Exécution: ffmpeg.exe
+[14:11:28] Processus terminé - Code: 0
+[14:11:28] ✓ Vidéo traitée avec succès
+[14:11:28] Exécution: exiftool.exe
+[14:11:30] Processus terminé - Code: 0
+[14:11:30] ✓ Métadonnées appliquées
+[14:11:30] ✓ Créé: compte 1 video24.mp4
+[14:11:30] Traitement: DLImyQ4SPpR.mp4
+[14:11:30] Exécution: ffprobe.exe
+[14:11:30] Processus terminé - Code: 0
+[14:11:30] Durée vidéo originale: 17,70s
+[14:11:30] Durée après crop: 17,58s
+[14:11:30] Timeout FFmpeg calculé: 142s
+[14:11:30] Caption #25/70
+[14:11:30] Caption: 
+If we spend 2 hours together, what’s your pick? 😯
+1- Netflix 👀
+2- Dinner out 🥰
+3- Drinks and deep talks 🍻
+4- Or we… 🔞
+[14:11:30] Exécution: ffprobe.exe
+[14:11:30] Processus terminé - Code: 0
+[14:11:30] Caption config: 36px, 36 chars/line
+[14:11:30] ✓ Police : Segoe UI Emoji (Bold)
+[14:11:30] ✓ Caption PNG généré : 36100 octets
+[14:11:30] DEBUG Filtre complet: [0:v]rotate=0.006011:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:11:30] Musique #25/108: Childish Gambino - Feels Like Summer (Official Video).mp3
+[14:11:30] Audio: Childish Gambino - Feels Like Summer (Official Video).mp3
+[14:11:30] Exécution: ffprobe.exe
+[14:11:31] Processus terminé - Code: 0
+[14:11:31] Exécution: ffprobe.exe
+[14:11:31] Processus terminé - Code: 0
+[14:11:31] Durée musique: 285,7s, vidéo: 17,6s
+[14:11:31] Zone de recherche: 0s → 214,3s (max 75% de la chanson)
+[14:11:31] Analyse audio...
+[14:11:31] Exécution: ffmpeg.exe
+[14:11:31] ⚠ FFmpeg error: [AVFilterGraph @ 0000029f31ef6f80] Error parsing a filter description around:
+[14:11:31] ⚠ FFmpeg error: [AVFilterGraph @ 0000029f31ef6f80] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_49b666123229403ca061aa57b2d97915.txt' around:
+[14:11:31] ⚠ FFmpeg error: Error opening output file -.
+[14:11:31] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:11:31] Processus terminé - Code: -22
+[14:11:31] ⚠ Erreur détectée (code -22)
+[14:11:31] ⚠ Analyse insuffisante - démarrage optimisé
+[14:11:31] ✓ Démarrage à 42,9s (15% de la chanson)
+[14:11:31] Préparation audio...
+[14:11:31] Exécution: ffmpeg.exe
+[14:11:32] Processus terminé - Code: 0
+[14:11:32] ✓ Audio OK
+[14:11:32] Encodage FFmpeg...
+[14:11:32] Exécution: ffmpeg.exe
+[14:11:40] Processus terminé - Code: 0
+[14:11:40] ✓ Vidéo traitée avec succès
+[14:11:40] Exécution: exiftool.exe
+[14:11:42] Processus terminé - Code: 0
+[14:11:42] ✓ Métadonnées appliquées
+[14:11:42] ✓ Créé: compte 1 video25.mp4
+[14:11:42] Traitement: DLkWTiks_wz.mp4
+[14:11:42] Exécution: ffprobe.exe
+[14:11:43] Processus terminé - Code: 0
+[14:11:43] Durée vidéo originale: 15,33s
+[14:11:43] Durée après crop: 15,26s
+[14:11:43] Timeout FFmpeg calculé: 135s
+[14:11:43] Caption #26/70
+[14:11:43] Caption: 
+If you’re a genius, solve this: 4 + 4 ÷ 4
+(Answer: 5)
+[14:11:43] Exécution: ffprobe.exe
+[14:11:43] Processus terminé - Code: 0
+[14:11:43] Caption config: 36px, 36 chars/line
+[14:11:43] ✓ Police : Segoe UI Emoji (Bold)
+[14:11:43] ✓ Caption PNG généré : 11287 octets
+[14:11:43] DEBUG Filtre complet: [0:v]rotate=0.001032:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:11:43] Musique #26/108: Chris Lake, Ragie Ban - ＂Toxic＂ (Official Visualizer).mp3
+[14:11:43] Audio: Chris Lake, Ragie Ban - ＂Toxic＂ (Official Visualizer).mp3
+[14:11:43] Exécution: ffprobe.exe
+[14:11:43] Processus terminé - Code: 0
+[14:11:43] Exécution: ffprobe.exe
+[14:11:43] Processus terminé - Code: 0
+[14:11:43] Durée musique: 165,0s, vidéo: 15,3s
+[14:11:43] Zone de recherche: 0s → 123,8s (max 75% de la chanson)
+[14:11:43] Analyse audio...
+[14:11:43] Exécution: ffmpeg.exe
+[14:11:43] ⚠ FFmpeg error: [AVFilterGraph @ 000001b81793b780] Error parsing a filter description around:
+[14:11:43] ⚠ FFmpeg error: [AVFilterGraph @ 000001b81793b780] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_7f7bc8efe6cf4b8cb5e84421dc244f47.txt' around:
+[14:11:43] ⚠ FFmpeg error: Error opening output file -.
+[14:11:43] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:11:43] Processus terminé - Code: -22
+[14:11:43] ⚠ Erreur détectée (code -22)
+[14:11:43] ⚠ Analyse insuffisante - démarrage optimisé
+[14:11:43] ✓ Démarrage à 24,8s (15% de la chanson)
+[14:11:43] Préparation audio...
+[14:11:43] Exécution: ffmpeg.exe
+[14:11:45] Processus terminé - Code: 0
+[14:11:45] ✓ Audio OK
+[14:11:45] Encodage FFmpeg...
+[14:11:45] Exécution: ffmpeg.exe
+[14:11:52] Processus terminé - Code: 0
+[14:11:52] ✓ Vidéo traitée avec succès
+[14:11:52] Exécution: exiftool.exe
+[14:11:54] Processus terminé - Code: 0
+[14:11:54] ✓ Métadonnées appliquées
+[14:11:54] ✓ Créé: compte 1 video26.mp4
+[14:11:54] Traitement: DLurC1csKJy.mp4
+[14:11:54] Exécution: ffprobe.exe
+[14:11:55] Processus terminé - Code: 0
+[14:11:55] Durée vidéo originale: 9,70s
+[14:11:55] Durée après crop: 9,56s
+[14:11:55] Timeout FFmpeg calculé: 120s
+[14:11:55] Caption #27/70
+[14:11:55] Caption: 
+Giving a little treat to coworkers during break strengthens team vibes 😌
+[14:11:55] Exécution: ffprobe.exe
+[14:11:55] Processus terminé - Code: 0
+[14:11:55] Caption config: 36px, 36 chars/line
+[14:11:55] ✓ Police : Segoe UI Emoji (Bold)
+[14:11:55] ✓ Caption PNG généré : 14362 octets
+[14:11:55] DEBUG Filtre complet: [0:v]rotate=0.002375:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:11:55] Musique #27/108: Coldplay - Paradise (Official Video).mp3
+[14:11:55] Audio: Coldplay - Paradise (Official Video).mp3
+[14:11:55] Exécution: ffprobe.exe
+[14:11:55] Processus terminé - Code: 0
+[14:11:55] Exécution: ffprobe.exe
+[14:11:55] Processus terminé - Code: 0
+[14:11:55] Durée musique: 260,0s, vidéo: 9,6s
+[14:11:55] Zone de recherche: 0s → 195,0s (max 75% de la chanson)
+[14:11:55] Analyse audio...
+[14:11:55] Exécution: ffmpeg.exe
+[14:11:55] ⚠ FFmpeg error: [AVFilterGraph @ 0000025244cbb740] Error parsing a filter description around:
+[14:11:55] ⚠ FFmpeg error: [AVFilterGraph @ 0000025244cbb740] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_ce54e3f3e17e45b7b1d5048665f8e56a.txt' around:
+[14:11:55] ⚠ FFmpeg error: Error opening output file -.
+[14:11:55] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:11:55] Processus terminé - Code: -22
+[14:11:55] ⚠ Erreur détectée (code -22)
+[14:11:55] ⚠ Analyse insuffisante - démarrage optimisé
+[14:11:55] ✓ Démarrage à 39,0s (15% de la chanson)
+[14:11:55] Préparation audio...
+[14:11:55] Exécution: ffmpeg.exe
+[14:11:56] Processus terminé - Code: 0
+[14:11:56] ✓ Audio OK
+[14:11:56] Encodage FFmpeg...
+[14:11:56] Exécution: ffmpeg.exe
+[14:11:59] Processus terminé - Code: 0
+[14:11:59] ✓ Vidéo traitée avec succès
+[14:11:59] Exécution: exiftool.exe
+[14:12:02] Processus terminé - Code: 0
+[14:12:02] ✓ Métadonnées appliquées
+[14:12:02] ✓ Créé: compte 1 video27.mp4
+[14:12:02] Traitement: DLVOuecMs7m.mp4
+[14:12:02] Exécution: ffprobe.exe
+[14:12:02] Processus terminé - Code: 0
+[14:12:02] Durée vidéo originale: 8,13s
+[14:12:02] Durée après crop: 8,06s
+[14:12:02] Timeout FFmpeg calculé: 120s
+[14:12:02] Caption #28/70
+[14:12:02] Caption: 
+Read only the caps…
+J E V E U X Q U E T U M E L I C E (I want you to lick me)
+[14:12:02] Exécution: ffprobe.exe
+[14:12:02] Processus terminé - Code: 0
+[14:12:02] Caption config: 36px, 36 chars/line
+[14:12:02] ✓ Police : Segoe UI Emoji (Bold)
+[14:12:02] ✓ Caption PNG généré : 16451 octets
+[14:12:02] DEBUG Filtre complet: [0:v]rotate=0.004925:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:12:02] Musique #28/108: Cosmic Fonk (feat. Rude Jude, Ferdi) (Intro).mp3
+[14:12:02] Audio: Cosmic Fonk (feat. Rude Jude, Ferdi) (Intro).mp3
+[14:12:02] Exécution: ffprobe.exe
+[14:12:02] Processus terminé - Code: 0
+[14:12:02] Exécution: ffprobe.exe
+[14:12:02] Processus terminé - Code: 0
+[14:12:02] Durée musique: 94,8s, vidéo: 8,1s
+[14:12:02] Zone de recherche: 0s → 71,1s (max 75% de la chanson)
+[14:12:02] Analyse audio...
+[14:12:02] Exécution: ffmpeg.exe
+[14:12:02] ⚠ FFmpeg error: [AVFilterGraph @ 000001b121f2b340] Error parsing a filter description around:
+[14:12:02] ⚠ FFmpeg error: [AVFilterGraph @ 000001b121f2b340] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_636debaf7d9743c688c5c708a81277de.txt' around:
+[14:12:02] ⚠ FFmpeg error: Error opening output file -.
+[14:12:02] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:12:02] Processus terminé - Code: -22
+[14:12:02] ⚠ Erreur détectée (code -22)
+[14:12:02] ⚠ Analyse insuffisante - démarrage optimisé
+[14:12:02] ✓ Démarrage à 14,2s (15% de la chanson)
+[14:12:02] Préparation audio...
+[14:12:02] Exécution: ffmpeg.exe
+[14:12:03] Processus terminé - Code: 0
+[14:12:03] ✓ Audio OK
+[14:12:03] Encodage FFmpeg...
+[14:12:03] Exécution: ffmpeg.exe
+[14:12:06] Processus terminé - Code: 0
+[14:12:06] ✓ Vidéo traitée avec succès
+[14:12:06] Exécution: exiftool.exe
+[14:12:09] Processus terminé - Code: 0
+[14:12:09] ✓ Métadonnées appliquées
+[14:12:09] ✓ Créé: compte 1 video28.mp4
+[14:12:09] Traitement: DLxMckkMeDG_01.jpg
+[14:12:10] ✓ ImageSharp : image traitée et sauvegardée (244888 bytes)
+[14:12:10] Exécution: exiftool.exe
+[14:12:13] Processus terminé - Code: 0
+[14:12:13] ✓ Métadonnées appliquées
+[14:12:13] ✓ Créé: compte 1 photo117.jpg
+[14:12:13] Traitement: DLxMckkMeDG_02.jpg
+[14:12:14] ✓ ImageSharp : image traitée et sauvegardée (222785 bytes)
+[14:12:14] Exécution: exiftool.exe
+[14:12:17] Processus terminé - Code: 0
+[14:12:17] ✓ Métadonnées appliquées
+[14:12:17] ✓ Créé: compte 1 photo118.jpg
+[14:12:17] Traitement: DLxMckkMeDG_03.jpg
+[14:12:18] ✓ ImageSharp : image traitée et sauvegardée (287673 bytes)
+[14:12:18] Exécution: exiftool.exe
+[14:12:21] Processus terminé - Code: 0
+[14:12:21] ✓ Métadonnées appliquées
+[14:12:21] ✓ Créé: compte 1 photo119.jpg
+[14:12:21] Traitement: DLxMckkMeDG_04.jpg
+[14:12:22] ✓ ImageSharp : image traitée et sauvegardée (294413 bytes)
+[14:12:22] Exécution: exiftool.exe
+[14:12:25] Processus terminé - Code: 0
+[14:12:25] ✓ Métadonnées appliquées
+[14:12:25] ✓ Créé: compte 1 photo120.jpg
+[14:12:25] Traitement: DLXR45xg37k.mp4
+[14:12:25] Exécution: ffprobe.exe
+[14:12:25] Processus terminé - Code: 0
+[14:12:25] Durée vidéo originale: 13,23s
+[14:12:25] Durée après crop: 13,09s
+[14:12:25] Timeout FFmpeg calculé: 129s
+[14:12:25] Caption #29/70
+[14:12:25] Caption: 
+When I tell him “I’ll beat you in a fight,” but two fingers calm me down 🙄
+[14:12:25] Exécution: ffprobe.exe
+[14:12:25] Processus terminé - Code: 0
+[14:12:25] Caption config: 36px, 36 chars/line
+[14:12:25] ✓ Police : Segoe UI Emoji (Bold)
+[14:12:25] ✓ Caption PNG généré : 16804 octets
+[14:12:25] DEBUG Filtre complet: [0:v]rotate=-0.003074:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:12:25] Musique #29/108: Cup of Coffee.mp3
+[14:12:25] Audio: Cup of Coffee.mp3
+[14:12:25] Exécution: ffprobe.exe
+[14:12:25] Processus terminé - Code: 0
+[14:12:25] Exécution: ffprobe.exe
+[14:12:26] Processus terminé - Code: 0
+[14:12:26] Durée musique: 109,2s, vidéo: 13,1s
+[14:12:26] Zone de recherche: 0s → 81,9s (max 75% de la chanson)
+[14:12:26] Analyse audio...
+[14:12:26] Exécution: ffmpeg.exe
+[14:12:26] ⚠ FFmpeg error: [AVFilterGraph @ 00000154734c9cc0] Error parsing a filter description around:
+[14:12:26] ⚠ FFmpeg error: [AVFilterGraph @ 00000154734c9cc0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_033fbaef745842e4b854c9269b9783a2.txt' around:
+[14:12:26] ⚠ FFmpeg error: Error opening output file -.
+[14:12:26] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:12:26] Processus terminé - Code: -22
+[14:12:26] ⚠ Erreur détectée (code -22)
+[14:12:26] ⚠ Analyse insuffisante - démarrage optimisé
+[14:12:26] ✓ Démarrage à 16,4s (15% de la chanson)
+[14:12:26] Préparation audio...
+[14:12:26] Exécution: ffmpeg.exe
+[14:12:27] Processus terminé - Code: 0
+[14:12:27] ✓ Audio OK
+[14:12:27] Encodage FFmpeg...
+[14:12:27] Exécution: ffmpeg.exe
+[14:12:33] Processus terminé - Code: 0
+[14:12:33] ✓ Vidéo traitée avec succès
+[14:12:33] Exécution: exiftool.exe
+[14:12:35] Processus terminé - Code: 0
+[14:12:35] ✓ Métadonnées appliquées
+[14:12:35] ✓ Créé: compte 1 video29.mp4
+[14:12:35] Traitement: DM2tirxMnkk.mp4
+[14:12:35] Exécution: ffprobe.exe
+[14:12:35] Processus terminé - Code: 0
+[14:12:35] Durée vidéo originale: 14,60s
+[14:12:35] Durée après crop: 14,51s
+[14:12:35] Timeout FFmpeg calculé: 133s
+[14:12:35] Caption #30/70
+[14:12:35] Caption: 
+What would you do if we did a “who cracks first” challenge in bed? 🛏️
+1- You win easy and make me beg 🔥
+2- You lose on purpose to let me take charge 😈
+3- You suggest wild rules to spice it up 🎲
+4- You say no game… not before marriage! 👰♀️
+[14:12:35] Exécution: ffprobe.exe
+[14:12:35] Processus terminé - Code: 0
+[14:12:35] Caption config: 36px, 36 chars/line
+[14:12:35] ✓ Police : Segoe UI Emoji (Bold)
+[14:12:35] ✓ Caption PNG généré : 54693 octets
+[14:12:35] DEBUG Filtre complet: [0:v]rotate=-0.001713:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:12:35] Musique #30/108: Dabeull - Come Over feat Le Flex.mp3
+[14:12:35] Audio: Dabeull - Come Over feat Le Flex.mp3
+[14:12:35] Exécution: ffprobe.exe
+[14:12:35] Processus terminé - Code: 0
+[14:12:35] Exécution: ffprobe.exe
+[14:12:36] Processus terminé - Code: 0
+[14:12:36] Durée musique: 224,0s, vidéo: 14,5s
+[14:12:36] Zone de recherche: 0s → 168,0s (max 75% de la chanson)
+[14:12:36] Analyse audio...
+[14:12:36] Exécution: ffmpeg.exe
+[14:12:36] ⚠ FFmpeg error: [AVFilterGraph @ 0000019ac75db1c0] Error parsing a filter description around:
+[14:12:36] ⚠ FFmpeg error: [AVFilterGraph @ 0000019ac75db1c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_3f4c6d6608a5417cb19189c60d7d3667.txt' around:
+[14:12:36] ⚠ FFmpeg error: Error opening output file -.
+[14:12:36] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:12:36] Processus terminé - Code: -22
+[14:12:36] ⚠ Erreur détectée (code -22)
+[14:12:36] ⚠ Analyse insuffisante - démarrage optimisé
+[14:12:36] ✓ Démarrage à 33,6s (15% de la chanson)
+[14:12:36] Préparation audio...
+[14:12:36] Exécution: ffmpeg.exe
+[14:12:37] Processus terminé - Code: 0
+[14:12:37] ✓ Audio OK
+[14:12:37] Encodage FFmpeg...
+[14:12:37] Exécution: ffmpeg.exe
+[14:12:43] Processus terminé - Code: 0
+[14:12:43] ✓ Vidéo traitée avec succès
+[14:12:43] Exécution: exiftool.exe
+[14:12:45] Processus terminé - Code: 0
+[14:12:45] ✓ Métadonnées appliquées
+[14:12:45] ✓ Créé: compte 1 video30.mp4
+[14:12:45] Traitement: DM5kbgRsISP.mp4
+[14:12:45] Exécution: ffprobe.exe
+[14:12:46] Processus terminé - Code: 0
+[14:12:46] Durée vidéo originale: 9,67s
+[14:12:46] Durée après crop: 9,65s
+[14:12:46] Timeout FFmpeg calculé: 120s
+[14:12:46] Caption #31/70
+[14:12:46] Caption: 
+Let’s fight, but swap punches for thrusts 😏
+[14:12:46] Exécution: ffprobe.exe
+[14:12:46] Processus terminé - Code: 0
+[14:12:46] Caption config: 36px, 36 chars/line
+[14:12:46] ✓ Police : Segoe UI Emoji (Bold)
+[14:12:46] ✓ Caption PNG généré : 10602 octets
+[14:12:46] DEBUG Filtre complet: [0:v]rotate=0.005858:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:12:46] Musique #31/108: Dabeull - DX7 feat Holybrune.mp3
+[14:12:46] Audio: Dabeull - DX7 feat Holybrune.mp3
+[14:12:46] Exécution: ffprobe.exe
+[14:12:46] Processus terminé - Code: 0
+[14:12:46] Exécution: ffprobe.exe
+[14:12:46] Processus terminé - Code: 0
+[14:12:46] Durée musique: 244,7s, vidéo: 9,6s
+[14:12:46] Zone de recherche: 0s → 183,5s (max 75% de la chanson)
+[14:12:46] Analyse audio...
+[14:12:46] Exécution: ffmpeg.exe
+[14:12:46] ⚠ FFmpeg error: [AVFilterGraph @ 0000029f259ea180] Error parsing a filter description around:
+[14:12:46] ⚠ FFmpeg error: [AVFilterGraph @ 0000029f259ea180] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_50f0cafe851443fe906b01becfd216f0.txt' around:
+[14:12:46] ⚠ FFmpeg error: Error opening output file -.
+[14:12:46] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:12:46] Processus terminé - Code: -22
+[14:12:46] ⚠ Erreur détectée (code -22)
+[14:12:46] ⚠ Analyse insuffisante - démarrage optimisé
+[14:12:46] ✓ Démarrage à 36,7s (15% de la chanson)
+[14:12:46] Préparation audio...
+[14:12:46] Exécution: ffmpeg.exe
+[14:12:47] Processus terminé - Code: 0
+[14:12:47] ✓ Audio OK
+[14:12:47] Encodage FFmpeg...
+[14:12:47] Exécution: ffmpeg.exe
+[14:12:50] Processus terminé - Code: 0
+[14:12:51] ✓ Vidéo traitée avec succès
+[14:12:51] Exécution: exiftool.exe
+[14:12:53] Processus terminé - Code: 0
+[14:12:53] ✓ Métadonnées appliquées
+[14:12:53] ✓ Créé: compte 1 video31.mp4
+[14:12:53] Traitement: DM8qVnxyjyK.mp4
+[14:12:53] Exécution: ffprobe.exe
+[14:12:53] Processus terminé - Code: 0
+[14:12:53] Durée vidéo originale: 9,90s
+[14:12:53] Durée après crop: 9,87s
+[14:12:53] Timeout FFmpeg calculé: 120s
+[14:12:53] Caption #32/70
+[14:12:53] Caption: 
+If you can read this backwards, you deserve to see all my private stuff 😳
+Just send me a msg
+[14:12:53] Exécution: ffprobe.exe
+[14:12:53] Processus terminé - Code: 0
+[14:12:53] Caption config: 36px, 36 chars/line
+[14:12:53] ✓ Police : Segoe UI Emoji (Bold)
+[14:12:53] ✓ Caption PNG généré : 18965 octets
+[14:12:53] DEBUG Filtre complet: [0:v]rotate=0.000240:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:12:53] Musique #32/108: Doja Cat - Say So (Official Video).mp3
+[14:12:53] Audio: Doja Cat - Say So (Official Video).mp3
+[14:12:53] Exécution: ffprobe.exe
+[14:12:53] Processus terminé - Code: 0
+[14:12:53] Exécution: ffprobe.exe
+[14:12:54] Processus terminé - Code: 0
+[14:12:54] Durée musique: 235,6s, vidéo: 9,9s
+[14:12:54] Zone de recherche: 0s → 176,7s (max 75% de la chanson)
+[14:12:54] Analyse audio...
+[14:12:54] Exécution: ffmpeg.exe
+[14:12:54] ⚠ FFmpeg error: [AVFilterGraph @ 000001b22ef8bd80] Error parsing a filter description around:
+[14:12:54] ⚠ FFmpeg error: [AVFilterGraph @ 000001b22ef8bd80] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_3143e4f8452d48a5bf2957f7cff02f90.txt' around:
+[14:12:54] ⚠ FFmpeg error: Error opening output file -.
+[14:12:54] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:12:54] Processus terminé - Code: -22
+[14:12:54] ⚠ Erreur détectée (code -22)
+[14:12:54] ⚠ Analyse insuffisante - démarrage optimisé
+[14:12:54] ✓ Démarrage à 35,3s (15% de la chanson)
+[14:12:54] Préparation audio...
+[14:12:54] Exécution: ffmpeg.exe
+[14:12:55] Processus terminé - Code: 0
+[14:12:55] ✓ Audio OK
+[14:12:55] Encodage FFmpeg...
+[14:12:55] Exécution: ffmpeg.exe
+[14:12:59] Processus terminé - Code: 0
+[14:12:59] ✓ Vidéo traitée avec succès
+[14:12:59] Exécution: exiftool.exe
+[14:13:01] Processus terminé - Code: 0
+[14:13:01] ✓ Métadonnées appliquées
+[14:13:01] ✓ Créé: compte 1 video32.mp4
+[14:13:01] Traitement: DMBDneRxKHM.mp4
+[14:13:01] Exécution: ffprobe.exe
+[14:13:01] Processus terminé - Code: 0
+[14:13:01] Durée vidéo originale: 8,73s
+[14:13:01] Durée après crop: 8,68s
+[14:13:01] Timeout FFmpeg calculé: 120s
+[14:13:01] Caption #33/70
+[14:13:01] Caption: 
+Little 🎁 for whoever reads this backwards… 🤫
+My body says hello, my gaze says good day 🤫
+[14:13:01] Exécution: ffprobe.exe
+[14:13:01] Processus terminé - Code: 0
+[14:13:01] Caption config: 36px, 36 chars/line
+[14:13:01] ✓ Police : Segoe UI Emoji (Bold)
+[14:13:01] ✓ Caption PNG généré : 23373 octets
+[14:13:01] DEBUG Filtre complet: [0:v]rotate=-0.000453:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:13:01] Musique #33/108: Dua Lipa - Don't Start Now (Official Music Video).mp3
+[14:13:01] Audio: Dua Lipa - Don't Start Now (Official Music Video).mp3
+[14:13:01] Exécution: ffprobe.exe
+[14:13:01] Processus terminé - Code: 0
+[14:13:01] Exécution: ffprobe.exe
+[14:13:02] Processus terminé - Code: 0
+[14:13:02] Durée musique: 181,1s, vidéo: 8,7s
+[14:13:02] Zone de recherche: 0s → 135,8s (max 75% de la chanson)
+[14:13:02] Analyse audio...
+[14:13:02] Exécution: ffmpeg.exe
+[14:13:02] ⚠ FFmpeg error: [AVFilterGraph @ 0000019f1a07c140] Error parsing a filter description around:
+[14:13:02] ⚠ FFmpeg error: [AVFilterGraph @ 0000019f1a07c140] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_37a35907a0b643ddbab93966c9884def.txt' around:
+[14:13:02] ⚠ FFmpeg error: Error opening output file -.
+[14:13:02] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:13:02] Processus terminé - Code: -22
+[14:13:02] ⚠ Erreur détectée (code -22)
+[14:13:02] ⚠ Analyse insuffisante - démarrage optimisé
+[14:13:02] ✓ Démarrage à 27,2s (15% de la chanson)
+[14:13:02] Préparation audio...
+[14:13:02] Exécution: ffmpeg.exe
+[14:13:02] Processus terminé - Code: 0
+[14:13:02] ✓ Audio OK
+[14:13:02] Encodage FFmpeg...
+[14:13:02] Exécution: ffmpeg.exe
+[14:13:06] Processus terminé - Code: 0
+[14:13:06] ✓ Vidéo traitée avec succès
+[14:13:06] Exécution: exiftool.exe
+[14:13:08] Processus terminé - Code: 0
+[14:13:08] ✓ Métadonnées appliquées
+[14:13:08] ✓ Créé: compte 1 video33.mp4
+[14:13:08] Traitement: DMDdn-HMPPa.mp4
+[14:13:08] Exécution: ffprobe.exe
+[14:13:08] Processus terminé - Code: 0
+[14:13:08] Durée vidéo originale: 12,10s
+[14:13:08] Durée après crop: 12,01s
+[14:13:08] Timeout FFmpeg calculé: 126s
+[14:13:08] Caption #34/70
+[14:13:08] Caption: 
+They say guys over 40 can only do it twice a week, true? 🤔
+[14:13:08] Exécution: ffprobe.exe
+[14:13:09] Processus terminé - Code: 0
+[14:13:09] Caption config: 36px, 36 chars/line
+[14:13:09] ✓ Police : Segoe UI Emoji (Bold)
+[14:13:09] ✓ Caption PNG généré : 13641 octets
+[14:13:09] DEBUG Filtre complet: [0:v]rotate=0.008601:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:13:09] Musique #34/108: Dua Lipa - Levitating Featuring DaBaby (Official Music Video).mp3
+[14:13:09] Audio: Dua Lipa - Levitating Featuring DaBaby (Official Music Video).mp3
+[14:13:09] Exécution: ffprobe.exe
+[14:13:09] Processus terminé - Code: 0
+[14:13:09] Exécution: ffprobe.exe
+[14:13:09] Processus terminé - Code: 0
+[14:13:09] Durée musique: 230,1s, vidéo: 12,0s
+[14:13:09] Zone de recherche: 0s → 172,6s (max 75% de la chanson)
+[14:13:09] Analyse audio...
+[14:13:09] Exécution: ffmpeg.exe
+[14:13:09] ⚠ FFmpeg error: [AVFilterGraph @ 00000220a10fc700] Error parsing a filter description around:
+[14:13:09] ⚠ FFmpeg error: [AVFilterGraph @ 00000220a10fc700] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_28d7b1d7ac184236a5012df524e598d4.txt' around:
+[14:13:09] ⚠ FFmpeg error: Error opening output file -.
+[14:13:09] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:13:09] Processus terminé - Code: -22
+[14:13:09] ⚠ Erreur détectée (code -22)
+[14:13:09] ⚠ Analyse insuffisante - démarrage optimisé
+[14:13:09] ✓ Démarrage à 34,5s (15% de la chanson)
+[14:13:09] Préparation audio...
+[14:13:09] Exécution: ffmpeg.exe
+[14:13:10] Processus terminé - Code: 0
+[14:13:10] ✓ Audio OK
+[14:13:10] Encodage FFmpeg...
+[14:13:10] Exécution: ffmpeg.exe
+[14:13:15] Processus terminé - Code: 0
+[14:13:15] ✓ Vidéo traitée avec succès
+[14:13:15] Exécution: exiftool.exe
+[14:13:17] Processus terminé - Code: 0
+[14:13:17] ✓ Métadonnées appliquées
+[14:13:17] ✓ Créé: compte 1 video34.mp4
+[14:13:17] Traitement: DMnTshoMJF9.mp4
+[14:13:17] Exécution: ffprobe.exe
+[14:13:17] Processus terminé - Code: 0
+[14:13:17] Durée vidéo originale: 9,83s
+[14:13:17] Durée après crop: 9,72s
+[14:13:17] Timeout FFmpeg calculé: 120s
+[14:13:17] Caption #35/70
+[14:13:17] Caption: 
+Why’s everyone shocked when I send my 🍒 to my subscribers? 🤔
+[14:13:17] Exécution: ffprobe.exe
+[14:13:18] Processus terminé - Code: 0
+[14:13:18] Caption config: 36px, 36 chars/line
+[14:13:18] ✓ Police : Segoe UI Emoji (Bold)
+[14:13:18] ✓ Caption PNG généré : 15629 octets
+[14:13:18] DEBUG Filtre complet: [0:v]rotate=0.007429:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:13:18] Musique #35/108: Ed Sheeran - Shape of You (Official Music Video).mp3
+[14:13:18] Audio: Ed Sheeran - Shape of You (Official Music Video).mp3
+[14:13:18] Exécution: ffprobe.exe
+[14:13:18] Processus terminé - Code: 0
+[14:13:18] Exécution: ffprobe.exe
+[14:13:18] Processus terminé - Code: 0
+[14:13:18] Durée musique: 263,2s, vidéo: 9,7s
+[14:13:18] Zone de recherche: 0s → 197,4s (max 75% de la chanson)
+[14:13:18] Analyse audio...
+[14:13:18] Exécution: ffmpeg.exe
+[14:13:18] ⚠ FFmpeg error: [AVFilterGraph @ 000001b02aaea740] Error parsing a filter description around:
+[14:13:18] ⚠ FFmpeg error: [AVFilterGraph @ 000001b02aaea740] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_6c7c81c6a2a74f1b8bd1e3906f85ab0c.txt' around:
+[14:13:18] ⚠ FFmpeg error: Error opening output file -.
+[14:13:18] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:13:18] Processus terminé - Code: -22
+[14:13:18] ⚠ Erreur détectée (code -22)
+[14:13:18] ⚠ Analyse insuffisante - démarrage optimisé
+[14:13:18] ✓ Démarrage à 39,5s (15% de la chanson)
+[14:13:18] Préparation audio...
+[14:13:18] Exécution: ffmpeg.exe
+[14:13:19] Processus terminé - Code: 0
+[14:13:19] ✓ Audio OK
+[14:13:19] Encodage FFmpeg...
+[14:13:19] Exécution: ffmpeg.exe
+[14:13:23] Processus terminé - Code: 0
+[14:13:23] ✓ Vidéo traitée avec succès
+[14:13:23] Exécution: exiftool.exe
+[14:13:25] Processus terminé - Code: 0
+[14:13:25] ✓ Métadonnées appliquées
+[14:13:25] ✓ Créé: compte 1 video35.mp4
+[14:13:25] Traitement: DMWABGGSMXO_01.jpg
+[14:13:26] ✓ ImageSharp : image traitée et sauvegardée (425835 bytes)
+[14:13:26] Exécution: exiftool.exe
+[14:13:29] Processus terminé - Code: 0
+[14:13:29] ✓ Métadonnées appliquées
+[14:13:29] ✓ Créé: compte 1 photo121.jpg
+[14:13:29] Traitement: DMWABGGSMXO_02.jpg
+[14:13:30] ✓ ImageSharp : image traitée et sauvegardée (451177 bytes)
+[14:13:30] Exécution: exiftool.exe
+[14:13:33] Processus terminé - Code: 0
+[14:13:33] ✓ Métadonnées appliquées
+[14:13:33] ✓ Créé: compte 1 photo122.jpg
+[14:13:33] Traitement: DMWABGGSMXO_03.jpg
+[14:13:34] ✓ ImageSharp : image traitée et sauvegardée (335444 bytes)
+[14:13:34] Exécution: exiftool.exe
+[14:13:37] Processus terminé - Code: 0
+[14:13:37] ✓ Métadonnées appliquées
+[14:13:37] ✓ Créé: compte 1 photo123.jpg
+[14:13:37] Traitement: DMWABGGSMXO_04.jpg
+[14:13:38] ✓ ImageSharp : image traitée et sauvegardée (216739 bytes)
+[14:13:38] Exécution: exiftool.exe
+[14:13:41] Processus terminé - Code: 0
+[14:13:41] ✓ Métadonnées appliquées
+[14:13:41] ✓ Créé: compte 1 photo124.jpg
+[14:13:41] Traitement: DMWABGGSMXO_05.jpg
+[14:13:41] ✓ ImageSharp : image traitée et sauvegardée (355016 bytes)
+[14:13:41] Exécution: exiftool.exe
+[14:13:45] Processus terminé - Code: 0
+[14:13:45] ✓ Métadonnées appliquées
+[14:13:45] ✓ Créé: compte 1 photo125.jpg
+[14:13:45] Traitement: DNghVqByVie.mp4
+[14:13:45] Exécution: ffprobe.exe
+[14:13:45] Processus terminé - Code: 0
+[14:13:45] Durée vidéo originale: 9,43s
+[14:13:45] Durée après crop: 9,37s
+[14:13:45] Timeout FFmpeg calculé: 120s
+[14:13:45] Caption #36/70
+[14:13:45] Caption: 
+Bet I can DM you in 2 minutes if you ❤️ + 💬
+[14:13:45] Exécution: ffprobe.exe
+[14:13:45] Processus terminé - Code: 0
+[14:13:45] Caption config: 36px, 36 chars/line
+[14:13:45] ✓ Police : Segoe UI Emoji (Bold)
+[14:13:45] ✓ Caption PNG généré : 10626 octets
+[14:13:45] DEBUG Filtre complet: [0:v]rotate=-0.008633:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:13:45] Musique #36/108: Empire Of The Sun - Walking On A Dream (Official Music Video).mp3
+[14:13:45] Audio: Empire Of The Sun - Walking On A Dream (Official Music Video).mp3
+[14:13:45] Exécution: ffprobe.exe
+[14:13:45] Processus terminé - Code: 0
+[14:13:45] Exécution: ffprobe.exe
+[14:13:45] Processus terminé - Code: 0
+[14:13:45] Durée musique: 199,4s, vidéo: 9,4s
+[14:13:45] Zone de recherche: 0s → 149,6s (max 75% de la chanson)
+[14:13:45] Analyse audio...
+[14:13:45] Exécution: ffmpeg.exe
+[14:13:45] ⚠ FFmpeg error: [AVFilterGraph @ 0000022e1da7c900] Error parsing a filter description around:
+[14:13:45] ⚠ FFmpeg error: [AVFilterGraph @ 0000022e1da7c900] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_6db8e5eacae3469fb1ae9b91dee0c182.txt' around:
+[14:13:45] ⚠ FFmpeg error: Error opening output file -.
+[14:13:45] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:13:45] Processus terminé - Code: -22
+[14:13:45] ⚠ Erreur détectée (code -22)
+[14:13:45] ⚠ Analyse insuffisante - démarrage optimisé
+[14:13:45] ✓ Démarrage à 29,9s (15% de la chanson)
+[14:13:45] Préparation audio...
+[14:13:45] Exécution: ffmpeg.exe
+[14:13:46] Processus terminé - Code: 0
+[14:13:46] ✓ Audio OK
+[14:13:46] Encodage FFmpeg...
+[14:13:46] Exécution: ffmpeg.exe
+[14:13:49] Processus terminé - Code: 0
+[14:13:49] ✓ Vidéo traitée avec succès
+[14:13:49] Exécution: exiftool.exe
+[14:13:52] Processus terminé - Code: 0
+[14:13:52] ✓ Métadonnées appliquées
+[14:13:52] ✓ Créé: compte 1 video36.mp4
+[14:13:52] Traitement: DNidSB8txRv.mp4
+[14:13:52] Exécution: ffprobe.exe
+[14:13:52] Processus terminé - Code: 0
+[14:13:52] Durée vidéo originale: 10,30s
+[14:13:52] Durée après crop: 10,27s
+[14:13:52] Timeout FFmpeg calculé: 120s
+[14:13:52] Caption #37/70
+[14:13:52] Caption: 
+I got 4 holes:
+The 😻
+The 🍑
+The 🍒
+And the…
+Whoever guesses the 4th gets a surprise 🎁 (Answer: mouth)
+[14:13:52] Exécution: ffprobe.exe
+[14:13:52] Processus terminé - Code: 0
+[14:13:52] Caption config: 36px, 36 chars/line
+[14:13:52] ✓ Police : Segoe UI Emoji (Bold)
+[14:13:52] ✓ Caption PNG généré : 27707 octets
+[14:13:52] DEBUG Filtre complet: [0:v]rotate=-0.002083:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:13:52] Musique #37/108: Fergie - Big Girls Don't Cry (Personal) (Official Music Video).mp3
+[14:13:52] Audio: Fergie - Big Girls Don't Cry (Personal) (Official Music Video).mp3
+[14:13:52] Exécution: ffprobe.exe
+[14:13:52] Processus terminé - Code: 0
+[14:13:52] Exécution: ffprobe.exe
+[14:13:52] Processus terminé - Code: 0
+[14:13:52] Durée musique: 307,0s, vidéo: 10,3s
+[14:13:52] Zone de recherche: 0s → 230,2s (max 75% de la chanson)
+[14:13:52] Analyse audio...
+[14:13:52] Exécution: ffmpeg.exe
+[14:13:52] ⚠ FFmpeg error: [AVFilterGraph @ 000001f1d947c980] Error parsing a filter description around:
+[14:13:52] ⚠ FFmpeg error: [AVFilterGraph @ 000001f1d947c980] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_3cecd84eacac441384f4a3bf4926f0da.txt' around:
+[14:13:52] ⚠ FFmpeg error: Error opening output file -.
+[14:13:52] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:13:52] Processus terminé - Code: -22
+[14:13:52] ⚠ Erreur détectée (code -22)
+[14:13:52] ⚠ Analyse insuffisante - démarrage optimisé
+[14:13:52] ✓ Démarrage à 46,0s (15% de la chanson)
+[14:13:52] Préparation audio...
+[14:13:52] Exécution: ffmpeg.exe
+[14:13:53] Processus terminé - Code: 0
+[14:13:53] ✓ Audio OK
+[14:13:53] Encodage FFmpeg...
+[14:13:53] Exécution: ffmpeg.exe
+[14:13:57] Processus terminé - Code: 0
+[14:13:57] ✓ Vidéo traitée avec succès
+[14:13:57] Exécution: exiftool.exe
+[14:13:59] Processus terminé - Code: 0
+[14:13:59] ✓ Métadonnées appliquées
+[14:13:59] ✓ Créé: compte 1 video37.mp4
+[14:13:59] Traitement: DNqIkEoA4Gn.mp4
+[14:13:59] Exécution: ffprobe.exe
+[14:14:00] Processus terminé - Code: 0
+[14:14:00] Durée vidéo originale: 10,57s
+[14:14:00] Durée après crop: 10,49s
+[14:14:00] Timeout FFmpeg calculé: 121s
+[14:14:00] Caption #38/70
+[14:14:00] Caption: 
+Would you rather do it 😈:
+1- With protection = ❤️
+2- Without protection = 💙
+[14:14:00] Exécution: ffprobe.exe
+[14:14:00] Processus terminé - Code: 0
+[14:14:00] Caption config: 36px, 36 chars/line
+[14:14:00] ✓ Police : Segoe UI Emoji (Bold)
+[14:14:00] ✓ Caption PNG généré : 22051 octets
+[14:14:00] DEBUG Filtre complet: [0:v]rotate=-0.002391:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:14:00] Musique #38/108: Fergie - Glamorous ft. Ludacris.mp3
+[14:14:00] Audio: Fergie - Glamorous ft. Ludacris.mp3
+[14:14:00] Exécution: ffprobe.exe
+[14:14:00] Processus terminé - Code: 0
+[14:14:00] Exécution: ffprobe.exe
+[14:14:00] Processus terminé - Code: 0
+[14:14:00] Durée musique: 250,5s, vidéo: 10,5s
+[14:14:00] Zone de recherche: 0s → 187,9s (max 75% de la chanson)
+[14:14:00] Analyse audio...
+[14:14:00] Exécution: ffmpeg.exe
+[14:14:00] ⚠ FFmpeg error: [AVFilterGraph @ 000002b53245c200] Error parsing a filter description around:
+[14:14:00] ⚠ FFmpeg error: [AVFilterGraph @ 000002b53245c200] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_4d18630ccb0144c0ba2140a6fe6c6324.txt' around:
+[14:14:00] ⚠ FFmpeg error: Error opening output file -.
+[14:14:00] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:14:00] Processus terminé - Code: -22
+[14:14:00] ⚠ Erreur détectée (code -22)
+[14:14:00] ⚠ Analyse insuffisante - démarrage optimisé
+[14:14:00] ✓ Démarrage à 37,6s (15% de la chanson)
+[14:14:00] Préparation audio...
+[14:14:00] Exécution: ffmpeg.exe
+[14:14:01] Processus terminé - Code: 0
+[14:14:01] ✓ Audio OK
+[14:14:01] Encodage FFmpeg...
+[14:14:01] Exécution: ffmpeg.exe
+[14:14:06] Processus terminé - Code: 0
+[14:14:06] ✓ Vidéo traitée avec succès
+[14:14:06] Exécution: exiftool.exe
+[14:14:08] Processus terminé - Code: 0
+[14:14:08] ✓ Métadonnées appliquées
+[14:14:08] ✓ Créé: compte 1 video38.mp4
+[14:14:08] Traitement: DNS9zfDNMN7.mp4
+[14:14:08] Exécution: ffprobe.exe
+[14:14:08] Processus terminé - Code: 0
+[14:14:08] Durée vidéo originale: 11,70s
+[14:14:08] Durée après crop: 11,66s
+[14:14:08] Timeout FFmpeg calculé: 124s
+[14:14:08] Caption #39/70
+[14:14:08] Caption: 
+Imagine you gotta sleep next to me 3 nights straight, nothing happens, and you win €1000
+[14:14:08] Exécution: ffprobe.exe
+[14:14:08] Processus terminé - Code: 0
+[14:14:08] Caption config: 36px, 36 chars/line
+[14:14:08] ✓ Police : Segoe UI Emoji (Bold)
+[14:14:08] ✓ Caption PNG généré : 16888 octets
+[14:14:08] DEBUG Filtre complet: [0:v]rotate=-0.005552:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:14:08] Musique #39/108: Glass Animals - Heat Waves (Official Video).mp3
+[14:14:08] Audio: Glass Animals - Heat Waves (Official Video).mp3
+[14:14:08] Exécution: ffprobe.exe
+[14:14:08] Processus terminé - Code: 0
+[14:14:08] Exécution: ffprobe.exe
+[14:14:08] Processus terminé - Code: 0
+[14:14:08] Durée musique: 235,0s, vidéo: 11,7s
+[14:14:08] Zone de recherche: 0s → 176,3s (max 75% de la chanson)
+[14:14:08] Analyse audio...
+[14:14:08] Exécution: ffmpeg.exe
+[14:14:08] ⚠ FFmpeg error: [AVFilterGraph @ 000001d0edfaabc0] Error parsing a filter description around:
+[14:14:08] ⚠ FFmpeg error: [AVFilterGraph @ 000001d0edfaabc0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_58db4eec28d14e079b3ea6fb5ff61bdb.txt' around:
+[14:14:08] ⚠ FFmpeg error: Error opening output file -.
+[14:14:08] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:14:08] Processus terminé - Code: -22
+[14:14:08] ⚠ Erreur détectée (code -22)
+[14:14:08] ⚠ Analyse insuffisante - démarrage optimisé
+[14:14:08] ✓ Démarrage à 35,3s (15% de la chanson)
+[14:14:08] Préparation audio...
+[14:14:08] Exécution: ffmpeg.exe
+[14:14:09] Processus terminé - Code: 0
+[14:14:09] ✓ Audio OK
+[14:14:09] Encodage FFmpeg...
+[14:14:09] Exécution: ffmpeg.exe
+[14:14:14] Processus terminé - Code: 0
+[14:14:14] ✓ Vidéo traitée avec succès
+[14:14:14] Exécution: exiftool.exe
+[14:14:16] Processus terminé - Code: 0
+[14:14:16] ✓ Métadonnées appliquées
+[14:14:16] ✓ Créé: compte 1 video39.mp4
+[14:14:16] Traitement: DN_gRPXD2w8.mp4
+[14:14:16] Exécution: ffprobe.exe
+[14:14:17] Processus terminé - Code: 0
+[14:14:17] Durée vidéo originale: 58,27s
+[14:14:17] Durée après crop: 58,20s
+[14:14:17] Timeout FFmpeg calculé: 264s
+[14:14:17] Caption #40/70
+[14:14:17] Caption: 
+Good guys in bed are supposed to be good at math, so… what’s 20 + 40 + 9? 🤔
+(Answer: 69)
+[14:14:17] Exécution: ffprobe.exe
+[14:14:17] Processus terminé - Code: 0
+[14:14:17] Caption config: 36px, 36 chars/line
+[14:14:17] ✓ Police : Segoe UI Emoji (Bold)
+[14:14:17] ✓ Caption PNG généré : 21115 octets
+[14:14:17] DEBUG Filtre complet: [0:v]rotate=-0.005804:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:14:17] Musique #40/108: Gwen Stefani - The Sweet Escape ft. Akon.mp3
+[14:14:17] Audio: Gwen Stefani - The Sweet Escape ft. Akon.mp3
+[14:14:17] Exécution: ffprobe.exe
+[14:14:17] Processus terminé - Code: 0
+[14:14:17] Exécution: ffprobe.exe
+[14:14:17] Processus terminé - Code: 0
+[14:14:17] Durée musique: 246,3s, vidéo: 58,2s
+[14:14:17] Zone de recherche: 0s → 184,7s (max 75% de la chanson)
+[14:14:17] Analyse audio...
+[14:14:17] Exécution: ffmpeg.exe
+[14:14:17] ⚠ FFmpeg error: [AVFilterGraph @ 00000173d9cbac40] Error parsing a filter description around:
+[14:14:17] ⚠ FFmpeg error: [AVFilterGraph @ 00000173d9cbac40] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_d2e2b8565a314cf7bc8c074724987a9c.txt' around:
+[14:14:17] ⚠ FFmpeg error: Error opening output file -.
+[14:14:17] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:14:17] Processus terminé - Code: -22
+[14:14:17] ⚠ Erreur détectée (code -22)
+[14:14:17] ⚠ Analyse insuffisante - démarrage optimisé
+[14:14:17] ✓ Démarrage à 36,9s (15% de la chanson)
+[14:14:17] Préparation audio...
+[14:14:17] Exécution: ffmpeg.exe
+[14:14:20] Processus terminé - Code: 0
+[14:14:20] ✓ Audio OK
+[14:14:20] Encodage FFmpeg...
+[14:14:20] Exécution: ffmpeg.exe
+[14:14:39] Processus terminé - Code: 0
+[14:14:39] ✓ Vidéo traitée avec succès
+[14:14:39] Exécution: exiftool.exe
+[14:14:42] Processus terminé - Code: 0
+[14:14:42] ✓ Métadonnées appliquées
+[14:14:42] ✓ Créé: compte 1 video40.mp4
+[14:14:42] Traitement: DO309VBgApT.mp4
+[14:14:42] Exécution: ffprobe.exe
+[14:14:42] Processus terminé - Code: 0
+[14:14:42] Durée vidéo originale: 11,53s
+[14:14:42] Durée après crop: 11,46s
+[14:14:42] Timeout FFmpeg calculé: 124s
+[14:14:42] Caption #41/70
+[14:14:42] Caption: 
+What would you do if I slipped a spicy note under your door at midnight? 🌙
+1- You open the door and pull me in 😘
+2- You read it 3 times to soak up every word 📖
+3- You show it to a friend for clout (jealous!) 👀
+4- You toss it… but dream of me anyway 😴
+[14:14:42] Exécution: ffprobe.exe
+[14:14:42] Processus terminé - Code: 0
+[14:14:42] Caption config: 36px, 36 chars/line
+[14:14:42] ✓ Police : Segoe UI Emoji (Bold)
+[14:14:42] ✓ Caption PNG généré : 56684 octets
+[14:14:42] DEBUG Filtre complet: [0:v]rotate=0.004825:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:14:42] Musique #41/108: IAM - Noble Art feat. Redman and Method Man (Clip officiel).mp3
+[14:14:42] Audio: IAM - Noble Art feat. Redman and Method Man (Clip officiel).mp3
+[14:14:42] Exécution: ffprobe.exe
+[14:14:42] Processus terminé - Code: 0
+[14:14:42] Exécution: ffprobe.exe
+[14:14:42] Processus terminé - Code: 0
+[14:14:42] Durée musique: 271,4s, vidéo: 11,5s
+[14:14:42] Zone de recherche: 0s → 203,6s (max 75% de la chanson)
+[14:14:42] Analyse audio...
+[14:14:42] Exécution: ffmpeg.exe
+[14:14:42] ⚠ FFmpeg error: [AVFilterGraph @ 000001bfc640b740] Error parsing a filter description around:
+[14:14:42] ⚠ FFmpeg error: [AVFilterGraph @ 000001bfc640b740] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_eabf0213429d469f90a574fd41f00bab.txt' around:
+[14:14:42] ⚠ FFmpeg error: Error opening output file -.
+[14:14:42] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:14:42] Processus terminé - Code: -22
+[14:14:42] ⚠ Erreur détectée (code -22)
+[14:14:42] ⚠ Analyse insuffisante - démarrage optimisé
+[14:14:42] ✓ Démarrage à 40,7s (15% de la chanson)
+[14:14:42] Préparation audio...
+[14:14:42] Exécution: ffmpeg.exe
+[14:14:43] Processus terminé - Code: 0
+[14:14:43] ✓ Audio OK
+[14:14:43] Encodage FFmpeg...
+[14:14:43] Exécution: ffmpeg.exe
+[14:14:48] Processus terminé - Code: 0
+[14:14:49] ✓ Vidéo traitée avec succès
+[14:14:49] Exécution: exiftool.exe
+[14:14:51] Processus terminé - Code: 0
+[14:14:51] ✓ Métadonnées appliquées
+[14:14:51] ✓ Créé: compte 1 video41.mp4
+[14:14:51] Traitement: DO6fOcsAB1K.mp4
+[14:14:51] Exécution: ffprobe.exe
+[14:14:51] Processus terminé - Code: 0
+[14:14:51] Durée vidéo originale: 17,50s
+[14:14:51] Durée après crop: 17,40s
+[14:14:51] Timeout FFmpeg calculé: 142s
+[14:14:51] Caption #42/70
+[14:14:51] Caption: 
+I’m not like other girls, and I bet I’ll follow you back in under 10s if you follow me on this Reel! 🥺🤝
+[14:14:51] Exécution: ffprobe.exe
+[14:14:51] Processus terminé - Code: 0
+[14:14:51] Caption config: 36px, 36 chars/line
+[14:14:51] ✓ Police : Segoe UI Emoji (Bold)
+[14:14:51] ✓ Caption PNG généré : 23067 octets
+[14:14:51] DEBUG Filtre complet: [0:v]rotate=0.002345:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:14:51] Musique #42/108: Jah Version - Deh Yah (Official Audio).mp3
+[14:14:51] Audio: Jah Version - Deh Yah (Official Audio).mp3
+[14:14:51] Exécution: ffprobe.exe
+[14:14:51] Processus terminé - Code: 0
+[14:14:51] Exécution: ffprobe.exe
+[14:14:51] Processus terminé - Code: 0
+[14:14:51] Durée musique: 191,3s, vidéo: 17,4s
+[14:14:51] Zone de recherche: 0s → 143,5s (max 75% de la chanson)
+[14:14:51] Analyse audio...
+[14:14:51] Exécution: ffmpeg.exe
+[14:14:52] ⚠ FFmpeg error: [AVFilterGraph @ 0000024e9160b800] Error parsing a filter description around:
+[14:14:52] ⚠ FFmpeg error: [AVFilterGraph @ 0000024e9160b800] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_bde65b9baff340319f2f066ccc639b6a.txt' around:
+[14:14:52] ⚠ FFmpeg error: Error opening output file -.
+[14:14:52] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:14:52] Processus terminé - Code: -22
+[14:14:52] ⚠ Erreur détectée (code -22)
+[14:14:52] ⚠ Analyse insuffisante - démarrage optimisé
+[14:14:52] ✓ Démarrage à 28,7s (15% de la chanson)
+[14:14:52] Préparation audio...
+[14:14:52] Exécution: ffmpeg.exe
+[14:14:53] Processus terminé - Code: 0
+[14:14:53] ✓ Audio OK
+[14:14:53] Encodage FFmpeg...
+[14:14:53] Exécution: ffmpeg.exe
+[14:15:00] Processus terminé - Code: 0
+[14:15:00] ✓ Vidéo traitée avec succès
+[14:15:00] Exécution: exiftool.exe
+[14:15:02] Processus terminé - Code: 0
+[14:15:02] ✓ Métadonnées appliquées
+[14:15:02] ✓ Créé: compte 1 video42.mp4
+[14:15:02] Traitement: DO8mtj2gLnH_01.jpg
+[14:15:03] ✓ ImageSharp : image traitée et sauvegardée (182206 bytes)
+[14:15:03] Exécution: exiftool.exe
+[14:15:06] Processus terminé - Code: 0
+[14:15:06] ✓ Métadonnées appliquées
+[14:15:06] ✓ Créé: compte 1 photo126.jpg
+[14:15:06] Traitement: DO8mtj2gLnH_02.jpg
+[14:15:06] ✓ ImageSharp : image traitée et sauvegardée (232500 bytes)
+[14:15:06] Exécution: exiftool.exe
+[14:15:09] Processus terminé - Code: 0
+[14:15:09] ✓ Métadonnées appliquées
+[14:15:09] ✓ Créé: compte 1 photo127.jpg
+[14:15:09] Traitement: DO8mtj2gLnH_03.jpg
+[14:15:10] ✓ ImageSharp : image traitée et sauvegardée (168214 bytes)
+[14:15:10] Exécution: exiftool.exe
+[14:15:13] Processus terminé - Code: 0
+[14:15:13] ✓ Métadonnées appliquées
+[14:15:13] ✓ Créé: compte 1 photo128.jpg
+[14:15:13] Traitement: DO8mtj2gLnH_04.jpg
+[14:15:13] ✓ ImageSharp : image traitée et sauvegardée (202698 bytes)
+[14:15:13] Exécution: exiftool.exe
+[14:15:16] Processus terminé - Code: 0
+[14:15:16] ✓ Métadonnées appliquées
+[14:15:16] ✓ Créé: compte 1 photo129.jpg
+[14:15:16] Traitement: DOa_jn-gMuy.mp4
+[14:15:16] Exécution: ffprobe.exe
+[14:15:17] Processus terminé - Code: 0
+[14:15:17] Durée vidéo originale: 11,27s
+[14:15:17] Durée après crop: 11,16s
+[14:15:17] Timeout FFmpeg calculé: 123s
+[14:15:17] Caption #43/70
+[14:15:17] Caption: 
+When he asks what’s for breakfast, and I’m waiting in the kitchen with my 😻 on 🔥
+[14:15:17] Exécution: ffprobe.exe
+[14:15:17] Processus terminé - Code: 0
+[14:15:17] Caption config: 36px, 36 chars/line
+[14:15:17] ✓ Police : Segoe UI Emoji (Bold)
+[14:15:17] ✓ Caption PNG généré : 17285 octets
+[14:15:17] DEBUG Filtre complet: [0:v]rotate=-0.005715:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:15:17] Musique #43/108: Jason Derulo & Jawsh 685 - Savage Love (Studio Music Video).mp3
+[14:15:17] Audio: Jason Derulo & Jawsh 685 - Savage Love (Studio Music Video).mp3
+[14:15:17] Exécution: ffprobe.exe
+[14:15:17] Processus terminé - Code: 0
+[14:15:17] Exécution: ffprobe.exe
+[14:15:17] Processus terminé - Code: 0
+[14:15:17] Durée musique: 172,1s, vidéo: 11,2s
+[14:15:17] Zone de recherche: 0s → 129,0s (max 75% de la chanson)
+[14:15:17] Analyse audio...
+[14:15:17] Exécution: ffmpeg.exe
+[14:15:17] ⚠ FFmpeg error: [AVFilterGraph @ 00000254d86ca800] Error parsing a filter description around:
+[14:15:17] ⚠ FFmpeg error: [AVFilterGraph @ 00000254d86ca800] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_19e94676780146ec9a826a9565d131c6.txt' around:
+[14:15:17] ⚠ FFmpeg error: Error opening output file -.
+[14:15:17] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:15:17] Processus terminé - Code: -22
+[14:15:17] ⚠ Erreur détectée (code -22)
+[14:15:17] ⚠ Analyse insuffisante - démarrage optimisé
+[14:15:17] ✓ Démarrage à 25,8s (15% de la chanson)
+[14:15:17] Préparation audio...
+[14:15:17] Exécution: ffmpeg.exe
+[14:15:18] Processus terminé - Code: 0
+[14:15:18] ✓ Audio OK
+[14:15:18] Encodage FFmpeg...
+[14:15:18] Exécution: ffmpeg.exe
+[14:15:23] Processus terminé - Code: 0
+[14:15:23] ✓ Vidéo traitée avec succès
+[14:15:23] Exécution: exiftool.exe
+[14:15:25] Processus terminé - Code: 0
+[14:15:25] ✓ Métadonnées appliquées
+[14:15:25] ✓ Créé: compte 1 video43.mp4
+[14:15:25] Traitement: DOCAepyj2bC.mp4
+[14:15:25] Exécution: ffprobe.exe
+[14:15:25] Processus terminé - Code: 0
+[14:15:25] Durée vidéo originale: 11,37s
+[14:15:25] Durée après crop: 11,25s
+[14:15:25] Timeout FFmpeg calculé: 123s
+[14:15:25] Caption #44/70
+[14:15:25] Caption: 
+Imagine sleeping next to me for a whole week, nothing happens, and you win €2000
+[14:15:25] Exécution: ffprobe.exe
+[14:15:25] Processus terminé - Code: 0
+[14:15:25] Caption config: 36px, 36 chars/line
+[14:15:25] ✓ Police : Segoe UI Emoji (Bold)
+[14:15:25] ✓ Caption PNG généré : 16295 octets
+[14:15:25] DEBUG Filtre complet: [0:v]rotate=0.002868:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:15:25] Musique #44/108: jBillie Eilish - BLUE (Official Lyric Video).mp3
+[14:15:25] Audio: jBillie Eilish - BLUE (Official Lyric Video).mp3
+[14:15:25] Exécution: ffprobe.exe
+[14:15:25] Processus terminé - Code: 0
+[14:15:25] Exécution: ffprobe.exe
+[14:15:26] Processus terminé - Code: 0
+[14:15:26] Durée musique: 343,4s, vidéo: 11,3s
+[14:15:26] Zone de recherche: 0s → 257,5s (max 75% de la chanson)
+[14:15:26] Analyse audio...
+[14:15:26] Exécution: ffmpeg.exe
+[14:15:26] ⚠ FFmpeg error: [AVFilterGraph @ 00000224886ec000] Error parsing a filter description around:
+[14:15:26] ⚠ FFmpeg error: [AVFilterGraph @ 00000224886ec000] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_9b0f7037fe2b4b16a9e173ccbb994f40.txt' around:
+[14:15:26] ⚠ FFmpeg error: Error opening output file -.
+[14:15:26] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:15:26] Processus terminé - Code: -22
+[14:15:26] ⚠ Erreur détectée (code -22)
+[14:15:26] ⚠ Analyse insuffisante - démarrage optimisé
+[14:15:26] ✓ Démarrage à 51,5s (15% de la chanson)
+[14:15:26] Préparation audio...
+[14:15:26] Exécution: ffmpeg.exe
+[14:15:26] Processus terminé - Code: 0
+[14:15:26] ✓ Audio OK
+[14:15:26] Encodage FFmpeg...
+[14:15:26] Exécution: ffmpeg.exe
+[14:15:31] Processus terminé - Code: 0
+[14:15:31] ✓ Vidéo traitée avec succès
+[14:15:31] Exécution: exiftool.exe
+[14:15:33] Processus terminé - Code: 0
+[14:15:33] ✓ Métadonnées appliquées
+[14:15:33] ✓ Créé: compte 1 video44.mp4
+[14:15:33] Traitement: DOD6nqRADPA_01.jpg
+[14:15:35] ✓ ImageSharp : image traitée et sauvegardée (362377 bytes)
+[14:15:35] Exécution: exiftool.exe
+[14:15:38] Processus terminé - Code: 0
+[14:15:38] ✓ Métadonnées appliquées
+[14:15:38] ✓ Créé: compte 1 photo130.jpg
+[14:15:38] Traitement: DOD6nqRADPA_02.jpg
+[14:15:39] ✓ ImageSharp : image traitée et sauvegardée (320728 bytes)
+[14:15:39] Exécution: exiftool.exe
+[14:15:42] Processus terminé - Code: 0
+[14:15:42] ✓ Métadonnées appliquées
+[14:15:42] ✓ Créé: compte 1 photo131.jpg
+[14:15:42] Traitement: DOD6nqRADPA_03.jpg
+[14:15:43] ✓ ImageSharp : image traitée et sauvegardée (326081 bytes)
+[14:15:43] Exécution: exiftool.exe
+[14:15:46] Processus terminé - Code: 0
+[14:15:46] ✓ Métadonnées appliquées
+[14:15:46] ✓ Créé: compte 1 photo132.jpg
+[14:15:46] Traitement: DOD6nqRADPA_04.jpg
+[14:15:47] ✓ ImageSharp : image traitée et sauvegardée (448774 bytes)
+[14:15:47] Exécution: exiftool.exe
+[14:15:50] Processus terminé - Code: 0
+[14:15:50] ✓ Métadonnées appliquées
+[14:15:50] ✓ Créé: compte 1 photo133.jpg
+[14:15:50] Traitement: DOD6nqRADPA_05.jpg
+[14:15:51] ✓ ImageSharp : image traitée et sauvegardée (320785 bytes)
+[14:15:51] Exécution: exiftool.exe
+[14:15:54] Processus terminé - Code: 0
+[14:15:54] ✓ Métadonnées appliquées
+[14:15:54] ✓ Créé: compte 1 photo134.jpg
+[14:15:54] Traitement: DOD6nqRADPA_06.jpg
+[14:15:54] ✓ ImageSharp : image traitée et sauvegardée (330947 bytes)
+[14:15:54] Exécution: exiftool.exe
+[14:15:57] Processus terminé - Code: 0
+[14:15:57] ✓ Métadonnées appliquées
+[14:15:57] ✓ Créé: compte 1 photo135.jpg
+[14:15:57] Traitement: DOD6nqRADPA_07.jpg
+[14:15:58] ✓ ImageSharp : image traitée et sauvegardée (306276 bytes)
+[14:15:58] Exécution: exiftool.exe
+[14:16:01] Processus terminé - Code: 0
+[14:16:01] ✓ Métadonnées appliquées
+[14:16:01] ✓ Créé: compte 1 photo136.jpg
+[14:16:01] Traitement: DOD6nqRADPA_08.jpg
+[14:16:02] ✓ ImageSharp : image traitée et sauvegardée (281902 bytes)
+[14:16:02] Exécution: exiftool.exe
+[14:16:05] Processus terminé - Code: 0
+[14:16:05] ✓ Métadonnées appliquées
+[14:16:05] ✓ Créé: compte 1 photo137.jpg
+[14:16:05] Traitement: DOD6nqRADPA_09.jpg
+[14:16:06] ✓ ImageSharp : image traitée et sauvegardée (345751 bytes)
+[14:16:06] Exécution: exiftool.exe
+[14:16:10] Processus terminé - Code: 0
+[14:16:10] ✓ Métadonnées appliquées
+[14:16:10] ✓ Créé: compte 1 photo138.jpg
+[14:16:10] Traitement: DOdvQtCgP-Q.mp4
+[14:16:10] Exécution: ffprobe.exe
+[14:16:10] Processus terminé - Code: 0
+[14:16:10] Durée vidéo originale: 10,20s
+[14:16:10] Durée après crop: 10,14s
+[14:16:10] Timeout FFmpeg calculé: 120s
+[14:16:10] Caption #45/70
+[14:16:10] Caption: 
+All the guys who aren’t scared of a girl who knows what she wants! 😈
+[14:16:10] Exécution: ffprobe.exe
+[14:16:10] Processus terminé - Code: 0
+[14:16:10] Caption config: 36px, 36 chars/line
+[14:16:10] ✓ Police : Segoe UI Emoji (Bold)
+[14:16:10] ✓ Caption PNG généré : 15116 octets
+[14:16:10] DEBUG Filtre complet: [0:v]rotate=0.005807:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:16:10] Musique #45/108: Jealou$y.mp3
+[14:16:10] Audio: Jealou$y.mp3
+[14:16:10] Exécution: ffprobe.exe
+[14:16:11] Processus terminé - Code: 0
+[14:16:11] Exécution: ffprobe.exe
+[14:16:11] Processus terminé - Code: 0
+[14:16:11] Durée musique: 267,1s, vidéo: 10,1s
+[14:16:11] Zone de recherche: 0s → 200,3s (max 75% de la chanson)
+[14:16:11] Analyse audio...
+[14:16:11] Exécution: ffmpeg.exe
+[14:16:11] ⚠ FFmpeg error: [AVFilterGraph @ 00000241dd397140] Error parsing a filter description around:
+[14:16:11] ⚠ FFmpeg error: [AVFilterGraph @ 00000241dd397140] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_715b82566c704707a568d40f95c95cdb.txt' around:
+[14:16:11] ⚠ FFmpeg error: Error opening output file -.
+[14:16:11] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:16:11] Processus terminé - Code: -22
+[14:16:11] ⚠ Erreur détectée (code -22)
+[14:16:11] ⚠ Analyse insuffisante - démarrage optimisé
+[14:16:11] ✓ Démarrage à 40,1s (15% de la chanson)
+[14:16:11] Préparation audio...
+[14:16:11] Exécution: ffmpeg.exe
+[14:16:12] Processus terminé - Code: 0
+[14:16:12] ✓ Audio OK
+[14:16:12] Encodage FFmpeg...
+[14:16:12] Exécution: ffmpeg.exe
+[14:16:15] Processus terminé - Code: 0
+[14:16:15] ✓ Vidéo traitée avec succès
+[14:16:15] Exécution: exiftool.exe
+[14:16:18] Processus terminé - Code: 0
+[14:16:18] ✓ Métadonnées appliquées
+[14:16:18] ✓ Créé: compte 1 video45.mp4
+[14:16:18] Traitement: DOgkSbOgEIg.mp4
+[14:16:18] Exécution: ffprobe.exe
+[14:16:18] Processus terminé - Code: 0
+[14:16:18] Durée vidéo originale: 13,17s
+[14:16:18] Durée après crop: 13,10s
+[14:16:18] Timeout FFmpeg calculé: 129s
+[14:16:18] Caption #46/70
+[14:16:18] Caption: 
+If I’m waiting in that outfit, you going for the 😺 or the 🍑? 😏
+[14:16:18] Exécution: ffprobe.exe
+[14:16:18] Processus terminé - Code: 0
+[14:16:18] Caption config: 36px, 36 chars/line
+[14:16:18] ✓ Police : Segoe UI Emoji (Bold)
+[14:16:18] ✓ Caption PNG généré : 14516 octets
+[14:16:18] DEBUG Filtre complet: [0:v]rotate=-0.001806:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:16:18] Musique #46/108: JKaty Perry - Harleys In Hawaii (Official).mp3
+[14:16:18] Audio: JKaty Perry - Harleys In Hawaii (Official).mp3
+[14:16:18] Exécution: ffprobe.exe
+[14:16:18] Processus terminé - Code: 0
+[14:16:18] Exécution: ffprobe.exe
+[14:16:18] Processus terminé - Code: 0
+[14:16:18] Durée musique: 194,1s, vidéo: 13,1s
+[14:16:18] Zone de recherche: 0s → 145,6s (max 75% de la chanson)
+[14:16:18] Analyse audio...
+[14:16:18] Exécution: ffmpeg.exe
+[14:16:18] ⚠ FFmpeg error: [AVFilterGraph @ 000001e9ce67c300] Error parsing a filter description around:
+[14:16:18] ⚠ FFmpeg error: [AVFilterGraph @ 000001e9ce67c300] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_158668d4aa19454f8125376fb3a94dde.txt' around:
+[14:16:18] ⚠ FFmpeg error: Error opening output file -.
+[14:16:18] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:16:18] Processus terminé - Code: -22
+[14:16:18] ⚠ Erreur détectée (code -22)
+[14:16:18] ⚠ Analyse insuffisante - démarrage optimisé
+[14:16:18] ✓ Démarrage à 29,1s (15% de la chanson)
+[14:16:18] Préparation audio...
+[14:16:18] Exécution: ffmpeg.exe
+[14:16:19] Processus terminé - Code: 0
+[14:16:19] ✓ Audio OK
+[14:16:19] Encodage FFmpeg...
+[14:16:19] Exécution: ffmpeg.exe
+[14:16:25] Processus terminé - Code: 0
+[14:16:25] ✓ Vidéo traitée avec succès
+[14:16:25] Exécution: exiftool.exe
+[14:16:27] Processus terminé - Code: 0
+[14:16:27] ✓ Métadonnées appliquées
+[14:16:27] ✓ Créé: compte 1 video46.mp4
+[14:16:27] Traitement: DOjG46fgM1Q.mp4
+[14:16:27] Exécution: ffprobe.exe
+[14:16:27] Processus terminé - Code: 0
+[14:16:27] Durée vidéo originale: 10,23s
+[14:16:27] Durée après crop: 10,11s
+[14:16:27] Timeout FFmpeg calculé: 120s
+[14:16:27] Caption #47/70
+[14:16:27] Caption: 
+What would you do if I hit on you hard at the club? 🕺
+1- Dance with me till the sun comes up 💃
+2- Buy me a shot and get to the good stuff 🍸
+3- Play it cool to make me chase you 😏
+4- Run away shy… but I’ll chase you anyway! 🏃♂️
+[14:16:27] Exécution: ffprobe.exe
+[14:16:27] Processus terminé - Code: 0
+[14:16:27] Caption config: 36px, 36 chars/line
+[14:16:27] ✓ Police : Segoe UI Emoji (Bold)
+[14:16:28] ✓ Caption PNG généré : 50889 octets
+[14:16:28] DEBUG Filtre complet: [0:v]rotate=-0.008604:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:16:28] Musique #47/108: jRihanna - Rehab (Official Music Video) ft. Justin Timberlake.mp3
+[14:16:28] Audio: jRihanna - Rehab (Official Music Video) ft. Justin Timberlake.mp3
+[14:16:28] Exécution: ffprobe.exe
+[14:16:28] Processus terminé - Code: 0
+[14:16:28] Exécution: ffprobe.exe
+[14:16:28] Processus terminé - Code: 0
+[14:16:28] Durée musique: 278,6s, vidéo: 10,1s
+[14:16:28] Zone de recherche: 0s → 208,9s (max 75% de la chanson)
+[14:16:28] Analyse audio...
+[14:16:28] Exécution: ffmpeg.exe
+[14:16:28] ⚠ FFmpeg error: [AVFilterGraph @ 000001dda2b8c900] Error parsing a filter description around:
+[14:16:28] ⚠ FFmpeg error: [AVFilterGraph @ 000001dda2b8c900] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_0ac5198ceae2413aa3ca02876ef4bbac.txt' around:
+[14:16:28] ⚠ FFmpeg error: Error opening output file -.
+[14:16:28] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:16:28] Processus terminé - Code: -22
+[14:16:28] ⚠ Erreur détectée (code -22)
+[14:16:28] ⚠ Analyse insuffisante - démarrage optimisé
+[14:16:28] ✓ Démarrage à 41,8s (15% de la chanson)
+[14:16:28] Préparation audio...
+[14:16:28] Exécution: ffmpeg.exe
+[14:16:28] Processus terminé - Code: 0
+[14:16:28] ✓ Audio OK
+[14:16:28] Encodage FFmpeg...
+[14:16:28] Exécution: ffmpeg.exe
+[14:16:32] Processus terminé - Code: 0
+[14:16:32] ✓ Vidéo traitée avec succès
+[14:16:32] Exécution: exiftool.exe
+[14:16:35] Processus terminé - Code: 0
+[14:16:35] ✓ Métadonnées appliquées
+[14:16:35] ✓ Créé: compte 1 video47.mp4
+[14:16:35] Traitement: DOlfr6_gG8R.mp4
+[14:16:35] Exécution: ffprobe.exe
+[14:16:35] Processus terminé - Code: 0
+[14:16:35] Durée vidéo originale: 9,87s
+[14:16:35] Durée après crop: 9,74s
+[14:16:35] Timeout FFmpeg calculé: 120s
+[14:16:35] Caption #48/70
+[14:16:35] Caption: 
+Pick 2:
+1- Lamborghini SVJ 🏎️
+2- €5,000/month 💸
+3- €250,000 cash 💰
+4- Me as your girl 😘
+What’s your combo? 🤔
+[14:16:35] Exécution: ffprobe.exe
+[14:16:35] Processus terminé - Code: 0
+[14:16:35] Caption config: 36px, 36 chars/line
+[14:16:35] ✓ Police : Segoe UI Emoji (Bold)
+[14:16:35] ✓ Caption PNG généré : 36999 octets
+[14:16:35] DEBUG Filtre complet: [0:v]rotate=-0.005548:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:16:35] Musique #48/108: Jumpman.mp3
+[14:16:35] Audio: Jumpman.mp3
+[14:16:35] Exécution: ffprobe.exe
+[14:16:35] Processus terminé - Code: 0
+[14:16:35] Exécution: ffprobe.exe
+[14:16:35] Processus terminé - Code: 0
+[14:16:35] Durée musique: 205,9s, vidéo: 9,7s
+[14:16:35] Zone de recherche: 0s → 154,4s (max 75% de la chanson)
+[14:16:35] Analyse audio...
+[14:16:35] Exécution: ffmpeg.exe
+[14:16:36] ⚠ FFmpeg error: [AVFilterGraph @ 0000024d09f56f40] Error parsing a filter description around:
+[14:16:36] ⚠ FFmpeg error: [AVFilterGraph @ 0000024d09f56f40] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_91afa0d706474b0d87e046d394d204d3.txt' around:
+[14:16:36] ⚠ FFmpeg error: Error opening output file -.
+[14:16:36] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:16:36] Processus terminé - Code: -22
+[14:16:36] ⚠ Erreur détectée (code -22)
+[14:16:36] ⚠ Analyse insuffisante - démarrage optimisé
+[14:16:36] ✓ Démarrage à 30,9s (15% de la chanson)
+[14:16:36] Préparation audio...
+[14:16:36] Exécution: ffmpeg.exe
+[14:16:37] Processus terminé - Code: 0
+[14:16:37] ✓ Audio OK
+[14:16:37] Encodage FFmpeg...
+[14:16:37] Exécution: ffmpeg.exe
+[14:16:41] Processus terminé - Code: 0
+[14:16:41] ✓ Vidéo traitée avec succès
+[14:16:41] Exécution: exiftool.exe
+[14:16:43] Processus terminé - Code: 0
+[14:16:43] ✓ Métadonnées appliquées
+[14:16:43] ✓ Créé: compte 1 video48.mp4
+[14:16:43] Traitement: DOoCCVZAPci.mp4
+[14:16:43] Exécution: ffprobe.exe
+[14:16:44] Processus terminé - Code: 0
+[14:16:44] Durée vidéo originale: 10,80s
+[14:16:44] Durée après crop: 10,71s
+[14:16:44] Timeout FFmpeg calculé: 122s
+[14:16:44] Caption #49/70
+[14:16:44] Caption: 
+I’m a 6, but you don’t care ‘cause 33% of my weight is in my 🍒
+[14:16:44] Exécution: ffprobe.exe
+[14:16:44] Processus terminé - Code: 0
+[14:16:44] Caption config: 36px, 36 chars/line
+[14:16:44] ✓ Police : Segoe UI Emoji (Bold)
+[14:16:44] ✓ Caption PNG généré : 15145 octets
+[14:16:44] DEBUG Filtre complet: [0:v]rotate=0.004282:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:16:44] Musique #49/108: Justin Bieber - Peaches ft. Daniel Caesar, Giveon.mp3
+[14:16:44] Audio: Justin Bieber - Peaches ft. Daniel Caesar, Giveon.mp3
+[14:16:44] Exécution: ffprobe.exe
+[14:16:44] Processus terminé - Code: 0
+[14:16:44] Exécution: ffprobe.exe
+[14:16:44] Processus terminé - Code: 0
+[14:16:44] Durée musique: 197,8s, vidéo: 10,7s
+[14:16:44] Zone de recherche: 0s → 148,4s (max 75% de la chanson)
+[14:16:44] Analyse audio...
+[14:16:44] Exécution: ffmpeg.exe
+[14:16:44] ⚠ FFmpeg error: [AVFilterGraph @ 0000023ec93ccc00] Error parsing a filter description around:
+[14:16:44] ⚠ FFmpeg error: [AVFilterGraph @ 0000023ec93ccc00] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_91271cba26f3479aac02baa65cf3801b.txt' around:
+[14:16:44] ⚠ FFmpeg error: Error opening output file -.
+[14:16:44] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:16:44] Processus terminé - Code: -22
+[14:16:44] ⚠ Erreur détectée (code -22)
+[14:16:44] ⚠ Analyse insuffisante - démarrage optimisé
+[14:16:44] ✓ Démarrage à 29,7s (15% de la chanson)
+[14:16:44] Préparation audio...
+[14:16:44] Exécution: ffmpeg.exe
+[14:16:45] Processus terminé - Code: 0
+[14:16:45] ✓ Audio OK
+[14:16:45] Encodage FFmpeg...
+[14:16:45] Exécution: ffmpeg.exe
+[14:16:50] Processus terminé - Code: 0
+[14:16:50] ✓ Vidéo traitée avec succès
+[14:16:50] Exécution: exiftool.exe
+[14:16:52] Processus terminé - Code: 0
+[14:16:52] ✓ Métadonnées appliquées
+[14:16:52] ✓ Créé: compte 1 video49.mp4
+[14:16:52] Traitement: DOrUPM_j4XV.mp4
+[14:16:52] Exécution: ffprobe.exe
+[14:16:52] Processus terminé - Code: 0
+[14:16:52] Durée vidéo originale: 8,27s
+[14:16:52] Durée après crop: 8,21s
+[14:16:52] Timeout FFmpeg calculé: 120s
+[14:16:52] Caption #50/70
+[14:16:52] Caption: 
+Name 2 fruits starting with F, and I’ll send you a surprise 🍎 It’s not that easy…
+(Ex: Fig, Feijoa)
+[14:16:52] Exécution: ffprobe.exe
+[14:16:52] Processus terminé - Code: 0
+[14:16:52] Caption config: 36px, 36 chars/line
+[14:16:52] ✓ Police : Segoe UI Emoji (Bold)
+[14:16:52] ✓ Caption PNG généré : 22260 octets
+[14:16:52] DEBUG Filtre complet: [0:v]rotate=0.008067:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:16:52] Musique #50/108: K⧸DA - POP⧸STARS (ft. Madison Beer, (G)I-DLE, Jaira Burns) ｜ Music Video - League of Legends.mp3
+[14:16:52] Audio: K⧸DA - POP⧸STARS (ft. Madison Beer, (G)I-DLE, Jaira Burns) ｜ Music Video - League of Legends.mp3
+[14:16:52] Exécution: ffprobe.exe
+[14:16:52] Processus terminé - Code: 0
+[14:16:52] Exécution: ffprobe.exe
+[14:16:52] Processus terminé - Code: 0
+[14:16:52] Durée musique: 202,9s, vidéo: 8,2s
+[14:16:52] Zone de recherche: 0s → 152,2s (max 75% de la chanson)
+[14:16:52] Analyse audio...
+[14:16:52] Exécution: ffmpeg.exe
+[14:16:53] ⚠ FFmpeg error: [AVFilterGraph @ 00000267ffa09f00] Error parsing a filter description around:
+[14:16:53] ⚠ FFmpeg error: [AVFilterGraph @ 00000267ffa09f00] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_544a667f366345958df4cec217a0b6e5.txt' around:
+[14:16:53] ⚠ FFmpeg error: Error opening output file -.
+[14:16:53] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:16:53] Processus terminé - Code: -22
+[14:16:53] ⚠ Erreur détectée (code -22)
+[14:16:53] ⚠ Analyse insuffisante - démarrage optimisé
+[14:16:53] ✓ Démarrage à 30,4s (15% de la chanson)
+[14:16:53] Préparation audio...
+[14:16:53] Exécution: ffmpeg.exe
+[14:16:53] Processus terminé - Code: 0
+[14:16:53] ✓ Audio OK
+[14:16:53] Encodage FFmpeg...
+[14:16:53] Exécution: ffmpeg.exe
+[14:16:56] Processus terminé - Code: 0
+[14:16:56] ✓ Vidéo traitée avec succès
+[14:16:56] Exécution: exiftool.exe
+[14:16:58] Processus terminé - Code: 0
+[14:16:58] ✓ Métadonnées appliquées
+[14:16:58] ✓ Créé: compte 1 video50.mp4
+[14:16:58] Traitement: DOtMtQIgMf8.mp4
+[14:16:58] Exécution: ffprobe.exe
+[14:16:58] Processus terminé - Code: 0
+[14:16:58] Durée vidéo originale: 4,08s
+[14:16:58] Durée après crop: 4,06s
+[14:16:58] Timeout FFmpeg calculé: 120s
+[14:16:58] Caption #51/70
+[14:16:58] Caption: 
+Dating an older guy means my 2 lips get kissed every day 😛
+[14:16:58] Exécution: ffprobe.exe
+[14:16:58] Processus terminé - Code: 0
+[14:16:58] Caption config: 36px, 36 chars/line
+[14:16:58] ✓ Police : Segoe UI Emoji (Bold)
+[14:16:58] ✓ Caption PNG généré : 13782 octets
+[14:16:58] DEBUG Filtre complet: [0:v]rotate=0.004546:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:16:58] Musique #51/108: Katy Perry - Roar.mp3
+[14:16:58] Audio: Katy Perry - Roar.mp3
+[14:16:58] Exécution: ffprobe.exe
+[14:16:58] Processus terminé - Code: 0
+[14:16:58] Exécution: ffprobe.exe
+[14:16:59] Processus terminé - Code: 0
+[14:16:59] Durée musique: 269,1s, vidéo: 4,1s
+[14:16:59] Zone de recherche: 0s → 201,8s (max 75% de la chanson)
+[14:16:59] Analyse audio...
+[14:16:59] Exécution: ffmpeg.exe
+[14:16:59] ⚠ FFmpeg error: [AVFilterGraph @ 00000217748e7180] Error parsing a filter description around:
+[14:16:59] ⚠ FFmpeg error: [AVFilterGraph @ 00000217748e7180] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_5db3f512b5d446d8a1cb52f0ae9514d4.txt' around:
+[14:16:59] ⚠ FFmpeg error: Error opening output file -.
+[14:16:59] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:16:59] Processus terminé - Code: -22
+[14:16:59] ⚠ Erreur détectée (code -22)
+[14:16:59] ⚠ Analyse insuffisante - démarrage optimisé
+[14:16:59] ✓ Démarrage à 40,4s (15% de la chanson)
+[14:16:59] Préparation audio...
+[14:16:59] Exécution: ffmpeg.exe
+[14:16:59] Processus terminé - Code: 0
+[14:16:59] ✓ Audio OK
+[14:16:59] Encodage FFmpeg...
+[14:16:59] Exécution: ffmpeg.exe
+[14:17:01] Processus terminé - Code: 0
+[14:17:01] ✓ Vidéo traitée avec succès
+[14:17:01] Exécution: exiftool.exe
+[14:17:03] Processus terminé - Code: 0
+[14:17:03] ✓ Métadonnées appliquées
+[14:17:03] ✓ Créé: compte 1 video51.mp4
+[14:17:03] Traitement: DOyWFtDAKyb.mp4
+[14:17:03] Exécution: ffprobe.exe
+[14:17:03] Processus terminé - Code: 0
+[14:17:03] Durée vidéo originale: 11,12s
+[14:17:03] Durée après crop: 11,08s
+[14:17:03] Timeout FFmpeg calculé: 123s
+[14:17:03] Caption #52/70
+[14:17:03] Caption: 
+If you’re an older dude, stop scrolling and drop a comment. My horoscope says I’ll meet my soulmate today!
+[14:17:03] Exécution: ffprobe.exe
+[14:17:03] Processus terminé - Code: 0
+[14:17:03] Caption config: 36px, 36 chars/line
+[14:17:03] ✓ Police : Segoe UI Emoji (Bold)
+[14:17:03] ✓ Caption PNG généré : 21500 octets
+[14:17:03] DEBUG Filtre complet: [0:v]rotate=-0.002262:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:17:03] Musique #52/108: Ke$ha - TiK ToK (Official HD Video).mp3
+[14:17:03] Audio: Ke$ha - TiK ToK (Official HD Video).mp3
+[14:17:03] Exécution: ffprobe.exe
+[14:17:03] Processus terminé - Code: 0
+[14:17:03] Exécution: ffprobe.exe
+[14:17:04] Processus terminé - Code: 0
+[14:17:04] Durée musique: 215,9s, vidéo: 11,1s
+[14:17:04] Zone de recherche: 0s → 161,9s (max 75% de la chanson)
+[14:17:04] Analyse audio...
+[14:17:04] Exécution: ffmpeg.exe
+[14:17:04] ⚠ FFmpeg error: [AVFilterGraph @ 0000027fd5dfcf00] Error parsing a filter description around:
+[14:17:04] ⚠ FFmpeg error: [AVFilterGraph @ 0000027fd5dfcf00] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_dbd7da6f7f6842bb96073cb73bcb654e.txt' around:
+[14:17:04] ⚠ FFmpeg error: Error opening output file -.
+[14:17:04] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:17:04] Processus terminé - Code: -22
+[14:17:04] ⚠ Erreur détectée (code -22)
+[14:17:04] ⚠ Analyse insuffisante - démarrage optimisé
+[14:17:04] ✓ Démarrage à 32,4s (15% de la chanson)
+[14:17:04] Préparation audio...
+[14:17:04] Exécution: ffmpeg.exe
+[14:17:05] Processus terminé - Code: 0
+[14:17:05] ✓ Audio OK
+[14:17:05] Encodage FFmpeg...
+[14:17:05] Exécution: ffmpeg.exe
+[14:17:09] Processus terminé - Code: 0
+[14:17:09] ✓ Vidéo traitée avec succès
+[14:17:09] Exécution: exiftool.exe
+[14:17:11] Processus terminé - Code: 0
+[14:17:11] ✓ Métadonnées appliquées
+[14:17:11] ✓ Créé: compte 1 video52.mp4
+[14:17:11] Traitement: DPmlvoIj6VH.mp4
+[14:17:11] Exécution: ffprobe.exe
+[14:17:11] Processus terminé - Code: 0
+[14:17:11] Durée vidéo originale: 9,67s
+[14:17:11] Durée après crop: 9,58s
+[14:17:11] Timeout FFmpeg calculé: 120s
+[14:17:11] Caption #53/70
+[14:17:11] Caption: 
+If you can read this backwards:
+I must come find you ‘cause you’re as sure as what I want
+[14:17:11] Exécution: ffprobe.exe
+[14:17:12] Processus terminé - Code: 0
+[14:17:12] Caption config: 36px, 36 chars/line
+[14:17:12] ✓ Police : Segoe UI Emoji (Bold)
+[14:17:12] ✓ Caption PNG généré : 16758 octets
+[14:17:12] DEBUG Filtre complet: [0:v]rotate=0.008403:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:17:12] Musique #53/108: Kendrick Lamar - King Kunta.mp3
+[14:17:12] Audio: Kendrick Lamar - King Kunta.mp3
+[14:17:12] Exécution: ffprobe.exe
+[14:17:12] Processus terminé - Code: 0
+[14:17:12] Exécution: ffprobe.exe
+[14:17:12] Processus terminé - Code: 0
+[14:17:12] Durée musique: 237,0s, vidéo: 9,6s
+[14:17:12] Zone de recherche: 0s → 177,8s (max 75% de la chanson)
+[14:17:12] Analyse audio...
+[14:17:12] Exécution: ffmpeg.exe
+[14:17:12] ⚠ FFmpeg error: [AVFilterGraph @ 000002305526a140] Error parsing a filter description around:
+[14:17:12] ⚠ FFmpeg error: [AVFilterGraph @ 000002305526a140] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_83f4e7c7fb3242b4b45cc13950e11326.txt' around:
+[14:17:12] ⚠ FFmpeg error: Error opening output file -.
+[14:17:12] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:17:12] Processus terminé - Code: -22
+[14:17:12] ⚠ Erreur détectée (code -22)
+[14:17:12] ⚠ Analyse insuffisante - démarrage optimisé
+[14:17:12] ✓ Démarrage à 35,6s (15% de la chanson)
+[14:17:12] Préparation audio...
+[14:17:12] Exécution: ffmpeg.exe
+[14:17:13] Processus terminé - Code: 0
+[14:17:13] ✓ Audio OK
+[14:17:13] Encodage FFmpeg...
+[14:17:13] Exécution: ffmpeg.exe
+[14:17:16] Processus terminé - Code: 0
+[14:17:16] ✓ Vidéo traitée avec succès
+[14:17:16] Exécution: exiftool.exe
+[14:17:19] Processus terminé - Code: 0
+[14:17:19] ✓ Métadonnées appliquées
+[14:17:19] ✓ Créé: compte 1 video53.mp4
+[14:17:19] Traitement: DPuCOUcAINK.mp4
+[14:17:19] Exécution: ffprobe.exe
+[14:17:19] Processus terminé - Code: 0
+[14:17:19] Durée vidéo originale: 10,90s
+[14:17:19] Durée après crop: 10,83s
+[14:17:19] Timeout FFmpeg calculé: 122s
+[14:17:19] Caption #54/70
+[14:17:19] Caption: 
+If you had to punish me, what kind would it be? 🥺 Hint: starts with B, ends with A 😌
+(Answer: Bonda)
+[14:17:19] Exécution: ffprobe.exe
+[14:17:19] Processus terminé - Code: 0
+[14:17:19] Caption config: 36px, 36 chars/line
+[14:17:19] ✓ Police : Segoe UI Emoji (Bold)
+[14:17:19] ✓ Caption PNG généré : 27122 octets
+[14:17:19] DEBUG Filtre complet: [0:v]rotate=0.002738:fillcolor=black,crop=iw*0.99:ih*0.99,scale=trunc(iw/2)*2:trunc(ih/2)*2[base];[base][1:v]overlay=(W-w)/2:(H-h)/2[v]
+[14:17:19] Musique #54/108: Lana Del Rey - Summertime Sadness (Official Music Video).mp3
+[14:17:19] Audio: Lana Del Rey - Summertime Sadness (Official Music Video).mp3
+[14:17:19] Exécution: ffprobe.exe
+[14:17:19] Processus terminé - Code: 0
+[14:17:19] Exécution: ffprobe.exe
+[14:17:19] Processus terminé - Code: 0
+[14:17:19] Durée musique: 265,4s, vidéo: 10,8s
+[14:17:19] Zone de recherche: 0s → 199,1s (max 75% de la chanson)
+[14:17:19] Analyse audio...
+[14:17:19] Exécution: ffmpeg.exe
+[14:17:19] ⚠ FFmpeg error: [AVFilterGraph @ 0000029e3250b1c0] Error parsing a filter description around:
+[14:17:19] ⚠ FFmpeg error: [AVFilterGraph @ 0000029e3250b1c0] Error parsing filterchain 'volumedetect,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=C:\Users\User\AppData\Local\Temp\volume_e6b4bb10ec0744b5a0dfcdc6f251b47b.txt' around:
+[14:17:19] ⚠ FFmpeg error: Error opening output file -.
+[14:17:19] ⚠ FFmpeg error: Error opening output files: Invalid argument
+[14:17:19] Processus terminé - Code: -22
+[14:17:19] ⚠ Erreur détectée (code -22)
+[14:17:19] ⚠ Analyse insuffisante - démarrage optimisé
+[14:17:19] ✓ Démarrage à 39,8s (15% de la chanson)
+[14:17:19] Préparation audio...
+[14:17:19] Exécution: ffmpeg.exe
+[14:17:20] Processus terminé - Code: 0
+[14:17:20] ✓ Audio OK
+[14:17:20] Encodage FFmpeg...
+[14:17:20] Exécution: ffmpeg.exe
+[14:17:25] Processus terminé - Code: 0
+[14:17:25] ✓ Vidéo traitée avec succès
+[14:17:25] Exécution: exiftool.exe
+[14:17:27] Processus terminé - Code: 0
+[14:17:27] ✓ Métadonnées appliquées
+[14:17:27] ✓ Créé: compte 1 video54.mp4
+[14:17:27] ✓ Compte 1/1 terminé

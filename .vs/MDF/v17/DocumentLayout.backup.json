@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\MDF\\MDF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\citymetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\citymetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\downloadmusic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\downloadmusic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\downloadtiktokytdlpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\downloadtiktokytdlpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|C:\\Users\\User\\Desktop\\MDF\\MDF\\mdf\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\mdf.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\mdf.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|c:\\users\\user\\desktop\\mdf\\mdf\\mdf\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{4988342B-C4E7-4C53-808B-BF677682A452}|MDF\\MDF.csproj|solutionrelative:mdf\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CityMetadata.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\CityMetadata.cs",
+              "RelativeDocumentMoniker": "MDF\\CityMetadata.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\CityMetadata.cs",
+              "RelativeToolTip": "MDF\\CityMetadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:38:35.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MDF",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\MDF.csproj",
+              "RelativeDocumentMoniker": "MDF\\MDF.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\MDF.csproj",
+              "RelativeToolTip": "MDF\\MDF.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T10:59:13.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.resx",
+              "RelativeDocumentMoniker": "MDF\\Form1.resx",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.resx",
+              "RelativeToolTip": "MDF\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-20T13:23:58.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Program.cs",
+              "RelativeDocumentMoniker": "MDF\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Program.cs",
+              "RelativeToolTip": "MDF\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:21:45.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DownloadTikTokYtDlpService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\DownloadTikTokYtDlpService.cs",
+              "RelativeDocumentMoniker": "MDF\\DownloadTikTokYtDlpService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\DownloadTikTokYtDlpService.cs",
+              "RelativeToolTip": "MDF\\DownloadTikTokYtDlpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:42:49.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DownloadMusic.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\DownloadMusic.cs",
+              "RelativeDocumentMoniker": "MDF\\DownloadMusic.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\DownloadMusic.cs",
+              "RelativeToolTip": "MDF\\DownloadMusic.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:42:30.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "MDF\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.Designer.cs",
+              "RelativeToolTip": "MDF\\Form1.Designer.cs",
+              "ViewState": "AgIAAEwBAAAAAAAAAAApwGMBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:41:15.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.cs",
+              "RelativeDocumentMoniker": "MDF\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.cs",
+              "RelativeToolTip": "MDF\\Form1.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAQwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:39:12.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.cs",
+              "RelativeDocumentMoniker": "MDF\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MDF\\MDF\\MDF\\Form1.cs [Conception]",
+              "RelativeToolTip": "MDF\\Form1.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:38:41.136Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
